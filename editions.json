@@ -2,6 +2,13 @@
   {
     "date": "2026-12-18",
     "weekday": "星期五",
+    "edition": "evening",
+    "path": "2026-12-18/evening.html",
+    "summary": "国内大厂方面，阿里巴巴披露在视频模型 HappyWan 推动下，MaaS ARR 已突破 300 亿元，提前 3 个月完成本财年目标；DeepSeek 上线「语音助手」功能，提供 4 种音色并接入 iOS 灵动岛与安卓胶囊。"
+  },
+  {
+    "date": "2026-12-18",
+    "weekday": "星期五",
     "edition": "morning",
     "path": "2026-12-18/morning.html",
     "summary": "行业与模型方面，Mistral 联合 NVIDIA 发布开源权重预览模型 Mistral 5 Flash 与 Nano，Artificial Analysis 评测称 Mistral 5 Flash 为目前中国以外领先的开源权重模型；A……"
