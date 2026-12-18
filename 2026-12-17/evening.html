@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日AI晚报｜2026年12月17日星期四</title>
+<style>
+:root{--bg:#fbfaf6;--fg:#1a1a1a;--muted:#555;--faint:#777;--rule:#c9c4b8;--subtle:#e3dfd5;--link:#1a1a1a;}
+@media (prefers-color-scheme: dark){:root{--bg:#151515;--fg:#e8e6e1;--muted:#aaa;--faint:#8f8f8f;--rule:#3a3a3a;--subtle:#2a2a2a;--link:#e8e6e1;}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",system-ui,sans-serif;line-height:1.7;font-size:16px}
+.page{max-width:76rem;margin:0 auto;padding:1.25rem 1rem 3rem}
+.serif{font-family:"Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC","SimSun",serif}
+.rule-double{border-top:1px solid var(--fg);border-bottom:1px solid var(--fg);height:5px}
+.rule-thick{border-top:2px solid var(--fg)}
+.rule-thin{border-top:1px solid var(--rule)}
+.nameplate{font-size:clamp(2.4rem,7vw,4.2rem);font-weight:600;line-height:1.15;letter-spacing:.18em;text-align:center;padding:1.05rem .18em 0.85rem 0;margin:0}
+.dateline{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.4rem 1rem;font-size:.85rem;color:var(--muted);padding:.5rem 0}
+.motto{font-size:.85rem;color:var(--faint);text-align:center;padding:.45rem 0;letter-spacing:.08em}
+.dept{font-size:1rem;font-weight:600;letter-spacing:.18em;text-align:center;margin:1.75rem 0 1rem;padding:.45rem 0;border-top:2px solid var(--fg);border-bottom:1px solid var(--rule)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,28rem),1fr));column-gap:1.75rem;row-gap:1.25rem;align-items:start}
+article{min-width:0;padding-bottom:1rem;border-bottom:1px solid var(--subtle)}
+h3{font-size:1.2rem;line-height:1.45;font-weight:600;margin:0 0 .55rem}
+p{margin:0 0 .7rem}
+.lead p{font-size:1.02rem}
+a{color:var(--link);text-decoration:underline;overflow-wrap:anywhere}
+.source{font-size:.85rem;color:var(--muted);margin:0 0 .65rem}
+.foot{margin-top:2rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 1rem;font-size:.85rem;color:var(--muted);border-top:1px solid var(--rule);padding-top:.75rem}
+.foot a{color:var(--muted)}
+.archive{list-style:none;padding:0;margin:0}
+.archive li{padding:.8rem 0;border-bottom:1px solid var(--subtle)}
+.archive .d{font-weight:600}
+.badge{display:inline-block;border:1px solid var(--rule);border-radius:3px;padding:0 .45em;font-size:.8rem;margin:0 .4rem;color:var(--muted)}
+.archive .s{color:var(--muted);font-size:.92rem;margin-top:.2rem}
+</style>
+</head>
+<body id="top">
+<div class="page">
+<header id="masthead">
+<div class="rule-double"></div>
+<h1 class="nameplate serif">每日AI晚报</h1>
+<div class="rule-thick"></div>
+<div class="dateline"><span>2026年12月17日星期四</span><span>晚刊</span><span>亚洲/香港时间（GMT+8）</span></div>
+<div class="rule-thin"></div>
+<div class="motto">只收录能核对到来源的消息</div>
+<div class="rule-double"></div>
+</header>
+<h2 class="dept">今日导读</h2><div class="lead">
+<p>字节跳动旗下火山引擎 12月16日在上海举行 FORCE 原动力大会，发布视频生成模型 Seedance 2.6、豆包大模型 Seed 2.2 Turbo 和世界模型 Seed-World 1.0 Preview，并介绍豆包工作的「AI 同事」；百度文心智能体平台公告将于 12月31日停止运营，百度回应称相关能力已整合至「百度一镜」。</p>
+<p>模型方面，MiniMax 上线 M4 的高速版 M4 Highspeed，官方称输出速度超过每秒 200 Token，国内 API 价格为标准版两倍；模思智能发布全双工实时交互系统 MOSS-Live 1.1；Requesty 的编码基准中，DeepSeek V4.1 Flash 1214 解决 129 个任务中的 113 个，与另外两款模型并列第 4。</p>
+<p>编程工具方面，Kimi Code 官方文档写明 K3 与 K3 256K 将于 12月18日 20:00（GMT+8）从 Kimi Code Plan 下线；开源编程终端工作台 Termexo 发布 0.25.0，Git 窗口可切换仓库并把改动交给 AI 处理。前端方面，Vite 开发服务器的严重漏洞已被列入 CISA 已知被利用漏洞目录。</p>
+<p>火山引擎面向国内企业上线知识引擎 veKnow，支持通过 MCP、Skill、CLI 等方式接入智能体。Agent 工作流方面，字节 TRAE 上线 Agent Team，由团队助理统筹产品、设计、研发、测试等角色智能体；网易智企分享了多 Agent 工程化实践。</p>
+</div>
+<h2 class="dept">AI 要闻</h2><div class="cols">
+<article>
+<h3 class="serif">火山引擎 FORCE 大会：发布 Seedance 2.6、Seed 2.2 Turbo 等模型</h3>
+<p>凤凰网大风号转载的读特&amp;amp;晶报报道称，12月16日火山引擎 FORCE 原动力大会在上海举行，现场发布 Seedance 2.6、Seed 2.2 Turbo、豆包世界模型 Seed-World 1.0 Preview 等模型及产品。报道援引火山引擎总裁谭待公布的数据称，豆包大模型日均 Tokens 调用量已达 400 万亿，同比增长 6 倍。</p>
+<p>报道称，Seedance 2.6 升级了指令遵循与运镜表现，API 将于近期上线；Seed-World 1.0 Preview 支持单图生成可交互场景；Seed3D 3.0 同步发布。豆包工作方面，报道称其推出「AI 同事」，拥有独立飞书账号与工作记忆，可入群参会、操作业务系统，目前已有超 2000 家企业接入。火山引擎还推出知识引擎 veKnow 和全托管平台 Managed Agents。</p>
+<p>以上为媒体对大会的报道。报道见 <a href="https://feng.ifeng.com/c/8yuElfo20Ld" rel="noopener">https://feng.ifeng.com/c/8yuElfo20Ld</a>。</p>
+</article>
+<article>
+<h3 class="serif">百度文心智能体平台将于 12月31日停止运营</h3>
+<p>澎湃新闻 12月16日报道，百度文心智能体平台发布停服公告，平台将于 12月31日停止运营，届时用户创建的智能体、插件、工作流、知识库及其他相关服务或功能将无法使用，平台提醒用户提前做好备份与迁移；平台上有相关收益的用户可前往百度交易平台提现。</p>
+<p>澎湃新闻称，百度近日对文心智能体平台进行业务整合，将智能体能力与数字人业务深度融合，后续相关产品能力已整合至「百度一镜」。报道介绍，百度一镜是百度旗下全场景数字人平台，原名为「慧播星」。这是媒体报道与百度方面的回应。原文见 <a href="https://www.thepaper.cn/newsDetail_forward_34713420" rel="noopener">https://www.thepaper.cn/newsDetail_forward_34713420</a>。</p>
+</article>
+</div>
+<h2 class="dept">新模型与独立评测</h2><div class="cols">
+<article>
+<h3 class="serif">豆包 Seed 2.2 Turbo：火山方舟模型页介绍全模态输入与并行工具调用</h3>
+<p>火山方舟模型页将 doubao-seed-2-2-turbo 描述为 Seed 系列新一代模型，主版本 261215，在文本、图像、视频的基础上补入音频输入。模型页称，它面向文档办公、搜索调研、投资分析等专业工作，能拆解任务、调用工具、核验中间结果。</p>
+<p>模型页还列出并行工具调用与可调思考深度，以及结构化输出、上下文缓存、批量与低优推理等接入能力。以上为官方模型页说明，未列出独立评测成绩。模型页见 <a href="https://ark.volcengine.com/models/doubao-seed-2-2-turbo.md" rel="noopener">https://ark.volcengine.com/models/doubao-seed-2-2-turbo.md</a>。</p>
+</article>
+<article>
+<h3 class="serif">MiniMax M4 Highspeed 上线：输出速度超每秒 200 Token，API 价格翻倍</h3>
+<p>IT之家 12月17日报道，MiniMax 已于 12月14日上线 M4 的高速版本 M4 Highspeed，并同步开放 API 调用。报道援引官方说法称，其输出速度可达每秒 200 Token 以上，约为标准版的 2~3 倍；国内 API 输入、输出及缓存读取价格均为标准版的两倍。</p>
+<p>报道列出的国内 API 价格为：高速版每百万 Token 输入 10 元、输出 40 元、缓存读取 0.6 元；标准版 M4 分别为 5 元、20 元和 0.3 元。已接入 M4 的开发者无需更换调用协议，只需把请求中的 model 字段替换为 MiniMax-M4-Highspeed。报道见 <a href="https://www.ithome.com/1/043/566.htm" rel="noopener">https://www.ithome.com/1/043/566.htm</a>。</p>
+</article>
+<article>
+<h3 class="serif">模思智能 MOSS-Live 1.1：新增持续在线场景的待机模式</h3>
+<p>量子位 12月16日刊发的模思智能供稿称，模思智能于 12月14日发布全双工实时交互系统 MOSS-Live 1.1。新版本升级了视觉主动交互、多人对话识别及场景化接话策略，并新增面向 Always On（持续在线）场景的待机模式：对话暂停达到设定时长后自动进入待机并保持会话连接，用户再次开口即可唤醒。</p>
+<p>文章介绍，MOSS-Live 采用前后台协同架构，前台模型负责实时视听理解和语音交流，后台模型负责复杂推理、工具调用和耗时较长的任务。文中给出的基准成绩为厂商自述：在 Full-Duplex-Bench 和 τ-Voice 两项公开基准的六项全双工交互指标上优于 OpenAI 的 GPT-Live-1。模思智能宣布 12月14日至20日 MOSS-Live 1.1 API 面向开发者限时免费。原文见 <a href="https://www.qbitai.com/2026/12/517531.html" rel="noopener">https://www.qbitai.com/2026/12/517531.html</a>。</p>
+</article>
+<article>
+<h3 class="serif">Requesty 编码基准：DeepSeek V4.1 Flash 1214 并列第 4，单任务成本 0.13 美元</h3>
+<p>Requesty 发布的独立编码基准包含 129 个取自其自身 Go 后端真实改动的任务，模型须让隐藏测试全部通过才算解决。结果显示，DeepSeek V4.1 Flash 1214 解决了其中 113 个（87.6%），与 Claude Sonnet 5.5、GPT-6 Astra 并列 36 个模型中的第 4；每解决一个任务的成本为 0.13 美元，是前十名中最低的。</p>
+<p>Requesty 称，两个 DeepSeek 版本于 12月15日在相同的智能体框架、工具和 80 轮上限下运行，成本按实际账单计算。较早的 DeepSeek V4.1 Flash 解决率为 76.7%，排第 18。今日早报已报道 Artificial Analysis 在 Coding Agent Index 上的评分，本条为另一家机构的基准。评测见 <a href="https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark" rel="noopener">https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark</a>。</p>
+</article>
+</div>
+<h2 class="dept">编程助手工具与额度</h2><div class="cols">
+<article>
+<h3 class="serif">Kimi Code：K3 与 K3 256K 将于 12月18日 20:00 下线</h3>
+<p>Kimi Code 官方文档「模型配置」页提示：K3 与 K3 256K（模型 ID 为 k3、k3-256k）将于 2026-12-18 20:00（UTC+8）从 Kimi Code Plan 中下线，请提前将会话或配置切换至 K3.1 Pro（k3.1-pro）或其他可用模型。</p>
+<p>文档还建议切换时新建会话，因为在历史会话中切换模型会使已有上下文缓存失效，需要重新预填充并增加 token 消耗；第三方调用应填写模型 ID，填写错误会兜底到 K2.8 Preview 的无思考版本。观点网 12月17日援引月之暗面在 Kimi App 和 Kimi Code 发布的通知，报道了 K3 将于 12月18日下架。官方文档见 <a href="https://www.kimi.com/code/docs/kimi-code/models.html" rel="noopener">https://www.kimi.com/code/docs/kimi-code/models.html</a>，报道见 <a href="https://www.guandian.hk/article/20261217/10101152.html" rel="noopener">https://www.guandian.hk/article/20261217/10101152.html</a>。</p>
+</article>
+<article>
+<h3 class="serif">Termexo 0.25.0：Git 窗口可切换仓库，并把改动交给 AI 处理</h3>
+<p>开源项目 Termexo 于 12月17日 15:45 GMT+8 发布 v0.25.0。项目说明称，Termexo 是采用 MIT 许可证的本地优先工作台，可在 Windows、macOS 和 Linux 上配合 Claude Code、Codex、OpenCode 等编程智能体使用。</p>
+<p>发布说明写道，在 Git 窗口选择「切换仓库 → 选择目录」，即可查看另一份仓库的工作区变更、提交图谱和分支对比；点「交给 AI」可选择审查改动、写提交说明、提交改动、拉取更新或推送分支，核对仓库、分支和指令后发送给该仓库下的空闲 Agent 或新建 Codex 会话，执行权限取决于所选会话。新版本还改进了远程终端：手机连接时优先显示当前画面，按需加载历史。发布说明见 <a href="https://github.com/gemron/Termexo/releases/tag/v0.25.0" rel="noopener">https://github.com/gemron/Termexo/releases/tag/v0.25.0</a>。</p>
+</article>
+</div>
+<h2 class="dept">前端与开源</h2><div class="cols">
+<article>
+<h3 class="serif">Vite 开发服务器严重漏洞已被利用，暴露到网络的开发机需升级</h3>
+<p>Vite 官方安全公告 GHSA-p4f5-76q4-ffq7 将漏洞 CVE-2026-140097 评为严重，CVSS v4 评分 9.1，说明向开发服务器发送 HTTP 请求即可实现任意代码执行。公告指出，只有显式把 Vite 开发服务器暴露到网络（使用 --host 或 server.host 配置）的应用受影响；修复版本为 6.4.6、7.3.8、8.1.7、8.2.5 和 8.3.7，vite-plus 为 1.5.1。</p>
+<p>Vue 生态圈中文导航站 12月17日编译的 dev.to 文章（原文 12月16日发布）称，CISA 已于 12月11日将该漏洞列入已知被利用漏洞目录；安全公司 Lupovis 分析的后门会读取 Claude Code、Codex、Cursor、Gemini 的登录文件，以及 GitHub token、云密钥和 SSH 密钥。文章建议升级 Vite、不要把开发服务器暴露到网络，若受影响的服务器曾可被外部访问，应轮换相关凭据。官方公告见 <a href="https://github.com/vitejs/vite/security/advisories/GHSA-p4f5-76q4-ffq7" rel="noopener">https://github.com/vitejs/vite/security/advisories/GHSA-p4f5-76q4-ffq7</a>，编译文章见 <a href="https://vitejs.cn/news/2026-12-17-attackers-are-using-a-vite-dev-server-bug-to-steal-claude" rel="noopener">https://vitejs.cn/news/2026-12-17-attackers-are-using-a-vite-dev-server-bug-to-steal-claude</a>。</p>
+</article>
+</div>
+<h2 class="dept">本地 skills/MCP</h2><div class="cols">
+<article>
+<h3 class="serif">火山引擎知识引擎 veKnow 上线，支持 MCP、Skill、CLI 等接入方式</h3>
+<p>IT之家 12月17日报道，火山引擎当天宣布面向国内企业用户正式上线知识引擎 veKnow，可嫁接在企业数据中台上，也可作为知识底座与业务系统、数仓、官网等对接，为智能体、小程序等应用提供知识接入、管理、编译与服务。</p>
+<p>报道援引官方介绍称，veKnow 的「知识编译」把企业内不同来源的信息清洗、整理和建模，转化为 Agent 能理解、检索、推理和复用的结构化知识，可输出 LLM Wiki、知识图谱、本体模型和数据语义等产物。开放接入方面，官方称支持通过 OpenAPI、MCP、Skill 以及 CLI 等 10 种方式接入企业各类 Agent 和业务系统。以上为媒体对官方介绍的转述。报道见 <a href="https://www.ithome.com/1/043/542.htm" rel="noopener">https://www.ithome.com/1/043/542.htm</a>。</p>
+</article>
+</div>
+<h2 class="dept">Agent 工作流</h2><div class="cols">
+<article>
+<h3 class="serif">字节 TRAE 上线 Agent Team：团队助理统筹多角色智能体，Agent Flow 可在云端离线运行</h3>
+<p>Pandaily 12月14日报道，字节跳动的 AI 开发工具 TRAE 当天上线 Agent Team，桌面端和网页端同步向所有用户开放；报道援引 TRAE 官方中文社区称，中国版会员可在 12月14日 00:00 至 12月20日 23:59 免费使用。</p>
+<p>报道称，用户切换到 Agent Team 后，向团队助理描述项目目标和验收要求，团队助理会建议分工，并协调产品、设计、研发、测试等角色的智能体；每个角色可配置自己的工具和工作标准，并接收上一步的产出，开发者不必在多个聊天窗口之间搬运信息。Agent Flow 把各角色串成工作流，可设定启动时机、每一步由哪个角色负责、哪里需要人工确认；不需要人工确认的步骤可在用户离线时继续在云端运行。</p>
+<p>报道还提到，多人团队中熟悉业务的同事可以作为 Mentor，把常用工具、项目资料和验收标准配置进专用智能体供其他成员使用；团队助理也可接入飞书群，成员可在群里发起任务、查看进度。以上为媒体报道。原文见 <a href="https://pandaily.com/bytedance-trae-agent-team-role-based-agents-agent-flow" rel="noopener">https://pandaily.com/bytedance-trae-agent-team-role-based-agents-agent-flow</a>。</p>
+</article>
+<article>
+<h3 class="serif">网易智企多 Agent 实践：主控 Agent 统筹，专家 Agent 分工，过程可追踪、结果可验证</h3>
+<p>网易订阅 12月14日刊发的 CSDN 文章整理了网易智企 AI 平台技术负责人裴明明在 2026 奇点智能技术大会上的演讲。文章称，他分析了单 Agent 在复杂任务中的限制：上下文膨胀、工具选择准确率下降、并行度受限、中断后恢复困难，以及模型自查难以发现自身错误。</p>
+<p>文章介绍的做法是：由主控 Agent 统筹任务规划与调度，不同领域的专家 Agent 承担具体工作，借助 Skill、工具、MCP、知识库完成专业分工；通过任务拆解与依赖关系编排确定分工和执行顺序；借助状态机、持久化恢复、权限治理和多层次质量校验，让执行过程可追踪、结果可验证。文中给出的人效、成功率等数据为演讲方自述。原文见 <a href="https://www.163.com/dy/article/LE3Q86B10511FQO9.html" rel="noopener">https://www.163.com/dy/article/LE3Q86B10511FQO9.html</a>。</p>
+</article>
+</div>
+<h2 class="dept">主要来源</h2>
+<div class="source">火山引擎 Force 原动力大会启幕 多款模型及企业 AI 产品重磅发布 · 凤凰网大风号（读特&amp;晶报） · 12月16日 17:33 GMT+8<br><a href="https://feng.ifeng.com/c/8yuElfo20Ld" rel="noopener">https://feng.ifeng.com/c/8yuElfo20Ld</a></div>
+<div class="source">Doubao-Seed-2.2-turbo 模型介绍 · 火山方舟 · 模型页，更新于 12月16日<br><a href="https://ark.volcengine.com/models/doubao-seed-2-2-turbo.md" rel="noopener">https://ark.volcengine.com/models/doubao-seed-2-2-turbo.md</a></div>
+<div class="source">百度回应文心智能体平台月底停服：已整合至“百度一镜” · 澎湃新闻 · 12月16日 18:16 GMT+8<br><a href="https://www.thepaper.cn/newsDetail_forward_34713420" rel="noopener">https://www.thepaper.cn/newsDetail_forward_34713420</a></div>
+<div class="source">MiniMax M4 Highspeed 上线：输出速度超 200 Token/s，API 价格翻倍 · IT之家 · 12月17日 16:55 GMT+8<br><a href="https://www.ithome.com/1/043/566.htm" rel="noopener">https://www.ithome.com/1/043/566.htm</a></div>
+<div class="source">AI迈向持续在线，模思智能发布MOSS-Live 1.1 · 量子位（模思智能供稿） · 12月16日 15:33 GMT+8<br><a href="https://www.qbitai.com/2026/12/517531.html" rel="noopener">https://www.qbitai.com/2026/12/517531.html</a></div>
+<div class="source">DeepSeek V4.1 Flash 1214 coding benchmark: tied #4 of 36 · Requesty · 独立评测<br><a href="https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark" rel="noopener">https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark</a></div>
+<div class="source">模型配置（K3 与 K3 256K 即将下线） · Kimi Code 文档 · 官方文档<br><a href="https://www.kimi.com/code/docs/kimi-code/models.html" rel="noopener">https://www.kimi.com/code/docs/kimi-code/models.html</a></div>
+<div class="source">Kimi將於12月18日下架K3模型 · 观点网 · 12月17日 08:40 GMT+8<br><a href="https://www.guandian.hk/article/20261217/10101152.html" rel="noopener">https://www.guandian.hk/article/20261217/10101152.html</a></div>
+<div class="source">Termexo v0.25.0 · GitHub · gemron/Termexo · 12月17日 15:45 GMT+8<br><a href="https://github.com/gemron/Termexo/releases/tag/v0.25.0" rel="noopener">https://github.com/gemron/Termexo/releases/tag/v0.25.0</a></div>
+<div class="source">Remote code execution using __vite-browser-external virtual module（GHSA-p4f5-76q4-ffq7） · GitHub · vitejs/vite 安全公告 · 官方公告<br><a href="https://github.com/vitejs/vite/security/advisories/GHSA-p4f5-76q4-ffq7" rel="noopener">https://github.com/vitejs/vite/security/advisories/GHSA-p4f5-76q4-ffq7</a></div>
+<div class="source">Vite 开发服务器漏洞被利用，攻击者窃取 Claude Code 与 Codex 登录凭据 · Vue 生态圈中文导航站（编译自 dev.to） · 12月17日<br><a href="https://vitejs.cn/news/2026-12-17-attackers-are-using-a-vite-dev-server-bug-to-steal-claude" rel="noopener">https://vitejs.cn/news/2026-12-17-attackers-are-using-a-vite-dev-server-bug-to-steal-claude</a></div>
+<div class="source">火山引擎发布知识引擎 veKnow，支持知识编译和企业上下文 · IT之家 · 12月17日 16:30 GMT+8<br><a href="https://www.ithome.com/1/043/542.htm" rel="noopener">https://www.ithome.com/1/043/542.htm</a></div>
+<div class="source">ByteDance&#x27;s TRAE Launches Agent Team With Role-Based Agents and Cloud Workflows · Pandaily · 12月14日<br><a href="https://pandaily.com/bytedance-trae-agent-team-role-based-agents-agent-flow" rel="noopener">https://pandaily.com/bytedance-trae-agent-team-role-based-agents-agent-flow</a></div>
+<div class="source">网易智企裴明明拆解多Agent实践 · 网易订阅（来源 CSDN） · 12月14日 10:27 GMT+8<br><a href="https://www.163.com/dy/article/LE3Q86B10511FQO9.html" rel="noopener">https://www.163.com/dy/article/LE3Q86B10511FQO9.html</a></div>
+<div class="foot"><a href="../">往期目录</a><a href="#masthead">回到报头</a></div>
+</div>
+</body>
+</html>
