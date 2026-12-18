@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日AI晚报｜2026年12月18日星期五</title>
+<style>
+:root{--bg:#fbfaf6;--fg:#1a1a1a;--muted:#555;--faint:#777;--rule:#c9c4b8;--subtle:#e3dfd5;--link:#1a1a1a;}
+@media (prefers-color-scheme: dark){:root{--bg:#151515;--fg:#e8e6e1;--muted:#aaa;--faint:#8f8f8f;--rule:#3a3a3a;--subtle:#2a2a2a;--link:#e8e6e1;}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",system-ui,sans-serif;line-height:1.7;font-size:16px}
+.page{max-width:76rem;margin:0 auto;padding:1.25rem 1rem 3rem}
+.serif{font-family:"Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC","SimSun",serif}
+.rule-double{border-top:1px solid var(--fg);border-bottom:1px solid var(--fg);height:5px}
+.rule-thick{border-top:2px solid var(--fg)}
+.rule-thin{border-top:1px solid var(--rule)}
+.nameplate{font-size:clamp(2.4rem,7vw,4.2rem);font-weight:600;line-height:1.15;letter-spacing:.18em;text-align:center;padding:1.05rem .18em 0.85rem 0;margin:0}
+.dateline{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.4rem 1rem;font-size:.85rem;color:var(--muted);padding:.5rem 0}
+.motto{font-size:.85rem;color:var(--faint);text-align:center;padding:.45rem 0;letter-spacing:.08em}
+.dept{font-size:1rem;font-weight:600;letter-spacing:.18em;text-align:center;margin:1.75rem 0 1rem;padding:.45rem 0;border-top:2px solid var(--fg);border-bottom:1px solid var(--rule)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,28rem),1fr));column-gap:1.75rem;row-gap:1.25rem;align-items:start}
+article{min-width:0;padding-bottom:1rem;border-bottom:1px solid var(--subtle)}
+h3{font-size:1.2rem;line-height:1.45;font-weight:600;margin:0 0 .55rem}
+p{margin:0 0 .7rem}
+.lead p{font-size:1.02rem}
+a{color:var(--link);text-decoration:underline;overflow-wrap:anywhere}
+.source{font-size:.85rem;color:var(--muted);margin:0 0 .65rem}
+.foot{margin-top:2rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 1rem;font-size:.85rem;color:var(--muted);border-top:1px solid var(--rule);padding-top:.75rem}
+.foot a{color:var(--muted)}
+.archive{list-style:none;padding:0;margin:0}
+.archive li{padding:.8rem 0;border-bottom:1px solid var(--subtle)}
+.archive .d{font-weight:600}
+.badge{display:inline-block;border:1px solid var(--rule);border-radius:3px;padding:0 .45em;font-size:.8rem;margin:0 .4rem;color:var(--muted)}
+.archive .s{color:var(--muted);font-size:.92rem;margin-top:.2rem}
+</style>
+</head>
+<body id="top">
+<div class="page">
+<header id="masthead">
+<div class="rule-double"></div>
+<h1 class="nameplate serif">每日AI晚报</h1>
+<div class="rule-thick"></div>
+<div class="dateline"><span>2026年12月18日星期五</span><span>晚刊</span><span>亚洲/香港时间（GMT+8）</span></div>
+<div class="rule-thin"></div>
+<div class="motto">只收录能核对到来源的消息</div>
+<div class="rule-double"></div>
+</header>
+<h2 class="dept">今日导读</h2><div class="lead">
+<p>国内大厂方面，阿里巴巴披露在视频模型 HappyWan 推动下，MaaS ARR 已突破 300 亿元，提前 3 个月完成本财年目标；DeepSeek 上线「语音助手」功能，提供 4 种音色并接入 iOS 灵动岛与安卓胶囊。</p>
+<p>模型方面，腾讯混元正式发布混元图像 3.5（Hy Image3.5），支持多图参考、组图、透明底生成及最高 2K 分辨率，并通过腾讯云 TokenHub 开放 API；国产具身模型接连动态，擎羽科技开放 36B 具身 VLM Fi-1-Preview 免费 API，正行创新联合清华大学与无问芯穹开源实时具身模型 Lento 1.0。</p>
+<p>研发工具与端侧开源方面，AI 搜索产品 AnySearch 全面升级代码搜索能力，覆盖 2.5 亿+ 真实源码并新增「二跳读取」；谷歌 LiteRT 联手英伟达、苹果、英特尔新增三大桌面加速后端，本地跑大模型提速最高 1.6 倍。</p>
+<p>本地 MCP 与 Agent 工作流方面，国内团队分别分享了用本地 stdio MCP 实现 Markdown 章节级白名单与 SHA-256 溯源的工程方案，并开源零服务器运行时 LocalMCP；多 Agent 领域，国内团队开源共享上下文引擎 Mirabase，掘金开发者亦实跑拆解了 MCP、子 Agent、Skill 与 Hook 的协作边界。</p>
+</div>
+<h2 class="dept">AI 要闻</h2><div class="cols">
+<article>
+<h3 class="serif">阿里巴巴 MaaS ARR 突破 300 亿元，提前 3 个月完成本财年目标</h3>
+<p>中国证券报·中证网 12月17日报道，记者从阿里巴巴获悉，在新视频生成模型 HappyWan 的推动下，阿里巴巴 MaaS ARR（AI 模型与应用服务年化经常性收入）已突破 300 亿元，提前 3 个月完成本财年目标（2026年3月底至2027年3月底）。今年 5 月，阿里首次披露 MaaS ARR 为 80 亿元，并提出财年底达到 300 亿元的目标。</p>
+<p>报道介绍，阿里 MaaS 收入绝大部分来自企业付费调用模型 API。HappyWan 单次可生成最长 45 秒、含对白和配乐的视频，一次最多支持 70 个图片、视频与音频参考素材，API 价格每秒 0.3 元起；报道援引第三方机构 Artificial Analysis 数据称其在文生视频、图生视频与视频编辑六项评测中均排第一，发布当天已有 40 多家国内外 AI 创作平台接入。以上为媒体报道及企业披露信息。报道见 <a href="https://www.cs.com.cn/ssgs/01/2026/12/17/detail_2026121710060047.html" rel="noopener">https://www.cs.com.cn/ssgs/01/2026/12/17/detail_2026121710060047.html</a>。</p>
+</article>
+<article>
+<h3 class="serif">DeepSeek 上线「语音助手」功能，接入 iOS 灵动岛与安卓胶囊</h3>
+<p>IT之家 12月17日晚间报道，DeepSeek 近日上线「语音助手」功能，支持实时语音陪聊、问答、查信息、帮写与帮分析等场景。根据 IT之家实测，该功能提供「贝壳」「白浪」「海星」「暗潮」四种音色选择，并内置「智能搜索」开关。</p>
+<p>系统集成方面，DeepSeek 语音助手已适配苹果 iOS 的灵动岛与实时活动，用户可在锁屏界面直接挂断或关闭麦克风；安卓端也已接入荣耀灵动胶囊、小米超级岛等交互入口。以上为媒体实测报道。原文见 <a href="https://www.ithome.com/1/043/783.htm" rel="noopener">https://www.ithome.com/1/043/783.htm</a>。</p>
+</article>
+</div>
+<h2 class="dept">新模型与独立评测</h2><div class="cols">
+<article>
+<h3 class="serif">腾讯混元发布混元图像 3.5（Hy Image3.5）：支持多图参考、组图与透明底</h3>
+<p>证券时报/人民财讯 12月17日报道，腾讯混元当天正式发布混元图像 3.5（Hy Image3.5），定位可实现精准编辑的高性价比专业级生图模型。报道称，该模型支持文生图与图生图，单次最多上传 5 张参考图，支持多种尺寸比例输出、最高 2K 分辨率，并支持基于历史上下文的连续创作与编辑。</p>
+<p>腾讯云大模型服务平台 TokenHub 官方调用文档也已上线 `hy-image-v3.5` 接入说明，列出文生图、图生图、组图与透明图生成等能力。以上结合官方接口文档与媒体报道，暂未见第三方独立榜单评测。报道见 <a href="https://www.stcn.com/article/detail/4384827.html" rel="noopener">https://www.stcn.com/article/detail/4384827.html</a>，官方文档见 <a href="https://cloud.tencent.com/document/product/1823/135745" rel="noopener">https://cloud.tencent.com/document/product/1823/135745</a>。</p>
+</article>
+<article>
+<h3 class="serif">国产具身模型新进展：擎羽开放 Fi-1-Preview 免费 API，正行创新开源 Lento 1.0</h3>
+<p>国内具身智能领域近期接连发布面向开发者的模型与接口。据觉醒AI知识库 12月18日整理，擎羽科技（FEAGINE）宣布面向产业伙伴与开发者开放 36B 参数具身视觉语言模型 Fi-1-Preview 的 API（申请获批后可免费使用）及在线仿真 Playground。厂商披露，该模型支持跨本体与跨任务零样本迁移，在 LIBERO-Pro 2.0 扰动基准综合得分为 86.5%，单张 H20 单任务平均耗时 52 秒、批处理后单任务推理成本低于 0.010 美元（不足 7 分钱）。上述评测成绩为厂商自报。</p>
+<p>另据中国经济新闻网转载央广网 12月17日报道，正行创新（Striding AI）联合清华大学、无问芯穹于 12月14日正式开源新一代实时具身 System 2 模型 Lento 1.0 与推理基础设施 RUAInfer，提出智能体-机器人接口（ARI），单卡实机闭环决策时延压至 0.89 秒，并可凭纯仿真轨迹实现零样本真机迁移。相关介绍见 <a href="https://www.jxxy.net/ai/articles/feagine-fi-1-preview-36b-physical-vlm-cross-embodiment-zero-shot-libero-pro-2-0-86-5-0-01-per-task-free-api-2026-12-17/" rel="noopener">https://www.jxxy.net/ai/articles/feagine-fi-1-preview-36b-physical-vlm-cross-embodiment-zero-shot-libero-pro-2-0-86-5-0-01-per-task-free-api-2026-12-17/</a> 与 <a href="https://www.cet.com.cn/cms/show-10686051.html" rel="noopener">https://www.cet.com.cn/cms/show-10686051.html</a>。</p>
+</article>
+</div>
+<h2 class="dept">编程助手工具与额度</h2><div class="cols">
+<article>
+<h3 class="serif">AnySearch 全面升级代码搜索：覆盖 2.5 亿+ 真实源码，新增「二跳读取」</h3>
+<p>量子位 12月17日报道，AI 搜索产品 AnySearch 宣布全面升级代码搜索能力，面向 AI 编程助手、企业 Agent 与研发工作流新增工程问答搜索子域（`code.qa`），与技术文档（`code.doc`）、真实源码（`code.snippet`）组成三大搜索子域。据 AnySearch 提供的产品数据，目前其已覆盖 47.7 万+ 开源仓库、2.5 亿+ 真实源码、1 亿+ 技术文档和 3,000 万+ 工程问答，支持按技术库、仓库、语言、文件路径限定及正则/精确匹配。</p>
+<p>针对长文档截断与上下文浪费问题，本次新增 Two-hop Reading（二跳读取）机制：Agent 先通过首跳搜索定位目标条目，再按需拉取完整技术文档、讨论或源码文件。据其内部 200 题技术文档对照测试，首跳返回正文长度中位数升至 7,591 字符，单分块截断占比由 65.7% 降至 1.4%。以上为媒体报道与厂商自测数据。原文见 <a href="https://www.qbitai.com/2026/12/517687.html" rel="noopener">https://www.qbitai.com/2026/12/517687.html</a>。</p>
+</article>
+</div>
+<h2 class="dept">前端与开源</h2><div class="cols">
+<article>
+<h3 class="serif">谷歌 LiteRT 携手英伟达、苹果、英特尔新增三大桌面加速后端，本地推理最高提速 1.6 倍</h3>
+<p>IT之家 12月18日转述谷歌开发者博客 12月17日博文称，Google AI Edge 旗下跨平台端侧推理运行时 LiteRT 新增 TensorRT RTX（英伟达 RTX 显卡）、Core AI（苹果神经网络引擎）和 OpenVINO（英特尔酷睿 Ultra 系列 3 NPU）三大桌面加速后端。开发者可通过同一套可移植 API 调用，无需针对不同芯片厂商重写代码或手动构建引擎。</p>
+<p>官方测试数据显示，在 16GB 显存的 RTX 5080 上运行 Gemma 4 26B-A4B 处理 64k 上下文时，预填充较 llama.cpp 快 1.6 倍、解码快 1.4 倍，并可支持 256k 上下文；在 M4 Pro 上运行 Gemma 4 E2B 做长文档摘要，速度较 GPU 后端快 1.5 倍且能耗降至 1/13.2；在英特尔 NPU 上运行 Gemma 4 12B，解码快约 1.3 倍且每 token 能耗约减半。以上为官方披露数据的媒体编译报道。原文见 <a href="https://www.ithome.com/1/043/801.htm" rel="noopener">https://www.ithome.com/1/043/801.htm</a>。</p>
+</article>
+</div>
+<h2 class="dept">本地 skills/MCP</h2><div class="cols">
+<article>
+<h3 class="serif">国内团队实践：用本地 stdio MCP 实现 Markdown 章节级白名单与 SHA-256 溯源</h3>
+<p>掘金 12月17日刊出一篇来自杭州长弧科技团队的一手工程实践文章，针对研发与交付团队把整库 Obsidian/Markdown 笔记直接挂给 WorkBuddy、Codex 或 Claude Code 时常见的三类事故——未脱敏内容误入上下文、向量检索回答难追责、Agent 静默改写污染原件——给出了本地可控改造方案（关联其 Apache-2.0 开源本地引擎 Memoly Local v0.4.0）。</p>
+<p>具体做法包括：以本地纯文本文件作为单一真实来源（SSOT），通过标准本地 `stdio MCP` 做 H2 章节级只读白名单隔离；每次引用附带文件路径、行号区间与 SHA-256 哈希以便溯源；需要沉淀写回时强制走并排人工复核合入，并将本机存储、章节检索、客户端传输与模型推理四段数据路径拆开做安全评审。原文见 <a href="https://juejin.cn/post/7719850892510822419" rel="noopener">https://juejin.cn/post/7719850892510822419</a>。</p>
+</article>
+<article>
+<h3 class="serif">国内开发者开源 LocalMCP：零服务器连通云端网页 AI 与本机多引擎 Agent</h3>
+<p>掘金 12月16日有一手开发者文章宣布开源 LocalMCP（Apache-2.0 协议），提供命令行入口 `npx localmcp-cli`（需 Node.js 24 及以上版本）。</p>
+<p>项目面向希望让云端网页版 Gemini、ChatGPT 直接协作处理本地代码库和本机命令，但不想自购云服务器、配置域名与内网穿透的开发者，通过零服务器本地 MCP 运行时与可视化管理界面，提供目录权限隔离、风险拦截及本机多引擎 Agent 编排能力。原文见 <a href="https://juejin.cn/post/7719735351486873663" rel="noopener">https://juejin.cn/post/7719735351486873663</a>。</p>
+</article>
+</div>
+<h2 class="dept">Agent 工作流</h2><div class="cols">
+<article>
+<h3 class="serif">国内团队开源 Mirabase：为多 Agent 协作构建版本化共享上下文层</h3>
+<p>掘金 12月16日，项目团队发布一手开源介绍文章，正式开源面向多 Agent 协作网络的共享上下文基础设施 Mirabase（v0.11.4，Apache-2.0 协议），已发布至 npm、PyPI、Docker Hub 与 Homebrew，提供 CLI、152 个 REST API 以及 TypeScript、Python、Go 官方 SDK。</p>
+<p>针对多 Agent 协作中「网盘文件、向量库索引与孤立记忆失步」以及跨节点重复加载历史带来的高昂「上下文税」，Mirabase 采用不可变版本化源文件作为唯一事实源，自动派生检索索引与长期记忆，并在源文件更新时自动标记替换旧记忆（`replaced_by`）；同时提供 Context Compiler 与原生 MCP 工具 `mira.context`，可在严格 Token 预算内为多个异构 Agent 按需组装可追溯出处的上下文。原文见 <a href="https://juejin.cn/post/7719716403377668132" rel="noopener">https://juejin.cn/post/7719716403377668132</a>。</p>
+</article>
+<article>
+<h3 class="serif">掘金一手实跑与社区手册：梳理 MCP、子 Agent、工作流、Skill 与 Hook 协作边界</h3>
+<p>掘金 12月17日发布的一手实跑文章《[DeepSeek Harness] 第十篇》，以「审查项目 README、核验启动命令、保持原文件不动并将建议写入报告」为统一基准任务，在相同 `sdk` Profile 与独立临时仓库副本下，拆解并实测对比了 MCP 外部工具、子 Agent、流水线工作流、Skill 与 Hook 五种机制的适用边界。</p>
+<p>同日，掘金另有开发者发布对国内开源社区 Datawhale 开源手册《How-Agentic：从零开始设计智能体》（CC BY-NC-SA 4.0，共 10 章）的系统拆解，梳理了 2026 年智能体架构设计与工程落地方法，便于研发团队对照选型。实跑文章见 <a href="https://juejin.cn/post/7720151528857976870" rel="noopener">https://juejin.cn/post/7720151528857976870</a>，手册解读见 <a href="https://juejin.cn/post/7719776017951572002" rel="noopener">https://juejin.cn/post/7719776017951572002</a>。</p>
+</article>
+</div>
+<h2 class="dept">主要来源</h2>
+<div class="source">HappyWan上线爆火，阿里巴巴MaaS ARR提前3个月完成本财年目标 · 中国证券报·中证网 · 12月17日 19:48 GMT+8<br><a href="https://www.cs.com.cn/ssgs/01/2026/12/17/detail_2026121710060047.html" rel="noopener">https://www.cs.com.cn/ssgs/01/2026/12/17/detail_2026121710060047.html</a></div>
+<div class="source">可以给“大肥鱼”打电话了，DeepSeek 语音聊天功能上线 · IT之家 · 12月17日 23:53 GMT+8<br><a href="https://www.ithome.com/1/043/783.htm" rel="noopener">https://www.ithome.com/1/043/783.htm</a></div>
+<div class="source">腾讯混元发布Hy Image3.5 · 证券时报（人民财讯） · 12月17日 10:50 GMT+8<br><a href="https://www.stcn.com/article/detail/4384827.html" rel="noopener">https://www.stcn.com/article/detail/4384827.html</a></div>
+<div class="source">大模型服务平台 TokenHub Hy 生图调用指南 · 腾讯云官方文档 · 更新于 12月16日 21:58 GMT+8<br><a href="https://cloud.tencent.com/document/product/1823/135745" rel="noopener">https://cloud.tencent.com/document/product/1823/135745</a></div>
+<div class="source">擎羽开放 Fi-1-Preview：36B 具身 VLM 跨本体零样本，单任务推理成本不到 7 分钱 · 觉醒AI知识库 · 更新于 12月18日<br><a href="https://www.jxxy.net/ai/articles/feagine-fi-1-preview-36b-physical-vlm-cross-embodiment-zero-shot-libero-pro-2-0-86-5-0-01-per-task-free-api-2026-12-17/" rel="noopener">https://www.jxxy.net/ai/articles/feagine-fi-1-preview-36b-physical-vlm-cross-embodiment-zero-shot-libero-pro-2-0-86-5-0-01-per-task-free-api-2026-12-17/</a></div>
+<div class="source">正行创新开源模型 Lento 1.0：首次提出物理世界接口概念，真机端到端闭环决策迈入亚秒级 · 中国经济新闻网（央广网） · 12月17日 10:32 GMT+8<br><a href="https://www.cet.com.cn/cms/show-10686051.html" rel="noopener">https://www.cet.com.cn/cms/show-10686051.html</a></div>
+<div class="source">覆盖 2.5 亿+真实源码，AnySearch 全面升级代码搜索能力 · 量子位 · 12月17日 13:39 GMT+8<br><a href="https://www.qbitai.com/2026/12/517687.html" rel="noopener">https://www.qbitai.com/2026/12/517687.html</a></div>
+<div class="source">本地跑大模型提速 1.6 倍：谷歌联手英伟达、苹果、英特尔，打通全平台 AI 算力 · IT之家 · 12月18日 07:24 GMT+8<br><a href="https://www.ithome.com/1/043/801.htm" rel="noopener">https://www.ithome.com/1/043/801.htm</a></div>
+<div class="source">别把整个 Obsidian 库直接喂给 AI：用本地 stdio MCP 实现 Markdown 章节级授权、SHA-256 溯源与并排人工合入 · 掘金（长弧科技团队） · 12月17日<br><a href="https://juejin.cn/post/7719850892510822419" rel="noopener">https://juejin.cn/post/7719850892510822419</a></div>
+<div class="source">开源 LocalMCP：零服务器一键连通云端 Gemini / ChatGPT 与本机多引擎 Agent 编排 · 掘金（开发者一手发布） · 12月16日<br><a href="https://juejin.cn/post/7719735351486873663" rel="noopener">https://juejin.cn/post/7719735351486873663</a></div>
+<div class="source">为什么我们开源了 Mirabase：构建多 Agent 协作的共享上下文层 · 掘金（Mirabase 团队） · 12月16日<br><a href="https://juejin.cn/post/7719716403377668132" rel="noopener">https://juejin.cn/post/7719716403377668132</a></div>
+<div class="source">[DeepSeek Harness] 第十篇 · MCP 外部工具、子 Agent、工作流、Skill 与 Hook · 掘金（开发者一手实跑） · 12月17日<br><a href="https://juejin.cn/post/7720151528857976870" rel="noopener">https://juejin.cn/post/7720151528857976870</a></div>
+<div class="source">Agent 前沿拆解：Datawhale 开源 how-agentic，10 章讲透 2026 年的智能体设计与落地 · 掘金（开源手册解读） · 12月17日<br><a href="https://juejin.cn/post/7719776017951572002" rel="noopener">https://juejin.cn/post/7719776017951572002</a></div>
+<div class="foot"><a href="../">往期目录</a><a href="#masthead">回到报头</a></div>
+</div>
+</body>
+</html>
