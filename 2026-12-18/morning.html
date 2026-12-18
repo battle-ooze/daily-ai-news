@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日AI早报｜2026年12月18日星期五</title>
+<style>
+:root{--bg:#fbfaf6;--fg:#1a1a1a;--muted:#555;--faint:#777;--rule:#c9c4b8;--subtle:#e3dfd5;--link:#1a1a1a;}
+@media (prefers-color-scheme: dark){:root{--bg:#151515;--fg:#e8e6e1;--muted:#aaa;--faint:#8f8f8f;--rule:#3a3a3a;--subtle:#2a2a2a;--link:#e8e6e1;}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",system-ui,sans-serif;line-height:1.7;font-size:16px}
+.page{max-width:76rem;margin:0 auto;padding:1.25rem 1rem 3rem}
+.serif{font-family:"Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC","SimSun",serif}
+.rule-double{border-top:1px solid var(--fg);border-bottom:1px solid var(--fg);height:5px}
+.rule-thick{border-top:2px solid var(--fg)}
+.rule-thin{border-top:1px solid var(--rule)}
+.nameplate{font-size:clamp(2.4rem,7vw,4.2rem);font-weight:600;line-height:1.15;letter-spacing:.18em;text-align:center;padding:1.05rem .18em 0.85rem 0;margin:0}
+.dateline{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.4rem 1rem;font-size:.85rem;color:var(--muted);padding:.5rem 0}
+.motto{font-size:.85rem;color:var(--faint);text-align:center;padding:.45rem 0;letter-spacing:.08em}
+.dept{font-size:1rem;font-weight:600;letter-spacing:.18em;text-align:center;margin:1.75rem 0 1rem;padding:.45rem 0;border-top:2px solid var(--fg);border-bottom:1px solid var(--rule)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,28rem),1fr));column-gap:1.75rem;row-gap:1.25rem;align-items:start}
+article{min-width:0;padding-bottom:1rem;border-bottom:1px solid var(--subtle)}
+h3{font-size:1.2rem;line-height:1.45;font-weight:600;margin:0 0 .55rem}
+p{margin:0 0 .7rem}
+.lead p{font-size:1.02rem}
+a{color:var(--link);text-decoration:underline;overflow-wrap:anywhere}
+.source{font-size:.85rem;color:var(--muted);margin:0 0 .65rem}
+.foot{margin-top:2rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 1rem;font-size:.85rem;color:var(--muted);border-top:1px solid var(--rule);padding-top:.75rem}
+.foot a{color:var(--muted)}
+.archive{list-style:none;padding:0;margin:0}
+.archive li{padding:.8rem 0;border-bottom:1px solid var(--subtle)}
+.archive .d{font-weight:600}
+.badge{display:inline-block;border:1px solid var(--rule);border-radius:3px;padding:0 .45em;font-size:.8rem;margin:0 .4rem;color:var(--muted)}
+.archive .s{color:var(--muted);font-size:.92rem;margin-top:.2rem}
+</style>
+</head>
+<body id="top">
+<div class="page">
+<header id="masthead">
+<div class="rule-double"></div>
+<h1 class="nameplate serif">每日AI早报</h1>
+<div class="rule-thick"></div>
+<div class="dateline"><span>2026年12月18日星期五</span><span>早刊</span><span>亚洲/香港时间（GMT+8）</span></div>
+<div class="rule-thin"></div>
+<div class="motto">只收录能核对到来源的消息</div>
+<div class="rule-double"></div>
+</header>
+<h2 class="dept">今日导读</h2><div class="lead">
+<p>行业与模型方面，Mistral 联合 NVIDIA 发布开源权重预览模型 Mistral 5 Flash 与 Nano，Artificial Analysis 评测称 Mistral 5 Flash 为目前中国以外领先的开源权重模型；Anthropic 公开首批数百条分子生物学候选发现「Claude Conjectures」，并提供最高 1 亿美元科研资助；Perplexity 推出跨本地、远程与云端的编程智能体 Perplexity for Engineering，其 CLI 在 Artificial Analysis 编程智能体榜单上以 60 分与 GitHub Copilot Fusion 并列第一。</p>
+<p>编程工具与企业合规方面，Claude Code 桌面端支持任务执行中即时回复消息而不中断运行；Claude Platform 与 Vercel AI Gateway 同日强化零数据留存（ZDR）企业能力；Exa 插件正式接入 ChatGPT 与 Codex，提供智能体网页搜索。</p>
+<p>前端与开源方面，TypeScript 7.1 正式发布，带来性能与内存优化及实验性 WebAssembly 支持；Node.js 26.15.1 紧急修复 JSON.parse() 严重漏洞（CVE-2026-143945）；Next.js 宣布 2027 年初的 Next.js 17 将移除 webpack 支持，由 Turbopack 成为唯一打包器。</p>
+<p>Agent 工作流方面，Claude Code 团队连发两篇官方长文，分别介绍长会话时代的仓库护栏与 on-stop 校验 hook 配置，以及用定时任务维护「常驻 Artifacts」的协作做法；Cognition 披露了在 Devin 框架中评估并引入 Gemini 4 Neon 接管部分 Opus 5.5 任务的指标体系。</p>
+</div>
+<h2 class="dept">AI 要闻</h2><div class="cols">
+<article>
+<h3 class="serif">Anthropic 推出「Claude Conjectures」，提供最高 1 亿美元科研资助</h3>
+<p>Anthropic 官方账号 @AnthropicAI 于 12月18日 01:21 GMT+8 宣布，公司与 Claude 合作在分子生物学领域生成了数万条候选发现。现已率先公开其中数百条「Claude Conjectures」，并设立最高 1 亿美元的资助资金，支持科学家对这些候选发现开展实验验证。</p>
+<p>以上为 Anthropic 官方发布。原帖见 <a href="https://x.com/AnthropicAI/status/2133613460378243115" rel="noopener">https://x.com/AnthropicAI/status/2133613460378243115</a>，专题页见 <a href="https://www.anthropic.com/conjectures" rel="noopener">https://www.anthropic.com/conjectures</a>。</p>
+</article>
+<article>
+<h3 class="serif">Perplexity 推出 Perplexity for Engineering，进军跨环境编程智能体</h3>
+<p>Perplexity 官方账号 @perplexity_ai 于 12月18日 01:39 GMT+8 宣布推出 Perplexity for Engineering。官方介绍，该产品定位为可横跨本地开发环境、远程机器与云端运行的编程智能体，支持在单一工作区内编排前沿模型与持久化「Teammates」。</p>
+<p>以上为官方发布，其配套 CLI 的独立编程评测成绩详见下方评测栏目。原帖见 <a href="https://x.com/perplexity_ai/status/2133618005741645871" rel="noopener">https://x.com/perplexity_ai/status/2133618005741645871</a>。</p>
+</article>
+<article>
+<h3 class="serif">Meta 开放 Muse Realtime Voice API；DeepMind 发布生物医学开源嵌入模型</h3>
+<p>AI at Meta 官方账号 @AIatMeta 于 12月18日 02:11 GMT+8 宣布，驱动 Muse 语音交互的实时端到端语音系统 Muse Realtime Voice 现已通过 Meta Model API 向开发者开放。该系统将对话语音模型与推理及智能体文本后端结合，当请求需要调用工具或更高智能时，可将任务委派给 Muse 模型或开发者自有智能体在后台运行，同时保持语音对话不中断。</p>
+<p>同日 01:00 GMT+8，Google DeepMind 官方账号 @GoogleDeepMind 宣布推出基于 Gemma 4 构建的开放模型 EmbeddingGemma for Biomedicine，支持医疗健康应用在安全内网中统一检索 X 光片、临床笔记与诊疗指南。</p>
+<p>以上均为官方发布。Meta 原帖见 <a href="https://x.com/AIatMeta/status/2133626130967965841" rel="noopener">https://x.com/AIatMeta/status/2133626130967965841</a>，DeepMind 原帖见 <a href="https://x.com/GoogleDeepMind/status/2133608262620561906" rel="noopener">https://x.com/GoogleDeepMind/status/2133608262620561906</a>。</p>
+</article>
+</div>
+<h2 class="dept">新模型与独立评测</h2><div class="cols">
+<article>
+<h3 class="serif">Mistral 联合 NVIDIA 发布 Mistral 5 Flash 与 Nano 预览版，居中国以外开源权重首位</h3>
+<p>Mistral 官方账号 @MistralAI 于 12月18日 02:26 GMT+8 宣布推出两款开源权重预览模型 Mistral 5 Flash 与 Mistral 5 Nano（代号 NemoChonks），由 Mistral 与 NVIDIA 在 Nemotron 4 基座模型上联合预训练完成。其中 Flash 为 422B 总参 / 24B 激活参数，Nano 为 95B 总参 / 7B 激活参数，均支持 1M token 上下文与图文输入、文本输出，提供 Low / High / Max 三档推理力度。</p>
+<p>独立评测机构 Artificial Analysis 于 03:09 GMT+8 公布评测：Mistral 5 Flash（max）在 Intelligence Index 上获得 40 分，成为目前中国以外研发的最高分开源权重模型（较 Mistral Large 4 提升 14 分，领先 Amazon Ergo 的 38 分），在全部开源权重模型中排第三；Mistral 5 Nano（max）获 36 分排第五，单任务成本 0.48 美元。两款模型在 Cyber Index 上分别拿到 65 分与 64 分；在 Coding Agent Index（Mistral Vibe 环境下）中，Flash 得 43 分（单任务 0.67 美元），Nano 得 31 分（单任务 0.35 美元）。</p>
+<p>定价方面，Flash API 为每百万输入/输出 token 0.21/0.60 美元，Nano 为 0.105/0.30 美元，已上线 Mistral API、OpenRouter 与 Mistral Vibe 付费计划。许可采用修改版 MIT 协议（Mistral 5 Ecosystem Open-Weight License），年营收超 10 亿美元的企业或提供模型即服务（MaaS）业务需另行获取商业授权。</p>
+<p>以上结合官方公告与独立评测。Mistral 原帖见 <a href="https://x.com/MistralAI/status/2133629913743663493" rel="noopener">https://x.com/MistralAI/status/2133629913743663493</a>，NVIDIA 原帖见 <a href="https://x.com/NVIDIAAI/status/2133635804648128539" rel="noopener">https://x.com/NVIDIAAI/status/2133635804648128539</a>，Artificial Analysis 评测见 <a href="https://x.com/ArtificialAnlys/status/2133640764735598733" rel="noopener">https://x.com/ArtificialAnlys/status/2133640764735598733</a>。</p>
+</article>
+<article>
+<h3 class="serif">Artificial Analysis 编程智能体榜单：Perplexity CLI 以 60 分与 GitHub Copilot Fusion 并列第一</h3>
+<p>独立评测机构 Artificial Analysis 于 12月18日 01:56 GMT+8 公布，Perplexity CLI 在 Coding Agent Index 上拿到 60 分，与 GitHub Copilot Fusion（max）并列第一。其核心方案是用 Gemini 4 Carbon（high）执行任务，并搭配 Claude Opus 5.5（max）担任「critic（审查者）」。</p>
+<p>评测显示，该双模型组合比单独在 Antigravity CLI 中运行 Gemini 4 Carbon（55 分）高出 5 分，也高于单独在 Claude Code 中运行 Opus 5.5（58 分）；主要增量来自 FrontierCode-AA 2.0（46%，单跑 Gemini 4 Carbon 为 38%）。成本方面，Perplexity CLI 单任务总成本为 10.92 美元（其中 Opus 5.5 审查者占 2.79 美元），约为 GitHub Copilot Fusion 的 2.6 倍。</p>
+<p>以上为独立评测数据。原帖见 <a href="https://x.com/ArtificialAnlys/status/2133622264377847972" rel="noopener">https://x.com/ArtificialAnlys/status/2133622264377847972</a>。</p>
+</article>
+<article>
+<h3 class="serif">语音与决策独立榜单更新：Meta Muse 位列第 5，Salesforce Koa Decisions 登顶</h3>
+<p>Artificial Analysis 于 12月18日 02:38 GMT+8 公布，Meta 新开放的 Muse Realtime Voice 在 Speech to Speech Index 上以 86.6 分排名第 5（𝜏-Voice 2.0 为 83.8%，Speech Agent Arena 任务成功率 82.7%，首音频延迟 0.88 秒），输入音频成本为每小时 1.41 美元（单任务约 0.007 美元），不到前 7 名中其他任意模型成本的一半。</p>
+<p>此外，该机构于 12月17日 22:19 GMT+8 公布，Salesforce Agentforce 推出的首个决策模型 Koa Decisions（Preview）在 Decision Index v2.1 上以 81 分首次登顶第一。</p>
+<p>以上为独立评测数据。Muse 评测见 <a href="https://x.com/ArtificialAnlys/status/2133633029809876997" rel="noopener">https://x.com/ArtificialAnlys/status/2133633029809876997</a>，Koa Decisions 评测见 <a href="https://x.com/ArtificialAnlys/status/2133567675209040031" rel="noopener">https://x.com/ArtificialAnlys/status/2133567675209040031</a>。</p>
+</article>
+<article>
+<h3 class="serif">Artificial Analysis 推出 Optima CLI，可在终端构建并运行自定义评测</h3>
+<p>Artificial Analysis 于 12月18日 07:23 GMT+8 宣布推出命令行工具 Optima CLI。开发者可直接从本地文件构建自定义基准测试、在终端发起评测并查看结果，兼容 Claude Code、Codex 及通用编程智能体；每次运行结果都会同步到 Optima 网页看板，方便检查完整执行轨迹与统计分析。</p>
+<p>以上为官方发布。原帖见 <a href="https://x.com/ArtificialAnlys/status/2133704785593614661" rel="noopener">https://x.com/ArtificialAnlys/status/2133704785593614661</a>。</p>
+</article>
+</div>
+<h2 class="dept">编程助手工具与额度</h2><div class="cols">
+<article>
+<h3 class="serif">Claude Code 桌面端支持任务运行中即时回复；桌面端公测全局语音「Quick Write」</h3>
+<p>Claude 开发者账号 @ClaudeDevs 于 12月18日 04:13 GMT+8 宣布，Claude Code 桌面应用现已支持在任务执行过程中即时回复用户消息：开发者可在其工作期间追问进度或补充需求，Claude 会快速回应且不中断当前任务。该功能正分批推送，需更新桌面客户端。</p>
+<p>同日 02:03 GMT+8，@claudeai 宣布 Claude 桌面应用推出全局语音速写功能「Quick Write」公测，覆盖 Free、Pro、Max 与 Ultra 全部计划：用户在电脑几乎任意应用中按住快捷键即可语音输入，或直接让 Claude 帮忙起草回复。</p>
+<p>以上均为 Anthropic 官方发布。Claude Code 更新见 <a href="https://x.com/ClaudeDevs/status/2133656801111679125" rel="noopener">https://x.com/ClaudeDevs/status/2133656801111679125</a>，Quick Write 见 <a href="https://x.com/claudeai/status/2133624240683589660" rel="noopener">https://x.com/claudeai/status/2133624240683589660</a>。</p>
+</article>
+<article>
+<h3 class="serif">Claude Platform 与 Vercel AI Gateway 同日强化零数据留存（ZDR）能力</h3>
+<p>@claudeai 于 12月18日 03:07 GMT+8 宣布，基于 Claude Platform 构建产品的公司现可向符合条件的企业客户提供零数据留存（ZDR）与 Enterprise Frontier Safeguards，即日起进入公开测试。</p>
+<p>同日 02:45 GMT+8，Vercel 官方账号 @vercel 宣布 AI Gateway 正式上线「Audited ZDR」层级，允许团队将模型请求严格限定在具备公开第三方零数据留存审计报告的供应商范围内。</p>
+<p>以上均为官方发布。Claude Platform 公告见 <a href="https://x.com/claudeai/status/2133640163351777650" rel="noopener">https://x.com/claudeai/status/2133640163351777650</a>，Vercel 公告见 <a href="https://x.com/vercel/status/2133634668465418525" rel="noopener">https://x.com/vercel/status/2133634668465418525</a>。</p>
+</article>
+<article>
+<h3 class="serif">Exa 插件登陆 ChatGPT 与 Codex，带来智能体网页搜索</h3>
+<p>OpenAI 开发者账号 @OpenAIDevs 于 12月18日 06:28 GMT+8 发文介绍，Exa 插件现已将智能体网页搜索能力带入 ChatGPT 与 Codex。帖子同时提到，Exa 团队使用 OpenAI 模型构建了 ATLAS 基准，用于评测智能体在互联网上查找答案的表现。</p>
+<p>以上为官方发布。原帖见 <a href="https://x.com/OpenAIDevs/status/2133690825628688765" rel="noopener">https://x.com/OpenAIDevs/status/2133690825628688765</a>。</p>
+</article>
+</div>
+<h2 class="dept">前端与开源</h2><div class="cols">
+<article>
+<h3 class="serif">TypeScript 7.1 正式发布：速度与内存进一步优化，新增模块化 API 与实验性 Wasm 支持</h3>
+<p>TypeScript 官方账号 @typescript 于 12月18日 05:52 GMT+8 宣布 TypeScript 7.1 正式发布。官方介绍，此版本引入一等公民 content mappers、显著的编译速度与内存占用优化、全新模块化 API 以及实验性 WebAssembly 支持，可通过 npm install -D typescript 安装升级。</p>
+<p>以上为微软 TypeScript 团队官方发布。原帖见 <a href="https://x.com/typescript/status/2133681668548641192" rel="noopener">https://x.com/typescript/status/2133681668548641192</a>，发布说明见 <a href="https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/" rel="noopener">https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/</a>。</p>
+</article>
+<article>
+<h3 class="serif">Node.js 26.15.1 安全版本紧急发布，修复 JSON.parse() 严重漏洞</h3>
+<p>Node.js 官方账号 @nodejs 于 12月18日 02:51 GMT+8 发布安全更新公告：Node.js 26.15.1 现已可用，修复了 JSON.parse() 中的严重级别漏洞（CVE-2026-143945）。官方建议所有 26.x 分支用户尽快升级至 26.15.1 或更高版本，并明确说明 Node.js 24.x 与 22.x 分支不受该漏洞影响。</p>
+<p>以上为官方安全公告。原帖见 <a href="https://x.com/nodejs/status/2133636197192810696" rel="noopener">https://x.com/nodejs/status/2133636197192810696</a>。</p>
+</article>
+<article>
+<h3 class="serif">Next.js 宣布：2027 年初 Next.js 17 将移除 webpack，Turbopack 成为唯一打包器</h3>
+<p>Next.js 官方账号 @nextjs 于 12月17日 18:29 GMT+8 宣布，目前超过 90% 的 Next.js 16 构建与开发会话已运行在 Turbopack 上。官方计划在 2027 年初发布的 Next.js 17 中正式移除 webpack 支持，让 Turbopack 成为唯一打包器；为给团队留出迁移缓冲期，Next.js 16 的 LTS 支持周期将延长至 2028 年底。</p>
+<p>以上为官方路线图公告。原帖见 <a href="https://x.com/nextjs/status/2133509924525363627" rel="noopener">https://x.com/nextjs/status/2133509924525363627</a>。</p>
+</article>
+<article>
+<h3 class="serif">Bun 预告 bun build --dts；Chrome 150 详解零客户端 JS 乱序 HTML 流式传输</h3>
+<p>Bun 官方账号 @bunjavascript 于 12月17日 12:37 GMT+8 预告，下个版本将新增 bun build --dts 参数，支持在打包代码的同时自动生成对应的 .d.ts 类型声明文件。</p>
+<p>同日 23:14 GMT+8，Chromium 开发者账号 @ChromiumDev 分享了 Chrome 150 的乱序 HTML 流式传输（out-of-order HTML streaming）用法：服务端可先向浏览器下发首屏与主布局，再在同一份 HTML 响应中将慢速数据库查询结果或重型导航菜单流式注入对应位置，全程无需客户端 JavaScript。</p>
+<p>以上均为官方发布。Bun 原帖见 <a href="https://x.com/bunjavascript/status/2133421196863750396" rel="noopener">https://x.com/bunjavascript/status/2133421196863750396</a>，ChromiumDev 原帖见 <a href="https://x.com/ChromiumDev/status/2133581717835296842" rel="noopener">https://x.com/ChromiumDev/status/2133581717835296842</a>。</p>
+</article>
+</div>
+<h2 class="dept">Agent 工作流</h2><div class="cols">
+<article>
+<h3 class="serif">Claude Code 官方长文：长会话时代的最佳实践从「写提示词」转向「仓库与护栏配置」</h3>
+<p>@ClaudeDevs 于 12月18日 05:36 GMT+8 发布官方深度指南《Rethinking Claude Code best practices》，系统总结模型能力增强、会话时长拉长后的工程化配置做法。文章指出，重点已从反复叮嘱提示词转向把仓库环境与自动校验搭好：清理过时的规则说明、启用 Auto Mode 并为不可逆操作单独设立 Deny 规则、在受限网络沙箱或云端环境中运行长会话。</p>
+<p>在质量门禁上，指南给出了可落地的闭环配置：先写测试并允许 Claude 运行应用；通过 .claude/hooks/on-stop.sh 在会话结束前自动跑测试，若未通过则把失败信息反馈给 Claude 打回重做（连续三次失败后才停止）；在 PR 阶段配合统一 CI、CODEOWNERS 保护以及自动 PR 审查，让长时自主运行的结果可被团队直接信任。</p>
+<p>以上为 Anthropic 官方工程实践分享。原帖见 <a href="https://x.com/ClaudeDevs/status/2133677663692947473" rel="noopener">https://x.com/ClaudeDevs/status/2133677663692947473</a>，全文见 <a href="https://claude.dev/blog/rethinking-claude-code-best-practices/" rel="noopener">https://claude.dev/blog/rethinking-claude-code-best-practices/</a>。</p>
+</article>
+<article>
+<h3 class="serif">Claude Code 团队分享 Artifacts 协作法：区分「常驻看板」与「一次性产物」</h3>
+<p>@ClaudeDevs 于 12月18日 03:07 GMT+8 发文介绍内部如何使用 Artifacts 验证假设、拍板设计决策、追踪实时 KPI 并运行自动更新的代码审查队列。</p>
+<p>文章给出的核心经验是「先定生命周期再生成」：团队会持续回访的「常驻产物」（例如包含目标、里程碑、负责人与规则的项目追踪表）必须指定负责人，并交由定时任务（routine）结合实时数据自动维护；而会议简报这类「一次性产物」用完提取结论即可丢弃，避免团队文档库被过期页面淹没。</p>
+<p>以上为官方团队实践分享。原帖见 <a href="https://x.com/ClaudeDevs/status/2133640119160598638" rel="noopener">https://x.com/ClaudeDevs/status/2133640119160598638</a>，全文见 <a href="https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts" rel="noopener">https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts</a>。</p>
+</article>
+<article>
+<h3 class="serif">多模型路由与委派实践：Devin 评估引入 Gemini 4 Neon，Vercel CEO 分享子任务委派配置</h3>
+<p>Cognition 官方账号 @cognition 于 12月18日 03:21 GMT+8 转发其团队报告，说明为何在 Devin 的运行框架中引入 Google Gemini 4 Neon 来接管原本路由给 Opus 5.5 的大量任务。报告介绍，团队在非企业会话中采用随机分流，结合 PR 合并率、会话时长以及基于 LLM 裁判的「任务完整度」「用户纠偏次数」「越界改动（scope overreach）」等生产信号做灰度放量，弥补公开基准难以反映真实交互体验的盲区。</p>
+<p>同日 03:55 GMT+8，Vercel CEO Guillermo Rauch（@rauchg）分享了另一条多模型协作技巧：把轻量快模型作为前沿大模型的委派互补，具体做法是在 ~/.fx/AGENTS.md 中写入提示，除非委派任务复杂度很高，否则默认将子智能体任务交给 deepseek/deepseek-v4.1-flash-1214 执行。</p>
+<p>以上为官方报告与一手开发者经验。Cognition 原帖见 <a href="https://x.com/cognition/status/2133643714304323878" rel="noopener">https://x.com/cognition/status/2133643714304323878</a>，Guillermo Rauch 原帖见 <a href="https://x.com/rauchg/status/2133652411235614906" rel="noopener">https://x.com/rauchg/status/2133652411235614906</a>。</p>
+</article>
+</div>
+<h2 class="dept">主要来源</h2>
+<div class="source">Anthropic：发布 Claude Conjectures 并提供最高 1 亿美元科研资助 · X · @AnthropicAI · 12月18日 01:21 GMT+8<br><a href="https://x.com/AnthropicAI/status/2133613460378243115" rel="noopener">https://x.com/AnthropicAI/status/2133613460378243115</a></div>
+<div class="source">Anthropic：Claude Conjectures 专题页 · Anthropic · 官方页面<br><a href="https://www.anthropic.com/conjectures" rel="noopener">https://www.anthropic.com/conjectures</a></div>
+<div class="source">Perplexity：推出 Perplexity for Engineering · X · @perplexity_ai · 12月18日 01:39 GMT+8<br><a href="https://x.com/perplexity_ai/status/2133618005741645871" rel="noopener">https://x.com/perplexity_ai/status/2133618005741645871</a></div>
+<div class="source">AI at Meta：通过 Meta Model API 向开发者开放 Muse Realtime Voice · X · @AIatMeta · 12月18日 02:11 GMT+8<br><a href="https://x.com/AIatMeta/status/2133626130967965841" rel="noopener">https://x.com/AIatMeta/status/2133626130967965841</a></div>
+<div class="source">Google DeepMind：发布生物医学开放模型 EmbeddingGemma for Biomedicine · X · @GoogleDeepMind · 12月18日 01:00 GMT+8<br><a href="https://x.com/GoogleDeepMind/status/2133608262620561906" rel="noopener">https://x.com/GoogleDeepMind/status/2133608262620561906</a></div>
+<div class="source">Mistral AI：发布 Mistral 5 Nano 与 Flash（NemoChonks） · X · @MistralAI · 12月18日 02:26 GMT+8<br><a href="https://x.com/MistralAI/status/2133629913743663493" rel="noopener">https://x.com/MistralAI/status/2133629913743663493</a></div>
+<div class="source">NVIDIA AI：基于 Nemotron 4 基座联合训练 NemoChonks · X · @NVIDIAAI · 12月18日 02:49 GMT+8<br><a href="https://x.com/NVIDIAAI/status/2133635804648128539" rel="noopener">https://x.com/NVIDIAAI/status/2133635804648128539</a></div>
+<div class="source">Artificial Analysis：Mistral 5 Flash 与 Nano 独立评测 · X · @ArtificialAnlys · 12月18日 03:09 GMT+8<br><a href="https://x.com/ArtificialAnlys/status/2133640764735598733" rel="noopener">https://x.com/ArtificialAnlys/status/2133640764735598733</a></div>
+<div class="source">Artificial Analysis：Perplexity CLI 在 Coding Agent Index 上并列第一 · X · @ArtificialAnlys · 12月18日 01:56 GMT+8<br><a href="https://x.com/ArtificialAnlys/status/2133622264377847972" rel="noopener">https://x.com/ArtificialAnlys/status/2133622264377847972</a></div>
+<div class="source">Artificial Analysis：Meta Muse Realtime Voice 语音评测结果 · X · @ArtificialAnlys · 12月18日 02:38 GMT+8<br><a href="https://x.com/ArtificialAnlys/status/2133633029809876997" rel="noopener">https://x.com/ArtificialAnlys/status/2133633029809876997</a></div>
+<div class="source">Artificial Analysis：Salesforce Koa Decisions (Preview) 登顶 Decision Index v2.1 · X · @ArtificialAnlys · 12月17日 22:19 GMT+8<br><a href="https://x.com/ArtificialAnlys/status/2133567675209040031" rel="noopener">https://x.com/ArtificialAnlys/status/2133567675209040031</a></div>
+<div class="source">Artificial Analysis：推出命令行评测工具 Optima CLI · X · @ArtificialAnlys · 12月18日 07:23 GMT+8<br><a href="https://x.com/ArtificialAnlys/status/2133704785593614661" rel="noopener">https://x.com/ArtificialAnlys/status/2133704785593614661</a></div>
+<div class="source">ClaudeDevs：Claude Code 桌面端支持任务运行期间即时回复消息 · X · @ClaudeDevs · 12月18日 04:13 GMT+8<br><a href="https://x.com/ClaudeDevs/status/2133656801111679125" rel="noopener">https://x.com/ClaudeDevs/status/2133656801111679125</a></div>
+<div class="source">Claude：桌面端公测全局语音输入与起草功能 Quick Write · X · @claudeai · 12月18日 02:03 GMT+8<br><a href="https://x.com/claudeai/status/2133624240683589660" rel="noopener">https://x.com/claudeai/status/2133624240683589660</a></div>
+<div class="source">Claude：Claude Platform 公测企业级 ZDR 与 Enterprise Frontier Safeguards · X · @claudeai · 12月18日 03:07 GMT+8<br><a href="https://x.com/claudeai/status/2133640163351777650" rel="noopener">https://x.com/claudeai/status/2133640163351777650</a></div>
+<div class="source">Vercel：AI Gateway 上线 Audited ZDR · X · @vercel · 12月18日 02:45 GMT+8<br><a href="https://x.com/vercel/status/2133634668465418525" rel="noopener">https://x.com/vercel/status/2133634668465418525</a></div>
+<div class="source">OpenAI Devs：Exa 插件为 ChatGPT 与 Codex 带来智能体网页搜索 · X · @OpenAIDevs · 12月18日 06:28 GMT+8<br><a href="https://x.com/OpenAIDevs/status/2133690825628688765" rel="noopener">https://x.com/OpenAIDevs/status/2133690825628688765</a></div>
+<div class="source">TypeScript：宣布 TypeScript 7.1 正式发布 · X · @typescript · 12月18日 05:52 GMT+8<br><a href="https://x.com/typescript/status/2133681668548641192" rel="noopener">https://x.com/typescript/status/2133681668548641192</a></div>
+<div class="source">TypeScript 官方博客：Announcing TypeScript 7.1 · Microsoft DevBlogs · 12月17日<br><a href="https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/" rel="noopener">https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/</a></div>
+<div class="source">Node.js：发布 26.15.1 安全更新（CVE-2026-143945） · X · @nodejs · 12月18日 02:51 GMT+8<br><a href="https://x.com/nodejs/status/2133636197192810696" rel="noopener">https://x.com/nodejs/status/2133636197192810696</a></div>
+<div class="source">Next.js：Next.js 17 将移除 webpack 支持，Turbopack 成为唯一打包器 · X · @nextjs · 12月17日 18:29 GMT+8<br><a href="https://x.com/nextjs/status/2133509924525363627" rel="noopener">https://x.com/nextjs/status/2133509924525363627</a></div>
+<div class="source">Bun：下个版本支持 bun build --dts 自动生成类型声明 · X · @bunjavascript · 12月17日 12:37 GMT+8<br><a href="https://x.com/bunjavascript/status/2133421196863750396" rel="noopener">https://x.com/bunjavascript/status/2133421196863750396</a></div>
+<div class="source">ChromiumDev：Chrome 150 零客户端 JS 乱序 HTML 流式传输 · X · @ChromiumDev · 12月17日 23:14 GMT+8<br><a href="https://x.com/ChromiumDev/status/2133581717835296842" rel="noopener">https://x.com/ChromiumDev/status/2133581717835296842</a></div>
+<div class="source">ClaudeDevs：重新思考 Claude Code 长会话最佳实践 · X · @ClaudeDevs · 12月18日 05:36 GMT+8<br><a href="https://x.com/ClaudeDevs/status/2133677663692947473" rel="noopener">https://x.com/ClaudeDevs/status/2133677663692947473</a></div>
+<div class="source">Claude 官方博客：Rethinking Claude Code best practices · claude.dev · 官方长文<br><a href="https://claude.dev/blog/rethinking-claude-code-best-practices/" rel="noopener">https://claude.dev/blog/rethinking-claude-code-best-practices/</a></div>
+<div class="source">ClaudeDevs：Claude Code 团队如何使用 Artifacts · X · @ClaudeDevs · 12月18日 03:07 GMT+8<br><a href="https://x.com/ClaudeDevs/status/2133640119160598638" rel="noopener">https://x.com/ClaudeDevs/status/2133640119160598638</a></div>
+<div class="source">Anthropic 文章：How the Claude Code team uses Artifacts · Claude · 官方文章<br><a href="https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts" rel="noopener">https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts</a></div>
+<div class="source">Cognition：为何在 Devin 框架中引入 Google Gemini 4 Neon 替代部分 Opus 5.5 任务 · X · @cognition · 12月18日 03:21 GMT+8<br><a href="https://x.com/cognition/status/2133643714304323878" rel="noopener">https://x.com/cognition/status/2133643714304323878</a></div>
+<div class="source">Guillermo Rauch：在 AGENTS.md 中为子智能体委派 DeepSeek V4.1 Flash · X · @rauchg · 12月18日 03:55 GMT+8<br><a href="https://x.com/rauchg/status/2133652411235614906" rel="noopener">https://x.com/rauchg/status/2133652411235614906</a></div>
+<div class="foot"><a href="../">往期目录</a><a href="#masthead">回到报头</a></div>
+</div>
+</body>
+</html>
