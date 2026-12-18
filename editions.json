@@ -1,0 +1,16 @@
+[
+  {
+    "date": "2026-12-18",
+    "weekday": "星期五",
+    "edition": "morning",
+    "path": "2026-12-18/morning.html",
+    "summary": "行业与模型方面，Mistral 联合 NVIDIA 发布开源权重预览模型 Mistral 5 Flash 与 Nano，Artificial Analysis 评测称 Mistral 5 Flash 为目前中国以外领先的开源权重模型；A……"
+  },
+  {
+    "date": "2026-12-17",
+    "weekday": "星期四",
+    "edition": "evening",
+    "path": "2026-12-17/evening.html",
+    "summary": "字节跳动旗下火山引擎 12月16日在上海举行 FORCE 原动力大会，发布视频生成模型 Seedance 2.6、豆包大模型 Seed 2.2 Turbo 和世界模型 Seed-World 1.0 Preview，并介绍豆包工作的「AI……"
+  }
+]
