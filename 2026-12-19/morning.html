@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日AI早报｜2026年12月19日星期六</title>
+<style>
+:root{--bg:#fbfaf6;--fg:#1a1a1a;--muted:#555;--faint:#777;--rule:#c9c4b8;--subtle:#e3dfd5;--link:#1a1a1a;}
+@media (prefers-color-scheme: dark){:root{--bg:#151515;--fg:#e8e6e1;--muted:#aaa;--faint:#8f8f8f;--rule:#3a3a3a;--subtle:#2a2a2a;--link:#e8e6e1;}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",system-ui,sans-serif;line-height:1.7;font-size:16px}
+.page{max-width:76rem;margin:0 auto;padding:1.25rem 1rem 3rem}
+.serif{font-family:"Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC","SimSun",serif}
+.rule-double{border-top:1px solid var(--fg);border-bottom:1px solid var(--fg);height:5px}
+.rule-thick{border-top:2px solid var(--fg)}
+.rule-thin{border-top:1px solid var(--rule)}
+.nameplate{font-size:clamp(2.4rem,7vw,4.2rem);font-weight:600;line-height:1.15;letter-spacing:.18em;text-align:center;padding:1.05rem .18em 0.85rem 0;margin:0}
+.dateline{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.4rem 1rem;font-size:.85rem;color:var(--muted);padding:.5rem 0}
+.motto{font-size:.85rem;color:var(--faint);text-align:center;padding:.45rem 0;letter-spacing:.08em}
+.dept{font-size:1rem;font-weight:600;letter-spacing:.18em;text-align:center;margin:1.75rem 0 1rem;padding:.45rem 0;border-top:2px solid var(--fg);border-bottom:1px solid var(--rule)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,28rem),1fr));column-gap:1.75rem;row-gap:1.25rem;align-items:start}
+article{min-width:0;padding-bottom:1rem;border-bottom:1px solid var(--subtle)}
+h3{font-size:1.2rem;line-height:1.45;font-weight:600;margin:0 0 .55rem}
+p{margin:0 0 .7rem}
+.lead p{font-size:1.02rem}
+a{color:var(--link);text-decoration:underline;overflow-wrap:anywhere}
+.source{font-size:.85rem;color:var(--muted);margin:0 0 .65rem}
+.foot{margin-top:2rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 1rem;font-size:.85rem;color:var(--muted);border-top:1px solid var(--rule);padding-top:.75rem}
+.foot a{color:var(--muted)}
+.archive{list-style:none;padding:0;margin:0}
+.archive li{padding:.8rem 0;border-bottom:1px solid var(--subtle)}
+.archive .d{font-weight:600}
+.badge{display:inline-block;border:1px solid var(--rule);border-radius:3px;padding:0 .45em;font-size:.8rem;margin:0 .4rem;color:var(--muted)}
+.archive .s{color:var(--muted);font-size:.92rem;margin-top:.2rem}
+</style>
+</head>
+<body id="top">
+<div class="page">
+<header id="masthead">
+<div class="rule-double"></div>
+<h1 class="nameplate serif">每日AI早报</h1>
+<div class="rule-thick"></div>
+<div class="dateline"><span>2026年12月19日星期六</span><span>早刊</span><span>亚洲/香港时间（GMT+8）</span></div>
+<div class="rule-thin"></div>
+<div class="motto">只收录能核对到来源的消息</div>
+<div class="rule-double"></div>
+</header>
+<h2 class="dept">今日导读</h2><div class="lead">
+<p>模型与评测方面，Google 发布日常与并发子智能体主力模型 Gemini Helium，Artificial Analysis 评测显示其 xhigh 档在 Intelligence Index v5.1 上拿到 55 分追平 Claude Opus 5.5，而单任务成本仅约三分之一；Meta 按 Apache 2.0 开源 30B 稠密模型 Muse Glimmer 1.5，支持单张消费级 GPU 本地运行，以 31 分位居 50B 参数以下开源权重模型第一；Artificial Analysis 同步发布 Intelligence Index v5.1，并联手 Thinking Machines 推出面向模型微调智能体的 TinkerBench-AA。</p>
+<p>研发与工具方面，OpenAI 联合 Etched 演示 AI 在 28 小时内为训练数据之外的定制芯片从零写出 Kimi-K3 MLA 内核并优化至理论上限的 97%，同时 OpenAI 桌面电脑智能体 Skydive 现已支持 Windows；Anthropic 更新可验证推理原型 FlashProve，效率最高提升 30 倍；Claude Code 发布 v2.1.353，正式全面开放 MCP 服务器提供的 Skills；GitHub Copilot 与 Google Antigravity 同日全量接入 Gemini Helium。</p>
+<p>开源、MCP 与 Agent 工作流方面，Bun v1.5 正式发布，带来 Ahead-of-Time 机器码编译 `bun compile`（官方称已用于生产环境编译 Claude Code，内存与 CPU 占用均下降 40%）以及内置 `bun lint`/`bun check`/`bun fmt`；MCP 官方参考服务器发布 v2.9.0 安全更新，修复 `mcp-server-git` 与 `server-filesystem` 两处漏洞；Nuxt 在 nuxt.com/mcp 上线 MCP Events；Google DeepMind 展示 25 个 Gemini Helium 子 Agent 并行做 QA 的多智能体分工，Perplexity 推出 12 个预置工程 Teammates，Railway 发布 Express 版本支持 Agent 复刻生产环境并行构建测试。</p>
+</div>
+<h2 class="dept">AI 要闻</h2><div class="cols">
+<article>
+<h3 class="serif">OpenAI 联合 Etched 用 AI 在 28 小时内为定制芯片写出 Kimi-K3 MLA 内核，达理论上限 97%</h3>
+<p>OpenAI 官方账号 @OpenAI 于 12月19日 06:30 GMT+8 宣布，公司与芯片初创公司 @Etched 合作，让旗下模型在 Etched 定制芯片架构（不在模型训练数据内）上从零编写 Kimi-K3 MLA 内核，并在 28 小时内将其优化至预估性能上限的 97%。</p>
+<p>OpenAI 表示，这一早期结果表明 AI 能够加速新硬件的底层软件开发，并反过来提升运行 AI 本身的基础设施性能。以上为 OpenAI 官方发布，原帖见 <a href="https://x.com/OpenAI/status/2134053666172940345" rel="noopener">https://x.com/OpenAI/status/2134053666172940345</a>。</p>
+</article>
+<article>
+<h3 class="serif">Anthropic 更新可验证推理原型 FlashProve：效率最高提升 30 倍</h3>
+<p>Anthropic 官方账号 @AnthropicAI 于 12月19日 01:59 GMT+8 宣布更新可验证推理（provable inference）原型工具 FlashProve，用于帮助验证模型服务商实际运行的正是其声称的模型。</p>
+<p>新版 FlashProve 效率最高提升 30 倍，能够证明推理过程已启用安全护栏（safeguards），同时保持模型架构本身对外保密。以上为 Anthropic 官方发布，原帖见 <a href="https://x.com/AnthropicAI/status/2133985631860846733" rel="noopener">https://x.com/AnthropicAI/status/2133985631860846733</a>。</p>
+</article>
+<article>
+<h3 class="serif">OpenAI 分享 AI 辅助研究的人类监督早期发现，直面 Codex 决策可理解性问题</h3>
+<p>OpenAI 官方账号 @OpenAI 于 12月19日 04:01 GMT+8 发文称，即便在当下，研究人员也并不总能看清 Codex 在研发过程中具体做出了哪些选择。OpenAI 基于内部使用数据以及对研究员和项目经理的访谈，公开了 AI 辅助研究人类监督的早期发现。</p>
+<p>该研究重点考察智能体如何影响研究设计决策、量化人类对 Codex 会话与内部系统的理解程度，并说明模型如何协助人类做出关键决策，目标是在模型更深度参与科研推进的同时保留人类的可理解性。以上为 OpenAI 官方发布，原帖见 <a href="https://x.com/OpenAI/status/2134016302587035725" rel="noopener">https://x.com/OpenAI/status/2134016302587035725</a>。</p>
+</article>
+</div>
+<h2 class="dept">新模型与独立评测</h2><div class="cols">
+<article>
+<h3 class="serif">Google 发布 Gemini Helium：独立评测追平 Claude Opus 5.5，单任务成本仅约三分之一</h3>
+<p>Google AI 产品负责人 @OfficialLoganK 于 12月19日 00:35 GMT+8 宣布推出新模型 Gemini Helium，定位面向高并发负载、并行子智能体与复杂日常任务的主力模型，API 定价与 Gemini 4 Hydrogen 持平（输入 1.50 美元/百万 token、输出 7.50 美元/百万 token，缓存输入享 95% 折扣至 0.075 美元），支持 1M 上下文窗口及文本/图像/视频/语音输入，现已登陆 Gemini API、Google AI Studio、Google Antigravity 与 Gemini 应用。</p>
+<p>独立评测机构 @ArtificialAnlys 于 12月19日 01:06 GMT+8 公布实测：Gemini Helium（xhigh）在 Intelligence Index v5.1 中得分 55，领先 Hydrogen（xhigh，50）5 分、领先 GPT-6.2 Sol（max，54）1 分，与 Claude Opus 5.5（max，55）持平，而单任务成本仅 3.80 美元（约为 Opus 5.5 11.99 美元的 32%）；在 Terminal-Bench 4.1 达 62%、Terminal-Bench-Science 达 59%，并在 AA-Briefcase 演示文稿质量榜（Presentation Elo 1884）排名第一。不过评测也指出其 AA-Omniscience 幻觉率从 Hydrogen 的 8% 升至 18%（准确率则从 50% 提至 56%）。同期 @GoogleAI 汇总还提及了面向防御性网络安全任务的前沿专用模型 Gemini Titanium。</p>
+<p>以上为官方发布与独立评测。原帖见 <a href="https://x.com/OfficialLoganK/status/2133964274292982215" rel="noopener">https://x.com/OfficialLoganK/status/2133964274292982215</a>、<a href="https://x.com/ArtificialAnlys/status/2133972228161327373" rel="noopener">https://x.com/ArtificialAnlys/status/2133972228161327373</a> 及 <a href="https://x.com/GoogleAI/status/2134004771342168358" rel="noopener">https://x.com/GoogleAI/status/2134004771342168358</a>。</p>
+</article>
+<article>
+<h3 class="serif">Meta 开源 30B 模型 Muse Glimmer 1.5：单张消费级 GPU 可本地跑，居 50B 以下开源首位</h3>
+<p>Meta AI 官方账号 @AIatMeta 于 12月19日 05:16 GMT+8 宣布按 Apache 2.0 协议开源 30B 稠密权重模型 Muse Glimmer 1.5，并同步开源面向该模型优化的本地推理包 muse-inference，可在受支持的 Mac 或配备单张消费级 GPU 的 PC 上本地运行。Meta 称其完全重训后在智能体与编程任务上实现大幅跃升，且推理所需工具调用更少、本地运行更快。</p>
+<p>独立评测机构 @ArtificialAnlys 于 12月19日 05:32 GMT+8 公布测试结果：Muse Glimmer 1.5 在 Intelligence Index v5.1 获得 31 分，是 50B 参数以下得分最高的开源权重模型，领先次席 Qwen4 35B A3B（xhigh，24 分）7 分，且高于部分参数量超其 30 倍的万亿级开源模型（如 MiMo-V2.6-Pro 27 分、Mistral Large 4 24 分）。在编程与终端代理项上，其 Terminal-Bench 4.1 达 34.8%、FrontierCode-AA 2.0 达 26.2%。评测同时提醒，其世界知识项 AA-Omniscience 准确率为 21%（拒答率 51%，幻觉率降至 34%），偏重代理与编码而非百科记忆。</p>
+<p>以上为 Meta 官方发布与独立评测。原帖见 <a href="https://x.com/AIatMeta/status/2134035004175028414" rel="noopener">https://x.com/AIatMeta/status/2134035004175028414</a> 与 <a href="https://x.com/ArtificialAnlys/status/2134039172801605859" rel="noopener">https://x.com/ArtificialAnlys/status/2134039172801605859</a>。</p>
+</article>
+<article>
+<h3 class="serif">Artificial Analysis 升级 Intelligence Index v5.1，并联合推出微调智能体基准 TinkerBench-AA</h3>
+<p>独立评测机构 @ArtificialAnlys 于 12月18日 21:52 GMT+8 发布 Intelligence Index v5.1，引入端到端物理研究智能体基准 FrontierPhysics（替代 CritPt v2 Hard Subset），并升级 AutomationBench-AA 1.5 与智能体化 GDP.pdf v1.1。各模型平均分较 v5.0.2 下调约 3 分，但前三格局不变：Claude Fable 5.2（max，62）与 GPT-6.3 Astra（max，61）分差不足 0.2 分继续领跑，Gemini 4 Neon（xhigh，59）位列第三；开源权重榜首仍为 Kimi K3.1 Pro（43 分，Terminal-Bench 4.1 达 68.2%）。</p>
+<p>随后于 12月19日 06:32 GMT+8，@ArtificialAnlys 宣布与 Thinking Machines 合作托管 TinkerBench-AA 榜单：该基准要求 AI 智能体通过 Tinker API 自行挑选小规模现成模型并针对时间序列预测、图像描摹等真实任务完成微调，按微调后模型对推理成本与性能帕累托前沿的推进幅度打分。</p>
+<p>以上为独立评测机构官方发布。原帖见 <a href="https://x.com/ArtificialAnlys/status/2133923479317524905" rel="noopener">https://x.com/ArtificialAnlys/status/2133923479317524905</a> 与 <a href="https://x.com/ArtificialAnlys/status/2134054207741387171" rel="noopener">https://x.com/ArtificialAnlys/status/2134054207741387171</a>。</p>
+</article>
+</div>
+<h2 class="dept">编程助手工具与额度</h2><div class="cols">
+<article>
+<h3 class="serif">Claude Code 发布 v2.1.353：MCP 服务器 Skills 正式 GA，支持快捷键跳过受阻操作</h3>
+<p>Anthropic 官方仓库 anthropics/claude-code 于 12月19日 04:34 GMT+8 发布 v2.1.353。本次更新的核心变化包括：来自 MCP 服务器的 Skills 正式进入全面可用（GA）阶段；在非交互模式 `claude -p --output-format json` 中新增 `earlier_results` 字段，可在后台任务触发新一轮对话时保留前序轮次结果。</p>
+<p>终端交互方面，新增 `ctrl+x d` 快捷键，可直接拒绝被拦截的站点或命令并立即进入下一条提示；在 Ghostty 与 kitty 终端的全屏记录中新增图片缩略图点击放大及链接悬停提示（第三方模型托管环境除外）；同时加入 Claude Opus 4.1 退役提醒（Bedrock 将于 2027 年 1 月 8 日退役该模型）。以上为官方发布日志，见 <a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.353" rel="noopener">https://github.com/anthropics/claude-code/releases/tag/v2.1.353</a>。</p>
+</article>
+<article>
+<h3 class="serif">Gemini Helium 全量登陆 GitHub Copilot 与 Google Antigravity；Antigravity 更新 5 项远程体验</h3>
+<p>GitHub 官方账号 @github 于 12月19日 03:12 GMT+8 宣布，Google 的 Gemini Helium 现已在 GitHub Copilot 全面可用（GA），面向需要连续工具调用的智能体编程与多步开发工作流，覆盖 Copilot 应用、CLI 与 VS Code。</p>
+<p>同日 02:17 GMT+8，Google @antigravity 宣布向所有用户推送 Gemini Helium：官方称其在 High 思考档即可追平 Gemini Hydrogen 最高档智能分且输出 token 减少 40% 以上，内部编程测试中 Extra High 档编码轮次速度最高提升 2 倍。此外，@antigravity 于 12月18日 08:47 GMT+8 还面向 App、Web 与 CLI 推送了 5 项远程体验更新，包括侧边栏远程控制会话、语音听写、网页端实时语音（Live Voice）、增强网页文件查看器与 `/btw` 旁路提问。</p>
+<p>以上为 GitHub 与 Google 官方发布。原帖见 <a href="https://x.com/github/status/2134003867952034236" rel="noopener">https://x.com/github/status/2134003867952034236</a>、<a href="https://x.com/antigravity/status/2133990061561553301" rel="noopener">https://x.com/antigravity/status/2133990061561553301</a> 及 <a href="https://x.com/antigravity/status/2133725794681725145" rel="noopener">https://x.com/antigravity/status/2133725794681725145</a>。</p>
+</article>
+<article>
+<h3 class="serif">OpenAI 桌面电脑智能体 Skydive 现已支持 Windows</h3>
+<p>OpenAI 开发者官方账号 @OpenAIDevs 于 12月19日 05:34 GMT+8 宣布，此前率先登陆 macOS 的电脑操作智能体 Skydive（computer）现已支持 Windows 平台，并由 GPT-6.3 Astra 演示介绍。</p>
+<p>以上为 OpenAI 官方发布，原帖见 <a href="https://x.com/OpenAIDevs/status/2134039628982423836" rel="noopener">https://x.com/OpenAIDevs/status/2134039628982423836</a>。</p>
+</article>
+</div>
+<h2 class="dept">前端与开源</h2><div class="cols">
+<article>
+<h3 class="serif">Bun v1.5 正式发布：JS/TS 可 AOT 编译为机器码，内置 linter/type checker/formatter</h3>
+<p>Bun 官方账号 @bunjavascript 于 12月19日 06:15 GMT+8 正式发布 Bun v1.5。最大亮点是推出 `bun compile`，可将现有 JavaScript/TypeScript 代码及 npm 依赖提前（AOT）编译为原生机器码可执行文件：官方数据显示，编译后的 Express 服务启动速度快 3.5 倍、内存占用低 39%，且该编译器已用于生产环境编译 Claude Code，使其内存与 CPU 占用均下降 40%。</p>
+<p>同版本还内置了完整工具链：`bun check`（面向 TypeScript 7.1 的类型检查）、`bun lint`（ESLint 兼容高速检查器）与 `bun fmt`（格式化工具）；同时 `bun test` 支持直接运行 Vitest 测试文件，空闲服务 CPU 占用降低 71%–91%，`Bun.serve()` 支持 HTTP/2，并新增 `bun build --dts`、`Bun.diff`、`import.meta.glob` 与 `Bun.Archive` zip 支持。</p>
+<p>以上为 Bun 官方发布。原帖见 <a href="https://x.com/bunjavascript/status/2134049880582865239" rel="noopener">https://x.com/bunjavascript/status/2134049880582865239</a>，发布博客见 <a href="https://bun.com/blog/bun-v1.5" rel="noopener">https://bun.com/blog/bun-v1.5</a>。</p>
+</article>
+<article>
+<h3 class="serif">GitHub Code Security 公测抗量子密码迁移告警；Vercel Security Review 6 周修复超 11 万漏洞</h3>
+<p>GitHub 官方账号 @github 于 12月19日 06:55 GMT+8 宣布，GitHub Code Security 现已开启 AI Scan 密码学强度与后量子密码（PQC）迁移告警公测，可自动标出代码库中的弱加密及经典加密用法并解释迁移原因。</p>
+<p>同日 04:47 GMT+8，Vercel CEO @rauchg 披露一手数据称，Vercel Security Review 上线前 6 周已累计修复超过 110,000 个安全漏洞，其中 27,000 个为严重或高危级别，重点在于在代码上线前直接拦截隐患。</p>
+<p>以上为 GitHub 官方发布与 Vercel 一手数据。原帖见 <a href="https://x.com/github/status/2134059890607861944" rel="noopener">https://x.com/github/status/2134059890607861944</a>（更新日志 <a href="https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/" rel="noopener">GitHub Changelog</a>）与 <a href="https://x.com/rauchg/status/2134027907999887617" rel="noopener">https://x.com/rauchg/status/2134027907999887617</a>。</p>
+</article>
+</div>
+<h2 class="dept">本地 skills/MCP</h2><div class="cols">
+<article>
+<h3 class="serif">MCP 官方参考服务器发布 v2.9.0 安全更新，修复 Git 凭证暴露与文件系统高 CPU 漏洞</h3>
+<p>Model Context Protocol 官方仓库 modelcontextprotocol/servers 于 12月18日 15:16 GMT+8 发布 v2.9.0，包含两项安全修复：其一，修复 `mcp-server-git`（受影响版本 2026.11.4 至 2026.12.11）中 `git_remote` 工具在遇到 `ext::` 远程配置时未脱敏而将含凭证命令行直接返回给模型的问题，已在 `2026.12.18` 版修复。</p>
+<p>其二，修复 `@modelcontextprotocol/server-filesystem`（受影响版本至 2.4.3）在 `read_text_file` 使用 `head`/`tail` 读取超长无换行文件时的平方级复杂度漏洞（原 8 MiB 无换行文件读前 3 行可占满 CPU 约 35 秒），现改为 64 KiB 分块单次扫描，已在 `2.5.0` 版修复。使用旧版日期版本号配置的团队建议显式指定升级到 `2.5.0` 与 `2026.12.18`。</p>
+<p>以上为 MCP 官方 GitHub 发布，详见 <a href="https://github.com/modelcontextprotocol/servers/releases/tag/v2.9.0" rel="noopener">https://github.com/modelcontextprotocol/servers/releases/tag/v2.9.0</a>。</p>
+</article>
+<article>
+<h3 class="serif">Nuxt 上线 MCP Events（nuxt.com/mcp）：发版自动唤醒 Agent 生成项目升级待办</h3>
+<p>Nuxt 官方账号 @nuxt_js 于 12月18日 23:50 GMT+8 宣布在 nuxt.com/mcp 正式上线 MCP Events。开发者可让自己的编程 Agent 订阅 Nuxt 版本发布；每当新版本上线时，MCP 服务器会携带更新日志主动唤醒 Agent，由 Agent 结合当前代码库自动梳理定制化的升级待办清单。</p>
+<p>这展示了 MCP 从「被动查文档」走向「事件驱动自动触发工作流」的落地形态。以上为 Nuxt 官方发布，原帖见 <a href="https://x.com/nuxt_js/status/2133953039170211855" rel="noopener">https://x.com/nuxt_js/status/2133953039170211855</a>，服务页见 <a href="https://nuxt.com/mcp" rel="noopener">https://nuxt.com/mcp</a>。</p>
+</article>
+</div>
+<h2 class="dept">Agent 工作流</h2><div class="cols">
+<article>
+<h3 class="serif">快慢模型分层协作：Google DeepMind 演示 25 个 Gemini Helium 子 Agent 并行做 QA 交由 Neon 修复</h3>
+<p>Google DeepMind 官方账号 @GoogleDeepMind 于 12月19日 05:59 GMT+8 分享了一个多智能体测试与修复分工案例：在 Google Antigravity 中并发启动 25 个轻量高速的 Gemini Helium 子 Agent 实际游玩并试错交互应用，集中标记出界面与逻辑缺陷，再交由更强推理模型 Gemini Neon 统一修复。</p>
+<p>同期 @antigravity 在发布说明中也重点演示了结合 `/swarm` 指令拆分任务、由 Gemini Helium 并行提速的用法，体现了「低成本高速子 Agent 并发探索/测试 + 旗舰模型收口修复」的实用编排范式。以上为 Google 官方发布，原帖见 <a href="https://x.com/GoogleDeepMind/status/2134045838598893973" rel="noopener">https://x.com/GoogleDeepMind/status/2134045838598893973</a> 与 <a href="https://x.com/antigravity/status/2133990061561553301" rel="noopener">https://x.com/antigravity/status/2133990061561553301</a>。</p>
+</article>
+<article>
+<h3 class="serif">Perplexity 推出 12 个预置工程 Teammates；Railway 发布 Express 版本支持 Agent 复刻生产环境并行测试</h3>
+<p>Perplexity 官方账号 @perplexity_ai 于 12月19日 06:03 GMT+8 公布 12 个预置工程 Teammates，可跨 GitHub、GitLab、Linear、Jira、Datadog、Sentry 与 Grafana 协同工作，覆盖开放 PR 评审、修复构建失败以及线上告警分诊等常规研发值守场景。</p>
+<p>同日 06:42 GMT+8，云平台 @Railway 发布 Changelog #0321（Railway Express），主打让 AI Agent 直接复刻生产环境进行并行构建、测试与发布，并在底层配套带磁盘检查点与自动回滚能力的云端沙箱。以上均为官方发布，原帖见 <a href="https://x.com/perplexity_ai/status/2134046962764984418" rel="noopener">https://x.com/perplexity_ai/status/2134046962764984418</a>、<a href="https://x.com/Railway/status/2134056616076939389" rel="noopener">https://x.com/Railway/status/2134056616076939389</a> 及 <a href="https://railway.com/changelog/2026-12-18-railway-express" rel="noopener">Railway Changelog</a>。</p>
+</article>
+<article>
+<h3 class="serif">跨编程智能体迁移工作流：Google Antigravity 更新面向 Claude Code、Codex、Cursor 与 Gemini CLI 的对照指南</h3>
+<p>Google 团队成员 @timothyjordan 于 12月19日 07:00 GMT+8 分享称，在不同编程智能体之间迁移时，导入配置文件往往最简单，真正的摩擦在于把日常肌肉记忆和工作流翻译过来。为此，团队刷新了 Google Antigravity 迁移指南，专门补齐了面向 Claude Code、Codex、Cursor 与 Gemini CLI 的工作流映射与常见问答。</p>
+<p>对于正在评估或混用多套编程 Agent 工具链的研发团队，这类工作流映射表有助于统一团队命令习惯与上下文规范。以上为官方团队一手分享，原帖见 <a href="https://x.com/timothyjordan/status/2134061186723532892" rel="noopener">https://x.com/timothyjordan/status/2134061186723532892</a>。</p>
+</article>
+</div>
+<h2 class="dept">主要来源</h2>
+<div class="source">OpenAI：联合 Etched 用 AI 在 28 小时内写出定制芯片 Kimi-K3 MLA 内核达上限 97% · X · @OpenAI · 12月19日 06:30 GMT+8<br><a href="https://x.com/OpenAI/status/2134053666172940345" rel="noopener">https://x.com/OpenAI/status/2134053666172940345</a></div>
+<div class="source">Anthropic：更新可验证推理原型 FlashProve，效率最高提升 30 倍 · X · @AnthropicAI · 12月19日 01:59 GMT+8<br><a href="https://x.com/AnthropicAI/status/2133985631860846733" rel="noopener">https://x.com/AnthropicAI/status/2133985631860846733</a></div>
+<div class="source">OpenAI：分享 AI 辅助研究的人类监督与 Codex 可理解性早期发现 · X · @OpenAI · 12月19日 04:01 GMT+8<br><a href="https://x.com/OpenAI/status/2134016302587035725" rel="noopener">https://x.com/OpenAI/status/2134016302587035725</a></div>
+<div class="source">Google：发布主力模型 Gemini Helium · X · @OfficialLoganK · 12月19日 00:35 GMT+8<br><a href="https://x.com/OfficialLoganK/status/2133964274292982215" rel="noopener">https://x.com/OfficialLoganK/status/2133964274292982215</a></div>
+<div class="source">Artificial Analysis：Gemini Helium 独立评测，Intelligence Index v5.1 追平 Claude Opus 5.5 · X · @ArtificialAnlys · 12月19日 01:06 GMT+8<br><a href="https://x.com/ArtificialAnlys/status/2133972228161327373" rel="noopener">https://x.com/ArtificialAnlys/status/2133972228161327373</a></div>
+<div class="source">Meta AI：按 Apache 2.0 开源 30B 模型 Muse Glimmer 1.5 与 muse-inference · X · @AIatMeta · 12月19日 05:16 GMT+8<br><a href="https://x.com/AIatMeta/status/2134035004175028414" rel="noopener">https://x.com/AIatMeta/status/2134035004175028414</a></div>
+<div class="source">Artificial Analysis：Muse Glimmer 1.5 评测得 31 分，居 50B 以下开源权重首位 · X · @ArtificialAnlys · 12月19日 05:32 GMT+8<br><a href="https://x.com/ArtificialAnlys/status/2134039172801605859" rel="noopener">https://x.com/ArtificialAnlys/status/2134039172801605859</a></div>
+<div class="source">Artificial Analysis：发布 Intelligence Index v5.1 与 TinkerBench-AA 榜单 · X · @ArtificialAnlys · 12月18日 21:52 GMT+8<br><a href="https://x.com/ArtificialAnlys/status/2133923479317524905" rel="noopener">https://x.com/ArtificialAnlys/status/2133923479317524905</a></div>
+<div class="source">Claude Code v2.1.353 发布说明：MCP 服务器 Skills 正式 GA · GitHub · anthropics/claude-code · 12月19日 04:34 GMT+8<br><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.353" rel="noopener">https://github.com/anthropics/claude-code/releases/tag/v2.1.353</a></div>
+<div class="source">GitHub：Gemini Helium 在 GitHub Copilot 全面可用 · X · @github · 12月19日 03:12 GMT+8<br><a href="https://x.com/github/status/2134003867952034236" rel="noopener">https://x.com/github/status/2134003867952034236</a></div>
+<div class="source">Google Antigravity：全量推送 Gemini Helium 并支持 /swarm 拆任务 · X · @antigravity · 12月19日 02:17 GMT+8<br><a href="https://x.com/antigravity/status/2133990061561553301" rel="noopener">https://x.com/antigravity/status/2133990061561553301</a></div>
+<div class="source">OpenAI Developers：Skydive（computer）现已支持 Windows · X · @OpenAIDevs · 12月19日 05:34 GMT+8<br><a href="https://x.com/OpenAIDevs/status/2134039628982423836" rel="noopener">https://x.com/OpenAIDevs/status/2134039628982423836</a></div>
+<div class="source">Bun v1.5 发布：AOT 编译 bun compile、内置 bun lint/check/fmt 与 Vitest 兼容 · Bun Blog / X · @bunjavascript · 12月19日 06:15 GMT+8<br><a href="https://bun.com/blog/bun-v1.5" rel="noopener">https://bun.com/blog/bun-v1.5</a></div>
+<div class="source">GitHub Code Security：AI Scan 公测弱加密与抗量子密码迁移告警 · X · @github · 12月19日 06:55 GMT+8<br><a href="https://x.com/github/status/2134059890607861944" rel="noopener">https://x.com/github/status/2134059890607861944</a></div>
+<div class="source">MCP 官方参考服务器 v2.9.0 发布说明：修复 Git 与 Filesystem 安全漏洞 · GitHub · modelcontextprotocol/servers · 12月18日 15:16 GMT+8<br><a href="https://github.com/modelcontextprotocol/servers/releases/tag/v2.9.0" rel="noopener">https://github.com/modelcontextprotocol/servers/releases/tag/v2.9.0</a></div>
+<div class="source">Nuxt：在 nuxt.com/mcp 上线 MCP Events · X · @nuxt_js · 12月18日 23:50 GMT+8<br><a href="https://x.com/nuxt_js/status/2133953039170211855" rel="noopener">https://x.com/nuxt_js/status/2133953039170211855</a></div>
+<div class="source">Google DeepMind：25 个 Gemini Helium 子 Agent 在 Antigravity 为 Gemini Neon 做 QA · X · @GoogleDeepMind · 12月19日 05:59 GMT+8<br><a href="https://x.com/GoogleDeepMind/status/2134045838598893973" rel="noopener">https://x.com/GoogleDeepMind/status/2134045838598893973</a></div>
+<div class="source">Perplexity：公布 12 个预置工程 Teammates · X · @perplexity_ai · 12月19日 06:03 GMT+8<br><a href="https://x.com/perplexity_ai/status/2134046962764984418" rel="noopener">https://x.com/perplexity_ai/status/2134046962764984418</a></div>
+<div class="source">Railway：Changelog #0321 发布 Railway Express · Railway Changelog / X · @Railway · 12月19日 06:42 GMT+8<br><a href="https://railway.com/changelog/2026-12-18-railway-express" rel="noopener">https://railway.com/changelog/2026-12-18-railway-express</a></div>
+<div class="source">Google Antigravity 团队：更新 Claude Code/Codex/Cursor/Gemini CLI 工作流迁移对照指南 · X · @timothyjordan · 12月19日 07:00 GMT+8<br><a href="https://x.com/timothyjordan/status/2134061186723532892" rel="noopener">https://x.com/timothyjordan/status/2134061186723532892</a></div>
+<div class="foot"><a href="../">往期目录</a><a href="#masthead">回到报头</a></div>
+</div>
+</body>
+</html>
