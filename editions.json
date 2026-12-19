@@ -2,6 +2,13 @@
   {
     "date": "2026-12-19",
     "weekday": "星期六",
+    "edition": "evening",
+    "path": "2026-12-19/evening.html",
+    "summary": "国内基础设施与行业落地方面，DeepSeek 更新开源分布式文件系统 3FS 至 vnext 分支并首次公开 15 页系统论文，披露日均服务超 100 万亿 Token、集群总存储约 1 EiB，线上 KV Cache 命中率达 95.……"
+  },
+  {
+    "date": "2026-12-19",
+    "weekday": "星期六",
     "edition": "morning",
     "path": "2026-12-19/morning.html",
     "summary": "模型与评测方面，Google 发布日常与并发子智能体主力模型 Gemini Helium，Artificial Analysis 评测显示其 xhigh 档在 Intelligence Index v5.1 上拿到 55 分追平 Cla……"
