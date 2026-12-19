@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-20",
+    "weekday": "星期日",
+    "edition": "morning",
+    "path": "2026-12-20/morning.html",
+    "summary": "AI 要闻方面，Anthropic 联合创始人兼负责任扩展官 Sam McCandlish 宣布从下一代 Opus 起默认屏蔽 LLM 预训练研究，并公开确认自 Fable 5.2 起已在训练阶段限制公开模型的 LLM 研发能力，在 X……"
+  },
+  {
     "date": "2026-12-19",
     "weekday": "星期六",
     "edition": "evening",
