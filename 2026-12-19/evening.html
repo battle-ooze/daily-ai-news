@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日AI晚报｜2026年12月19日星期六</title>
+<style>
+:root{--bg:#fbfaf6;--fg:#1a1a1a;--muted:#555;--faint:#777;--rule:#c9c4b8;--subtle:#e3dfd5;--link:#1a1a1a;}
+@media (prefers-color-scheme: dark){:root{--bg:#151515;--fg:#e8e6e1;--muted:#aaa;--faint:#8f8f8f;--rule:#3a3a3a;--subtle:#2a2a2a;--link:#e8e6e1;}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",system-ui,sans-serif;line-height:1.7;font-size:16px}
+.page{max-width:76rem;margin:0 auto;padding:1.25rem 1rem 3rem}
+.serif{font-family:"Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC","SimSun",serif}
+.rule-double{border-top:1px solid var(--fg);border-bottom:1px solid var(--fg);height:5px}
+.rule-thick{border-top:2px solid var(--fg)}
+.rule-thin{border-top:1px solid var(--rule)}
+.nameplate{font-size:clamp(2.4rem,7vw,4.2rem);font-weight:600;line-height:1.15;letter-spacing:.18em;text-align:center;padding:1.05rem .18em 0.85rem 0;margin:0}
+.dateline{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.4rem 1rem;font-size:.85rem;color:var(--muted);padding:.5rem 0}
+.motto{font-size:.85rem;color:var(--faint);text-align:center;padding:.45rem 0;letter-spacing:.08em}
+.dept{font-size:1rem;font-weight:600;letter-spacing:.18em;text-align:center;margin:1.75rem 0 1rem;padding:.45rem 0;border-top:2px solid var(--fg);border-bottom:1px solid var(--rule)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,28rem),1fr));column-gap:1.75rem;row-gap:1.25rem;align-items:start}
+article{min-width:0;padding-bottom:1rem;border-bottom:1px solid var(--subtle)}
+h3{font-size:1.2rem;line-height:1.45;font-weight:600;margin:0 0 .55rem}
+p{margin:0 0 .7rem}
+.lead p{font-size:1.02rem}
+a{color:var(--link);text-decoration:underline;overflow-wrap:anywhere}
+.source{font-size:.85rem;color:var(--muted);margin:0 0 .65rem}
+.foot{margin-top:2rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 1rem;font-size:.85rem;color:var(--muted);border-top:1px solid var(--rule);padding-top:.75rem}
+.foot a{color:var(--muted)}
+.archive{list-style:none;padding:0;margin:0}
+.archive li{padding:.8rem 0;border-bottom:1px solid var(--subtle)}
+.archive .d{font-weight:600}
+.badge{display:inline-block;border:1px solid var(--rule);border-radius:3px;padding:0 .45em;font-size:.8rem;margin:0 .4rem;color:var(--muted)}
+.archive .s{color:var(--muted);font-size:.92rem;margin-top:.2rem}
+</style>
+</head>
+<body id="top">
+<div class="page">
+<header id="masthead">
+<div class="rule-double"></div>
+<h1 class="nameplate serif">每日AI晚报</h1>
+<div class="rule-thick"></div>
+<div class="dateline"><span>2026年12月19日星期六</span><span>晚刊</span><span>亚洲/香港时间（GMT+8）</span></div>
+<div class="rule-thin"></div>
+<div class="motto">只收录能核对到来源的消息</div>
+<div class="rule-double"></div>
+</header>
+<h2 class="dept">今日导读</h2><div class="lead">
+<p>国内基础设施与行业落地方面，DeepSeek 更新开源分布式文件系统 3FS 至 vnext 分支并首次公开 15 页系统论文，披露日均服务超 100 万亿 Token、集群总存储约 1 EiB，线上 KV Cache 命中率达 95.0%–97.6%；深交所第十届大湾区交易所科技大会集中发布 8 项 AI 成果，涵盖行业法规大模型 2.0 及多家头部券商的 Skills、MCP 与数字员工规模化落地。</p>
+<p>评测基准方面，MiniMax 联合约 40 位资深金融专家发布金融 AI 基准 Finance Last Exam（FLE v1.0），引入 89 条 MD 级「一票否决」红线后 8 个前沿模型简短指令均分由 49.8 跌至 27.6，MiniMax M4 内部预览版在参评国产/开源模型中排第一；蚂蚁集团 InclusionAI 开源细粒度富文本图像理解基准 FRBench，系统覆盖 90 种组合。</p>
+<p>工具额度与前端开源方面，讯飞星辰 10 亿免费 Token 与 Qoder 科研支持计划将于 12 月 20 日收口，ZCode 本周末分批开放 1 亿 GLM-5.4 Token 领取；蚂蚁团队微前端框架 qiankun 时隔 3 年发布 3.0，面向现代浏览器重写运行时，原生支持 Vite ESM、CSS @scope 样式隔离并提供官方 Agent Skill。</p>
+<p>本地 MCP 与 Agent 工作流方面，国内开发者针对 Claude Code 正式开放 MCP 服务端自带 Skills 整理了企业自建网关 401 避坑与 MCP/CLI/Skills 分工指南；阿里云开发者社区复盘了「总指挥 + 稳定 Workstream + Subagent」多智能体并发开发架构，Datawhale 亦开源 10 章《How-Agentic》智能体实战手册。</p>
+</div>
+<h2 class="dept">AI 要闻</h2><div class="cols">
+<article>
+<h3 class="serif">DeepSeek 开源 3FS 新版架构 vnext 并首次公开系统论文：日均服务超 100 万亿 Token</h3>
+<p>DeepSeek 于 12 月 18 日下午更新开源分布式文件系统 3FS（Fire-Flyer File System），将 GitHub 默认分支切换为 vnext（MIT 协议），并首次公开 15 页系统论文。论文披露，DeepSeek 线上推理与训练集群日均服务超过 100 万亿 Token，多套 3FS 集群合计存储约 1 EiB 数据（约合 115 万 TB），其中约 500 PiB 为网页语料机械盘集群，约 100 PiB（约 11 万 TB、300 台固态硬盘服务器）专用于在线推理缓存。</p>
+<p>针对长上下文推理场景，论文提到 DeepSeek 线上超过 10% 的请求上下文突破 15 万 Token，历史 KV Cache 常隔十余小时才被复用，单纯依靠显存与内存难以承载。这套 100 PiB 固态缓存池单日读带宽峰值达 10.8 TiB/s，单请求中位读延迟 14.7 毫秒，将缓存留存时间拉长至 API 至少 2.7 天、聊天至少 7.7 天，线上实测一周平均缓存命中率达 95.0% 至 97.6%。按 DeepSeek-V4.1 命中缓存仅按未命中价格 2% 计费测算，命中率从 95% 提升至 99% 可再替用户节省约 57% 输入成本。技术架构上，vnext 引入纠删码替代多副本以降低硬盘开销，并新增绕开文件目录账本直接读写底层数据块的专用推理缓存客户端。以上综合官方仓库及媒体报道。仓库见 <a href="https://github.com/deepseek-ai/3FS" rel="noopener">https://github.com/deepseek-ai/3FS</a>，报道见 <a href="https://www.theblockbeats.info/flash/383614" rel="noopener">https://www.theblockbeats.info/flash/383614</a>。</p>
+</article>
+<article>
+<h3 class="serif">深交所第十届大湾区交易所科技大会召开：集中发布 8 项 AI 成果，聚焦智能体落地与治理</h3>
+<p>中国基金报 12 月 18 日晚间报道，由深交所主办、港交所与广期所协办的 2026 年大湾区交易所科技大会在深圳召开，以「AI 赋能与治理」为主题集中发布 8 项科技成果。其中，深交所发布行业法规大模型 2.0，在法规知识库基础上引入信披公告、处分案例等来源以支持案例场景分析，推出支持内规数据不出域的硬件加密知识图谱双向联查，并新增信披指引完备性审查功能。</p>
+<p>同场发布的 7 家券商及基金机构成果集中展示了智能体、Skills 与 MCP 在金融核心业务中的规模化落地：国泰海通构建全栈信创 AI-Ready 底座，通过自研 LingxiGraph、Skills 市场及 MCP 工具链落地 260 余个场景；广发证券「AI 文曲星」融合 Harness 能力，以 48 个 Skills 与 69 个 Agent 覆盖投行全生命周期；中信证券 AI 数字员工平台已累计上线 60 余个数字员工与千余项技能，网关累计消耗 4 万亿 Token。以上为媒体报道。原文见 <a href="https://m.21jingji.com/article/20261218/herald/419c9fdfb4c1e1f2b48708e75f5ef631.html" rel="noopener">https://m.21jingji.com/article/20261218/herald/419c9fdfb4c1e1f2b48708e75f5ef631.html</a>。</p>
+</article>
+</div>
+<h2 class="dept">新模型与独立评测</h2><div class="cols">
+<article>
+<h3 class="serif">MiniMax 发布金融 AI 评测基准 Finance Last Exam：引入交付红线后 8 模型均低于 40 分</h3>
+<p>MiniMax 联合约 40 位来自买方基金、投行、战略咨询、资管与保险机构的资深从业者，推出面向真实金融交付能力的评测基准 Finance Last Exam（FLE v1.0），并于 12 月 18 日在国内引起广泛关注。FLE 覆盖 5 大金融业务板块、28 项持续数小时至数天的端到端长程工作流及 1,346 条二元检查项，其中在 27 项任务里设置了 89 条董事总经理（MD）级「一票否决」硬红线（Hard Gates）——只要出现资产负债表未配平、关键公式写死或引用错误口径等致命错误，整题直接归零。</p>
+<p>MiniMax 在标准化离线容器内对 8 款前沿模型完成 1,344 次轨迹评测：不计红线时，简短指令下 8 模型均分为 49.8；引入一票否决红线后均分骤降至 27.6，无一超过 40 分，Claude Opus 5.5 以 38.3 分居首，GPT-6.2 Astra（36.7）与 Gemini-4 Neon（34.9）随后。三款国产/开源参评模型中，MiniMax M4 内部预览版（简短 18.4 / 详细 39.3 / 综合 28.9）排第一，领先 Kimi K3.1 Pro（综合 23.8）和 DeepSeek-V4.1 Flash（综合 18.2）。评测同时发现，将专家思考步骤与检查点写入详细指令后，8 模型均分可从 27.6 跃升至 45.7（+18.0 分），而平均执行耗时仅从 51 分钟增至 54 分钟。以上为官方研究博客及媒体报道。官方博客见 <a href="https://www.minimax.io/blog/finance-last-exam" rel="noopener">https://www.minimax.io/blog/finance-last-exam</a>，报道见 <a href="https://www.qbitai.com/2026/12/517972.html" rel="noopener">https://www.qbitai.com/2026/12/517972.html</a>。</p>
+</article>
+<article>
+<h3 class="serif">蚂蚁集团 InclusionAI 开源富文本图像理解基准 FRBench，覆盖 90 种评测组合</h3>
+<p>蚂蚁集团 InclusionAI 联合中科院自动化所、南京大学与浙江大学团队公开富文本图像细粒度理解基准 FRBench（论文《FineRich》）。团队指出，多模态大模型在长视觉上下文中准确感知与理解密集文字细节仍具挑战，而既有基准维度较单一，难以全面评测。</p>
+<p>FRBench 系统覆盖 6 类富文本图像、3 个粒度层级（按证据区域占比划分）和 5 个任务域，共计 90 种组合、2,190 个评测样本；论文同步提出基于多样化 HTML 合成数据与前缀引导训练的 FineRich 模型方案。以上为论文及媒体报道。论文见 <a href="https://arxiv.org/abs/2612.11339" rel="noopener">https://arxiv.org/abs/2612.11339</a>。</p>
+</article>
+</div>
+<h2 class="dept">编程助手工具与额度</h2><div class="cols">
+<article>
+<h3 class="serif">国内模型与编程额度临近窗口：讯飞星辰 10 亿 Token 与 Qoder 科研计划明日收口，ZCode 周末再放 GLM-5.4 额度</h3>
+<p>据第三方免费额度追踪汇总 12 月 19 日核验，12 月 20 日（周日）有两项额度窗口临近截止：一是讯飞星辰 Spark-X2.6 实名认证可领的 10 亿免费 Token（开通后 31 天有效、每人限一次，领取时需留意不要勾选弹窗底部的「用完继续按量计费」）；二是 Qoder 科研支持计划第一期同日截止提交申请。</p>
+<p>其他近期可用额度方面，ZCode 本周末分北京时间 12 月 18 日 21:00 与 12 月 20 日 00:00 两批在应用内开放领取 1 亿 GLM-5.4 Token（需在 12 月 21 日 09:00 前用完）；蚂蚁数科大模型开放平台新推出注册及邀请最高 3,000 Credits，提供 OpenAI 兼容 API 并支持调用 MiniMax-M4、DeepSeek V4.1 Flash 1214、GLM-5.4、Qwen4-Max 等模型。海外工具方面，OpenAI Codex 负责人 Tibo 亦于 12 月 19 日在 X 预告将于太平洋时间次日 16:00（北京时间 12 月 21 日 08:00）前完成新一轮额度重置。以上信息来自社区追踪整理，具体规则与库存以各平台官方页面为准。汇总见 <a href="https://www.aihr.wang/21914.html" rel="noopener">https://www.aihr.wang/21914.html</a> 与 <a href="https://quotatick.com/zh-CN" rel="noopener">https://quotatick.com/zh-CN</a>。</p>
+</article>
+</div>
+<h2 class="dept">前端与开源</h2><div class="cols">
+<article>
+<h3 class="serif">蚂蚁微前端框架 qiankun 3.0 正式发布：重写现代浏览器运行时，原生支持 Vite ESM 与官方 Agent Skill</h3>
+<p>时隔 3 年，蚂蚁团队核心作者 Kuitos 近日发布微前端框架 qiankun 3.0（v3.0.0 &quot;Pied Piper&quot;）升级详解。相较 2.x 面向 Webpack UMD 与 IE 兼容期的历史包袱，3.0 选择面向现代浏览器重写运行时并将仓库拆分为 pnpm monorepo，把 loader、sandbox、shared 等核心能力拆包独立发布。</p>
+<p>核心升级包括：新增客户端流式渲染与流式 HTML Entry 加载器 @qiankunjs/loader；提供原生 ESM 沙箱，支持直接接入 &lt;script type=&quot;module&quot;&gt; 与 Vite 应用；采用基于原生 CSS @scope 的样式隔离，并移除 IE 兼容、快照沙箱、Shadow DOM 样式隔离与 initGlobalState；提供官方 React/Vue &lt;MicroApp /&gt; 组件以及统一支持 Webpack 4/5 与 Vite 的构建插件 @qiankunjs/bundler-plugin。值得一提的是，3.0 同步随库提供了官方 Agent Skill（执行 npx skills add umijs/qiankun 即可安装），便于编程智能体直接按 3.0 规范完成接入与迁移。以上为一手作者发布文与 GitHub 发布页。详情见 <a href="https://juejin.cn/post/7720049581874724898" rel="noopener">https://juejin.cn/post/7720049581874724898</a>，版本页见 <a href="https://github.com/umijs/qiankun/releases" rel="noopener">https://github.com/umijs/qiankun/releases</a>。</p>
+</article>
+</div>
+<h2 class="dept">本地 skills/MCP</h2><div class="cols">
+<article>
+<h3 class="serif">Claude Code 开放 MCP 服务端自带 Skills 后，国内开发者梳理自建网关 401 避坑与 MCP/CLI/Skills 分工边界</h3>
+<p>针对今晨早报报道的 Claude Code v2.1.353 正式全面开放 MCP 服务器 Skills，国内开发者在掘金发布了面向企业团队的升级排雷笔记：团队现在可直接把操作说明随 MCP 服务端统一分发，免去逐个项目拷贝，但走公司自建代理/网关的团队需特别留意——新版在同时配置 ANTHROPIC_AUTH_TOKEN 与自定义 ANTHROPIC_BASE_URL 时，不再自动附带 x-api-key 请求头，升级前需先补配 ANTHROPIC_API_KEY、apiKeyHelper 或自定义请求头以防撞上 401；使用自托管执行端且仓库开启 git split index 的团队，则需先运行 git update-index --no-split-index。</p>
+<p>另有一篇掘金工程实践以「网页数据采集与去重导出 JSONL」为例，给出本地工具选型边界：把抓取、正文提取、哈希去重与校验等确定性动作沉淀为 CLI；把需要宿主统一连接外部系统的接口封装为 MCP；把任务验收标准、异常处理流程与配套规范写成 Skill，三者分层配合而非全部硬塞进 MCP。以上为开发者一手实践笔记。分别见 <a href="https://juejin.cn/post/7720487848341192742" rel="noopener">https://juejin.cn/post/7720487848341192742</a> 与 <a href="https://juejin.cn/post/7719710713706676233" rel="noopener">https://juejin.cn/post/7719710713706676233</a>。</p>
+</article>
+</div>
+<h2 class="dept">Agent 工作流</h2><div class="cols">
+<article>
+<h3 class="serif">阿里云开发者社区复盘：用「总指挥 + 稳定 Workstream + Subagent」跑通多智能体并发开发</h3>
+<p>12 月 19 日，阿里云开发者社区刊发开发者孔经纬的多智能体编排复盘文章，以开源像素小镇项目 Trisavia 为例，拆解了当多会话交接让人的注意力成为瓶颈时如何重构人机分工：人不再充当会话间的「传话筒」，而是只与长期对齐的主 Agent「总指挥」沟通，保留目标、优先级、关键取舍、授权与体验验收五项权限。</p>
+<p>执行层面，项目按长期业务边界划出 7 条稳定 Workstream（各自保留独立长期会话以沉淀历史规则与决定，禁止总指挥用临时子代理直接顶替），各 Workstream 负责人再为具体有界任务派生 Subagent 并发推进，配合技术总监负责工作区整合与独立审查者做闭环验收，确保问题未闭环前由系统自动派回修订。以上为开发者一手实践文章与开源项目。文章见 <a href="https://developer.aliyun.com/article/1801703" rel="noopener">https://developer.aliyun.com/article/1801703</a>，源码见 <a href="https://github.com/kjwlegend/Trisavia" rel="noopener">https://github.com/kjwlegend/Trisavia</a>。</p>
+</article>
+<article>
+<h3 class="serif">Datawhale 开源《How-Agentic》10 章智能体实战手册；国内开发者开源工具无关门禁框架 Z_TianShu</h3>
+<p>开源学习社区 Datawhale 12 月推出智能体系列 2026 年篇《How-Agentic：从零开始设计智能体》（CC BY-NC-SA 4.0，上线一周超 1,800 star），全书 10 章并配可运行代码：上篇围绕同一旅行助手实例串讲 Agent Loop、Harness、上下文工程与记忆，下篇以 6 大专题覆盖 Agentic RL、具身智能、Agent Infra、自进化、多智能体与长期记忆，适合团队新人系统建立 2026 年的 Agent 工程认知。</p>
+<p>针对日常 AI 编程中「Agent 嘴上说已完成但测试没跑、一次乱改 30 个文件、同一 bug 改 5 轮陷入死循环」等常见翻车场景，另有国内开发者开源了不绑定具体模型或 IDE 的工程约束体系 Z_TianShu（Apache-2.0，零依赖 Node.js ≥ 20，v0.4.0），提出「文档契约 → 任务工单 → 验证门禁 → 权限边界 → 状态机循环」五层硬约束，核心原则是把「是否完成」的判定权从 Agent 自评收归自动化门禁。以上为社区解读与开发者一手开源分享。分别见 <a href="https://juejin.cn/post/7719776017951572002" rel="noopener">https://juejin.cn/post/7719776017951572002</a> 与 <a href="https://juejin.cn/post/7719089686044409890" rel="noopener">https://juejin.cn/post/7719089686044409890</a>。</p>
+</article>
+</div>
+<h2 class="dept">主要来源</h2>
+<div class="source">deepseek-ai/3FS（vnext 分支与系统论文） · GitHub / DeepSeek 官方仓库 · 12月18日<br><a href="https://github.com/deepseek-ai/3FS" rel="noopener">https://github.com/deepseek-ai/3FS</a></div>
+<div class="source">DeepSeek 日均服务超 100 万亿 Token、存百万 TB 级数据，开源 3FS 新版架构并首放系统论文 · BlockBeats（动察 Beating） · 12月18日 18:45 GMT+8<br><a href="https://www.theblockbeats.info/flash/383614" rel="noopener">https://www.theblockbeats.info/flash/383614</a></div>
+<div class="source">AI 深度赋能资本市场，深交所与国泰海通、广发、申万宏源、银河、中信、招商、博时等公司科技成果集中发布 · 中国基金报 / 21财经 · 12月18日 23:21 GMT+8<br><a href="https://m.21jingji.com/article/20261218/herald/419c9fdfb4c1e1f2b48708e75f5ef631.html" rel="noopener">https://m.21jingji.com/article/20261218/herald/419c9fdfb4c1e1f2b48708e75f5ef631.html</a></div>
+<div class="source">MiniMax Research: Finance Last Exam — Can Frontier AI Survive an MD&#x27;s Final Sign-Off? · MiniMax 官方研究博客 · 2026年12月<br><a href="https://www.minimax.io/blog/finance-last-exam" rel="noopener">https://www.minimax.io/blog/finance-last-exam</a></div>
+<div class="source">刚刚，MiniMax 发布金融 AI「终极考卷」，40 位专家联手共创 · 量子位 · 12月18日 21:33 GMT+8<br><a href="https://www.qbitai.com/2026/12/517972.html" rel="noopener">https://www.qbitai.com/2026/12/517972.html</a></div>
+<div class="source">FineRich: Towards Holistic Fine-Grained Text-Rich Image Understanding via Versatile HTML-Based Synthesis · arXiv（蚂蚁集团 InclusionAI 等） · 2026年12月<br><a href="https://arxiv.org/abs/2612.11339" rel="noopener">https://arxiv.org/abs/2612.11339</a></div>
+<div class="source">AI 薅羊毛日报 52：讯飞星辰 10 亿 Token 12/20 收口、Qoder 科研计划同日下线 · AI工具网 · 12月19日<br><a href="https://www.aihr.wang/21914.html" rel="noopener">https://www.aihr.wang/21914.html</a></div>
+<div class="source">AI 编程工具额度重置、免费额度与优惠活动追踪 · QuotaTick · 12月19日<br><a href="https://quotatick.com/zh-CN" rel="noopener">https://quotatick.com/zh-CN</a></div>
+<div class="source">qiankun 3.0：面向现代浏览器的微前端运行时 · 掘金（Kuitos） · 12月17日<br><a href="https://juejin.cn/post/7720049581874724898" rel="noopener">https://juejin.cn/post/7720049581874724898</a></div>
+<div class="source">Claude Code 让 MCP 工具自带技能：走公司代理的升级前先改一处 · 掘金 · 12月18日<br><a href="https://juejin.cn/post/7720487848341192742" rel="noopener">https://juejin.cn/post/7720487848341192742</a></div>
+<div class="source">MCP、CLI、Skills 到底怎么分工？用一条 AI 数据采集流程讲清楚 · 掘金 · 12月16日<br><a href="https://juejin.cn/post/7719710713706676233" rel="noopener">https://juejin.cn/post/7719710713706676233</a></div>
+<div class="source">如何设计多智能体协作流程：让 Agent 自主推进，让人专注关键决策 · 阿里云开发者社区 · 12月19日<br><a href="https://developer.aliyun.com/article/1801703" rel="noopener">https://developer.aliyun.com/article/1801703</a></div>
+<div class="source">Agent 前沿拆解：Datawhale 开源 how-agentic，10 章讲透 2026 年的智能体设计与落地 · 掘金 · 12月17日<br><a href="https://juejin.cn/post/7719776017951572002" rel="noopener">https://juejin.cn/post/7719776017951572002</a></div>
+<div class="source">别再让 AI「感觉完成了」：一套工具无关的 Agent 工程体系（Z_TianShu 开源） · 掘金 · 12月15日<br><a href="https://juejin.cn/post/7719089686044409890" rel="noopener">https://juejin.cn/post/7719089686044409890</a></div>
+<div class="foot"><a href="../">往期目录</a><a href="#masthead">回到报头</a></div>
+</div>
+</body>
+</html>
