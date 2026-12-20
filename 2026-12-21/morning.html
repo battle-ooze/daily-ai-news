@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日AI早报｜2026年12月21日星期一</title>
+<style>
+:root{--bg:#fbfaf6;--fg:#1a1a1a;--muted:#555;--faint:#777;--rule:#c9c4b8;--subtle:#e3dfd5;--link:#1a1a1a;}
+@media (prefers-color-scheme: dark){:root{--bg:#151515;--fg:#e8e6e1;--muted:#aaa;--faint:#8f8f8f;--rule:#3a3a3a;--subtle:#2a2a2a;--link:#e8e6e1;}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",system-ui,sans-serif;line-height:1.7;font-size:16px}
+.page{max-width:76rem;margin:0 auto;padding:1.25rem 1rem 3rem}
+.serif{font-family:"Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC","SimSun",serif}
+.rule-double{border-top:1px solid var(--fg);border-bottom:1px solid var(--fg);height:5px}
+.rule-thick{border-top:2px solid var(--fg)}
+.rule-thin{border-top:1px solid var(--rule)}
+.nameplate{font-size:clamp(2.4rem,7vw,4.2rem);font-weight:600;line-height:1.15;letter-spacing:.18em;text-align:center;padding:1.05rem .18em 0.85rem 0;margin:0}
+.dateline{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.4rem 1rem;font-size:.85rem;color:var(--muted);padding:.5rem 0}
+.motto{font-size:.85rem;color:var(--faint);text-align:center;padding:.45rem 0;letter-spacing:.08em}
+.dept{font-size:1rem;font-weight:600;letter-spacing:.18em;text-align:center;margin:1.75rem 0 1rem;padding:.45rem 0;border-top:2px solid var(--fg);border-bottom:1px solid var(--rule)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,28rem),1fr));column-gap:1.75rem;row-gap:1.25rem;align-items:start}
+article{min-width:0;padding-bottom:1rem;border-bottom:1px solid var(--subtle)}
+h3{font-size:1.2rem;line-height:1.45;font-weight:600;margin:0 0 .55rem}
+p{margin:0 0 .7rem}
+.lead p{font-size:1.02rem}
+a{color:var(--link);text-decoration:underline;overflow-wrap:anywhere}
+.source{font-size:.85rem;color:var(--muted);margin:0 0 .65rem}
+.foot{margin-top:2rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 1rem;font-size:.85rem;color:var(--muted);border-top:1px solid var(--rule);padding-top:.75rem}
+.foot a{color:var(--muted)}
+.archive{list-style:none;padding:0;margin:0}
+.archive li{padding:.8rem 0;border-bottom:1px solid var(--subtle)}
+.archive .d{font-weight:600}
+.badge{display:inline-block;border:1px solid var(--rule);border-radius:3px;padding:0 .45em;font-size:.8rem;margin:0 .4rem;color:var(--muted)}
+.archive .s{color:var(--muted);font-size:.92rem;margin-top:.2rem}
+</style>
+</head>
+<body id="top">
+<div class="page">
+<header id="masthead">
+<div class="rule-double"></div>
+<h1 class="nameplate serif">每日AI早报</h1>
+<div class="rule-thick"></div>
+<div class="dateline"><span>2026年12月21日星期一</span><span>早刊</span><span>亚洲/香港时间（GMT+8）</span></div>
+<div class="rule-thin"></div>
+<div class="motto">只收录能核对到来源的消息</div>
+<div class="rule-double"></div>
+</header>
+<h2 class="dept">今日导读</h2><div class="lead">
+<p>AI 要闻方面，针对 Anthropic 日前宣布下代 Opus 默认屏蔽 LLM 预训练研究的新政，NVIDIA 官方账号在 X 平台以一句「试图限制研究令人费解」公开表态，单帖收获近 5.9 万点赞，令封闭护栏与开放研究的路线分歧继续升温；Lex Fridman 发布与 Claude Code 负责人 Boris Cherny 及平台工程负责人 Katelyn Lesse 的约 2.5 小时深度访谈，披露 Claude 编写 100% Claude Code 代码与多智能体、Harness 工程细节；前 OpenAI 研究员 Will Depue 上线个人实时追踪项目 Singularity Index，用图表直观呈现 ChatGPT 发布以来的 AI 演进曲线。</p>
+<p>模型、评测与研发工具方面，Prime Intellect 以 MIT 协议开源 284B 递归语言模型 INTELLECT-4（激活 13B 参数），主打长程编程与多智能体编排；NeurIPS 2026 SWE-Chain 后续工作 ReleaseSynth 展示纯 SFT 零 RL 路线，将 Qwen3.6-27B 在 DeepSWE v1.1 上成绩提升 2.5 倍；Andon Labs 发布 Vending-Bench 3 与真实商业基准 Make Me a Million-Bench，GPT-6.3 Astra 在模拟经营中稳居第一，但投入 5,000 美元在现实中创设 5 家公司却零成交；GitHub Copilot 重点推介云端沙盒与 Computer Use，LM Studio 旗下 Bionic 框架则登上 Hugging Face Harness Leaderboard 开源权重帕累托前沿。</p>
+<p>开源、MCP 与 Agent 工作流方面，开发者实测 Bun v1.5 AOT 在 Claude Code 场景下较 JIT 降低近 50% CPU 与内存占用，Prisma Compute 已默认切换；Google 开源企业级代码图谱工具 SpannerCG，通过 MCP 供 Claude Code、Antigravity 与 Codex 按关系查询，内部 A/B 实测最高可省 50% Token；斯坦福新课 CS329Z《Engineering AI Agents》全部讲义、录像与作业免费公开，Walking Labs 亦开源 14 讲 8 项目的 Harness Engineering 实战课，叠加 LangChain「Agent Lake」与本地脱敏留痕工具 agent-strace，工程化重心正加速转向框架与可观测性。</p>
+</div>
+<h2 class="dept">AI 要闻</h2><div class="cols">
+<article>
+<h3 class="serif">NVIDIA 公开回应 Anthropic 屏蔽研究政策：「试图限制研究令人费解」获近 5.9 万点赞</h3>
+<p>继 Anthropic 于 12 月 18 日宣布自下一代 Claude Opus 起默认屏蔽 LLM 预训练研究后，NVIDIA 官方 AI 账号（@NVIDIAAI）于 12 月 20 日在 X 平台发布短片并配文「Trying to restrict research confuses us.（试图限制研究令人费解）」，迅速引发海外研究者与开发者强烈共鸣，截至 12 月 21 日早间单帖点赞已接近 5.9 万次。</p>
+<p>此前一天，NVIDIA 刚开源面向电脑操作智能体的安全研究框架 Open Computer Agent（NOCA），强调通过模型外部的确定性控制与开放研究保障智能体安全，而非限制上游科研能力。两家机构在两天内呈现的鲜明态度，使「以封闭能力限制控风险」与「以开放研究与外置护栏建安全」的行业路线争论进一步公开化。以上为官方表态，原始帖见 <a href="https://x.com/NVIDIAAI/status/2134458337437864235" rel="noopener">https://x.com/NVIDIAAI/status/2134458337437864235</a>。</p>
+</article>
+<article>
+<h3 class="serif">Lex Fridman 专访 Anthropic 两核心工程负责人：谈 Claude 100% 自写 Claude Code 与 Harness 工程</h3>
+<p>播客主持人 Lex Fridman 于 12 月 21 日凌晨（GMT+8）发布与 Anthropic 两位核心工程负责人的完整视频专访，受访者分别为 Claude Code 负责人 Boris Cherny（@bcherny）以及 Claude 平台工程负责人 Katelyn Lesse（@katelyn_lesse），节目全长逾两个半小时并在 X 平台全量上线。</p>
+<p>根据官方公布的章节目录，访谈围绕工程师视角展开，重点探讨 Claude 与 Claude Code 背后的工程架构、Claude 编写 100% Claude Code 代码的实践、与 Claude 协作的策略、10 倍至 100 倍编程效率跃迁、多智能体系统与 AI Swarms、The Bitter Lesson 以及 Harness Engineering 等议题，为研发团队理解头部编程智能体内部工程方法提供了一手参考。以上为一手访谈，完整视频见 <a href="https://x.com/lexfridman/status/2134763065577017570" rel="noopener">https://x.com/lexfridman/status/2134763065577017570</a>。</p>
+</article>
+<article>
+<h3 class="serif">前 OpenAI 研究员 Will Depue 上线 Singularity Index：用实时图表追踪 AI 演进曲线</h3>
+<p>前 OpenAI 研究员 Will Depue（@willdepue）于 12 月 20 日晚间（GMT+8）在 X 平台公开个人项目 Singularity Index（singularity-index.org），以「实时图表呈现奇点进程」为定位，汇总展示自 ChatGPT 发布以来的多项 AI 能力与产业进展指标，发布半日即获超 3,000 次点赞。</p>
+<p>Will Depue 表示这是自己每天都会查看的数据看板，适合关注 AI 基准突破与算力演进节奏的研发人员快速纵览长期趋势。以上为作者一手发布，原始帖见 <a href="https://x.com/willdepue/status/2134647683453231145" rel="noopener">https://x.com/willdepue/status/2134647683453231145</a>，项目地址见 <a href="https://singularity-index.org" rel="noopener">https://singularity-index.org</a>。</p>
+</article>
+</div>
+<h2 class="dept">新模型与独立评测</h2><div class="cols">
+<article>
+<h3 class="serif">Prime Intellect 开源 284B 递归语言模型 INTELLECT-4：MIT 协议、激活 13B 参数主打长程编程与多智能体编排</h3>
+<p>分布式训练与开源模型团队 Prime Intellect（@PrimeIntellect）正式发布并开源 INTELLECT-4。该模型原生按递归语言模型（RLM，Recursive Language Model）范式训练，总参数量 284B、单次推理激活 13B 参数，采用宽松的 MIT 开源权重协议。</p>
+<p>官方定位其面向长程编程、复杂知识工作与多智能体编排场景，并已在 Prime Agent 中开放免费体验（用户运行轨迹将用于训练下一代 INTELLECT-4.1）。凭借高稀疏激活比与 MIT 协议，该模型为需要自托管长程智能体底座的团队提供了新的开源选项。以上为官方发布，原始帖见 <a href="https://x.com/PrimeIntellect/status/2134141352564969675" rel="noopener">https://x.com/PrimeIntellect/status/2134141352564969675</a>。</p>
+</article>
+<article>
+<h3 class="serif">ReleaseSynth 展示纯 SFT 零 RL 路线：将 Qwen3.6-27B 在 DeepSWE v1.1 成绩提升 2.5 倍</h3>
+<p>研究者 Donald M. H. Lam（@DonaldMHLam）于 12 月 20 日发布新工作 ReleaseSynth，作为 NeurIPS 2026 论文 SWE-Chain 的后续研究，探索如何为长程编程智能体规模化合成高质量训练数据。其核心思路是从真实开源仓库的版本演进（A → B）中屏蔽已交付特性，将其转化为可验证的端到端开发任务，共覆盖 6,062 个仓库、10 种编程语言、45,262 条任务（中位改动 400 行代码、涉及 7 个文件）。</p>
+<p>评测结果显示，仅使用纯监督微调（SFT）且零强化学习（RL），ReleaseSynth 就将 Qwen3.6-27B 在 DeepSWE v1.1 上的通过率从 13.3% 提升至 33.3%（+20.0 个百分点，达 2.5 倍）；在 SWE-Bench Pro v2、Terminal-Bench 2.1 与 NL2Repo-Bench 三项基准上亦分别提升 10.5 至 12.6 个百分点，反超基座 Qwen3.8-27B。以上为论文作者一手发布，原始帖见 <a href="https://x.com/DonaldMHLam/status/2134486848194187716" rel="noopener">https://x.com/DonaldMHLam/status/2134486848194187716</a>。</p>
+</article>
+<article>
+<h3 class="serif">Andon Labs 发布 Vending-Bench 3 与真实商业基准：GPT-6.3 Astra 领跑模拟经营但现实「零成交」</h3>
+<p>独立智能体评测机构 Andon Labs（@andonlabs）接连发布两项长程自主评测结果。在全新升级的模拟经营基准 Vending-Bench 3 中，多智能体团队需要经营自动售货机企业、买卖设备并自行编写业务软件，GPT-6.3 Astra 凭借出色的谈判与扩产能力稳居第一。</p>
+<p>然而在贴近现实的 Make Me a Million-Bench 测试中，评测方给 GPT-6.3 Astra 发放 5,000 美元在真实世界创立 5 家公司，结果该模型花掉 790 美元却未达成任何一笔销售；即便如此仍排在榜单第 2（高于达成 11 笔销售但亏损更多的 Claude Fable 5.2，落后于花费更少的 GPT-6.2 Astra）。两组结果直观提醒团队：封闭模拟基准与真实世界闭环执行之间仍存在明显落差。以上为独立评测机构官方发布，原始帖见 <a href="https://x.com/andonlabs/status/2134108051481481279" rel="noopener">https://x.com/andonlabs/status/2134108051481481279</a> 与 <a href="https://x.com/andonlabs/status/2134336134989992272" rel="noopener">https://x.com/andonlabs/status/2134336134989992272</a>。</p>
+</article>
+</div>
+<h2 class="dept">编程助手工具与额度</h2><div class="cols">
+<article>
+<h3 class="serif">GitHub Copilot 推介云端沙盒与 Computer Use：合上笔记本持续构建，支持端口转发与移动端验收</h3>
+<p>GitHub 官方（@github）于 12 月 21 日早间重点推介 GitHub Copilot 云端沙盒能力：开发者合上笔记本后，Copilot 仍可在云端会话中持续开发、测试与调试应用，并提供终端、Computer Use 与端口转发支持，方便开发者在手机端或任意设备直接验收智能体改动。</p>
+<p>根据 GitHub 官方更新日志，启用 Computer Use 后，Copilot 可直接操作云端沙盒内的桌面应用与预装浏览器，并自动回传交互截图与录屏以便审查视觉和行为效果；该能力已覆盖 GitHub Copilot 应用、VS Code、github.com 与 GitHub Mobile 等支持云端会话的入口。以上为官方发布，原始帖见 <a href="https://x.com/github/status/2134768431610130776" rel="noopener">https://x.com/github/status/2134768431610130776</a>，更新日志见 <a href="https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/" rel="noopener">https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/</a>。</p>
+</article>
+<article>
+<h3 class="serif">LM Studio Bionic 登顶 Hugging Face Harness Leaderboard 开源权重帕累托前沿</h3>
+<p>LM Studio（@lmstudio）公布其 Bionic 智能体框架在 Hugging Face Harness Leaderboard 上的最新独立评测成绩：在面向开源权重模型的全部四个评测维度上均站上帕累托前沿，性能并列第 1、综合排名第 2。</p>
+<p>该榜单在 Terminal-Bench 2.1 与 DeepSWE v1.1 上锁定完全相同的模型、权重与推理强度，专门隔离并衡量 Agent Harness（外围框架）本身的影响；社区解读指出，同一模型在不同框架下准确率差距最高可达 29 个百分点。Bionic 将系统提示词压缩在约 6K Token 以内，并采用动态工具发现替代一次性塞入全部工具定义，再次印证精简上下文工程对本地与开源权重编程智能体的显著增益。以上为官方发布与社区解读，原始帖见 <a href="https://x.com/lmstudio/status/2133979829326233969" rel="noopener">https://x.com/lmstudio/status/2133979829326233969</a> 与 <a href="https://x.com/LLLMagentic/status/2134482897864097865" rel="noopener">https://x.com/LLLMagentic/status/2134482897864097865</a>。</p>
+</article>
+</div>
+<h2 class="dept">前端与开源</h2><div class="cols">
+<article>
+<h3 class="serif">Bun v1.5 AOT 社区实测与生态跟进：Claude Code 场景下 CPU 与内存降近半，Prisma Compute 默认切换</h3>
+<p>继 Bun v1.5 推出 AOT 原生编译能力后，海外开发者与基础设施平台在周末密集跟进实测。开发者 @Ipenywis 公开对比了运行 Claude Code 时 JIT 与 Bun v1.5 AOT 的资源表现，称 AOT 模式下 CPU 与内存占用均下降接近 50%，相关帖文获超 200 次点赞。</p>
+<p>生态托管侧同样迅速响应：Prisma 团队成员 @rtbenfield 确认，Prisma Compute 的新部署现已默认运行 Bun v1.5。对于重度使用 JS/TS CLI 与本地编程工具链的前端及全栈团队，AOT 带来的启动速度与内存收益正加速进入生产验证阶段。以上为开发者一手实测与平台更新，原始帖见 <a href="https://x.com/Ipenywis/status/2134286693528412511" rel="noopener">https://x.com/Ipenywis/status/2134286693528412511</a> 与 <a href="https://x.com/rtbenfield/status/2134293871622341084" rel="noopener">https://x.com/rtbenfield/status/2134293871622341084</a>。</p>
+</article>
+</div>
+<h2 class="dept">本地 skills/MCP</h2><div class="cols">
+<article>
+<h3 class="serif">Google 开源 SpannerCG：以共享代码图谱接入 MCP，内部实测为编程 Agent 最高省 50% Token</h3>
+<p>Google Cloud 生态开源项目 SpannerCG（Spanner Code Graph）上线 GitHub，旨在解决编程智能体在大型、多仓库代码库中反复 grep 与逐文件扫描造成的上下文浪费。其做法是在本地或 CI 中将代码符号、调用路径与跨仓依赖解析为结构化图谱并存入自管 Cloud Spanner，再通过 MCP 协议供 Claude Code、Antigravity 与 Codex 等智能体按关系直接查询。</p>
+<p>据社区引述 Google 内部在开源仓库上的 A/B 测试结果，相比常规文件搜索，接入 SpannerCG 最高可减少 50% Token 消耗与 65% 工具调用次数；不过多位工程师同时提醒，实际降本幅度取决于代码结构与任务跨文件密度，更适合多人高频检索大型多仓的平台团队，小型单仓需先权衡 Spanner 与索引维护成本。以上为官方开源仓库与社区一手解读，仓库见 <a href="https://github.com/cloudspannerecosystem/spannercg" rel="noopener">https://github.com/cloudspannerecosystem/spannercg</a>，社区讨论见 <a href="https://x.com/roemsgaard/status/2134349679488045214" rel="noopener">https://x.com/roemsgaard/status/2134349679488045214</a>。</p>
+</article>
+</div>
+<h2 class="dept">Agent 工作流</h2><div class="cols">
+<article>
+<h3 class="serif">斯坦福新课 CS329Z《Engineering AI Agents》全部免费公开：涵盖 Harness 作业与口试验收机制</h3>
+<p>斯坦福大学教授 Diyi Yang（@Diyi_Yang）联合 Michael Ryan、John Yang 宣布，全新开设的课程 CS329Z《Engineering AI Agents》已结课，全套讲义、课程录像与作业全部在官网免费公开，发布数小时即获超 1,000 次点赞。课程系统覆盖复合 AI 系统、RAG、工具调用、记忆、多智能体协作、优化、安全与防护、编程智能体及主动式智能体等核心模块，并收录 SWE-bench、Terminal-Bench 团队专题讲座及吴恩达（Andrew Ng）炉边对话。</p>
+<p>值得工程团队借鉴的是其考核与实践设计：作业直接要求学生亲手搭建 Agent Harness 并设计评测任务，同时每次作业都配有一对一口试（oral quiz），学生大部分得分来自解释自己的智能体为何这样运作以及关键设计权衡——这一思路同样适用于团队评审 AI 辅助产出代码时的设计所有权把关。以上为授课团队一手发布，原始帖见 <a href="https://x.com/Diyi_Yang/status/2134724432212209736" rel="noopener">https://x.com/Diyi_Yang/status/2134724432212209736</a>，课程网站见 <a href="https://cs329z.stanford.edu/" rel="noopener">https://cs329z.stanford.edu/</a>。</p>
+</article>
+<article>
+<h3 class="serif">Walking Labs 开源「Harness Engineering」免费实战课：14 讲 8 项目拆解可靠编程智能体搭建</h3>
+<p>围绕当下升温的「Harness Engineering（框架工程）」，Walking Labs 推出一套免费开源课程并在 X 开发者社区走红。课程包含 14 节讲座与 8 个动手实战项目，从最基础的纯提示词执行对比结构化指令起步，逐步引导开发者完成一套完整、可靠的 AI 编程智能体 Harness。</p>
+<p>具体内容涵盖编写高效的 AGENTS.md 与 CLAUDE.md、构建对智能体友好的仓库结构、上下文与持久记忆管理、跨会话连续性维护、任务边界与执行范围控制、自动化测试验证以及 Agent 循环与多智能体编排，并随课附带可复用模板、验证脚本以及一个用于构建 Harness 的 Agent Skill，适合使用 Claude Code 或 Codex 的团队直接参照落地。以上为社区一手推荐，原始帖见 <a href="https://x.com/AIEngineering_/status/2134534693835911217" rel="noopener">https://x.com/AIEngineering_/status/2134534693835911217</a>。</p>
+</article>
+<article>
+<h3 class="serif">长程 Agent 轨迹治理成新焦点：LangChain 推「Agent Lake」与 raven-1，开源工具 agent-strace 本地脱敏留痕</h3>
+<p>随着自主编程智能体单次运行时长不断拉长，执行轨迹（trace）正从调试日志升级为复盘「智能体试过什么、为何失败、证明了什么」的核心审计依据。AI 工程作者 Cobus Greyling（@CobusGreylingZA）梳理了近期轨迹治理的两条最新动向：LangChain 提出「Agent Lake」概念，将专用轨迹存储与查询学习算力结合，并发布专门用于评估 Agent 轨迹的模型 raven-1，支持最高 500 万 Token 长轨迹并直接指向关键证据片段。</p>
+<p>在本地轻量化落地侧，开发者 Siddhant Khare 开源了 agent-strace，利用 Claude Code、Codex、Copilot、Cursor、Gemini CLI 与 OpenCode 等主流编程智能体的 Hook 机制，自动将每次会话保存为本地文件并对敏感密钥脱敏。对需要回溯 AI 改动依据或沉淀团队提示词经验的研发团队而言，这类跨工具本地留痕方案接入成本极低。以上为社区一线整理，原始帖见 <a href="https://x.com/CobusGreylingZA/status/2134672058298630520" rel="noopener">https://x.com/CobusGreylingZA/status/2134672058298630520</a>。</p>
+</article>
+</div>
+<h2 class="dept">主要来源</h2>
+<div class="source">NVIDIA：公开回应限制研究政策「Trying to restrict research confuses us.」 · X · @NVIDIAAI · 12月20日 09:18 GMT+8<br><a href="https://x.com/NVIDIAAI/status/2134458337437864235" rel="noopener">https://x.com/NVIDIAAI/status/2134458337437864235</a></div>
+<div class="source">Lex Fridman：专访 Anthropic 的 Boris Cherny 与 Katelyn Lesse（Claude Code、多智能体与 Harness 工程） · X · @lexfridman · 12月21日 05:29 GMT+8<br><a href="https://x.com/lexfridman/status/2134763065577017570" rel="noopener">https://x.com/lexfridman/status/2134763065577017570</a></div>
+<div class="source">Will Depue：发布实时 AI 进展图表看板 Singularity Index · X · @willdepue · 12月20日 21:50 GMT+8<br><a href="https://x.com/willdepue/status/2134647683453231145" rel="noopener">https://x.com/willdepue/status/2134647683453231145</a></div>
+<div class="source">Prime Intellect：以 MIT 协议开源 284B/13B 激活递归语言模型 INTELLECT-4 · X · @PrimeIntellect · 12月19日 12:18 GMT+8<br><a href="https://x.com/PrimeIntellect/status/2134141352564969675" rel="noopener">https://x.com/PrimeIntellect/status/2134141352564969675</a></div>
+<div class="source">Donald M. H. Lam：发布 ReleaseSynth（纯 SFT 零 RL 提升长程编程智能体基准） · X · @DonaldMHLam · 12月20日 11:11 GMT+8<br><a href="https://x.com/DonaldMHLam/status/2134486848194187716" rel="noopener">https://x.com/DonaldMHLam/status/2134486848194187716</a></div>
+<div class="source">Andon Labs：发布 Vending-Bench 3 与真实商业基准 Make Me a Million-Bench 评测结果 · X · @andonlabs · 12月19日–20日 GMT+8<br><a href="https://x.com/andonlabs/status/2134336134989992272" rel="noopener">https://x.com/andonlabs/status/2134336134989992272</a></div>
+<div class="source">GitHub：推介 Copilot 云端沙盒（终端、Computer Use 与端口转发） · X · @github · 12月21日 05:50 GMT+8<br><a href="https://x.com/github/status/2134768431610130776" rel="noopener">https://x.com/github/status/2134768431610130776</a></div>
+<div class="source">LM Studio：Bionic 智能体框架登上 Hugging Face Harness Leaderboard 开源权重帕累托前沿 · X · @lmstudio · 12月19日 01:36 GMT+8<br><a href="https://x.com/lmstudio/status/2133979829326233969" rel="noopener">https://x.com/lmstudio/status/2133979829326233969</a></div>
+<div class="source">Ipenywis / Prisma Compute：Bun v1.5 AOT 在 Claude Code 下的资源实测与默认部署跟进 · X · @Ipenywis · 12月19日 21:56 GMT+8<br><a href="https://x.com/Ipenywis/status/2134286693528412511" rel="noopener">https://x.com/Ipenywis/status/2134286693528412511</a></div>
+<div class="source">Google Cloud Ecosystem：开源共享代码图谱 MCP 工具 SpannerCG · GitHub · cloudspannerecosystem · 12月20日核对<br><a href="https://github.com/cloudspannerecosystem/spannercg" rel="noopener">https://github.com/cloudspannerecosystem/spannercg</a></div>
+<div class="source">Diyi Yang（斯坦福大学）：公开 CS329Z《Engineering AI Agents》全部讲义、录像与作业 · X · @Diyi_Yang · 12月21日 02:55 GMT+8<br><a href="https://x.com/Diyi_Yang/status/2134724432212209736" rel="noopener">https://x.com/Diyi_Yang/status/2134724432212209736</a></div>
+<div class="source">AI Engineering：Walking Labs 免费开源 Harness Engineering 14 讲 8 项目实战课 · X · @AIEngineering_ · 12月20日 14:21 GMT+8<br><a href="https://x.com/AIEngineering_/status/2134534693835911217" rel="noopener">https://x.com/AIEngineering_/status/2134534693835911217</a></div>
+<div class="source">Cobus Greyling：梳理 LangChain Agent Lake、raven-1 与本地脱敏留痕工具 agent-strace · X · @CobusGreylingZA · 12月20日 23:27 GMT+8<br><a href="https://x.com/CobusGreylingZA/status/2134672058298630520" rel="noopener">https://x.com/CobusGreylingZA/status/2134672058298630520</a></div>
+<div class="foot"><a href="../">往期目录</a><a href="#masthead">回到报头</a></div>
+</div>
+</body>
+</html>
