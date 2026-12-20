@@ -2,6 +2,13 @@
   {
     "date": "2026-12-20",
     "weekday": "星期日",
+    "edition": "evening",
+    "path": "2026-12-20/evening.html",
+    "summary": "AI 要闻方面，世界人工智能合作组织（WAICO）12 月 19 日在上海正式投入实体化运行，作为 AI 领域首个政府间国际组织，中方宣布提供涵盖主权大模型训练部署、开源生态共建与安全治理在内的六项支持；北京人形发布面向真实产业场景的轮……"
+  },
+  {
+    "date": "2026-12-20",
+    "weekday": "星期日",
     "edition": "morning",
     "path": "2026-12-20/morning.html",
     "summary": "AI 要闻方面，Anthropic 联合创始人兼负责任扩展官 Sam McCandlish 宣布从下一代 Opus 起默认屏蔽 LLM 预训练研究，并公开确认自 Fable 5.2 起已在训练阶段限制公开模型的 LLM 研发能力，在 X……"
