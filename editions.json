@@ -2,6 +2,13 @@
   {
     "date": "2026-12-21",
     "weekday": "星期一",
+    "edition": "evening",
+    "path": "2026-12-21/evening.html",
+    "summary": "OpenRouter 12月14日至20日调用数据显示，中国大模型周调用量达 192.63 万亿 Token（环比增 47.21%），DeepSeek 包揽全球前三，新上线的 DeepSeek V4.1 Flash 1214 首周即达 ……"
+  },
+  {
+    "date": "2026-12-21",
+    "weekday": "星期一",
     "edition": "morning",
     "path": "2026-12-21/morning.html",
     "summary": "AI 要闻方面，针对 Anthropic 日前宣布下代 Opus 默认屏蔽 LLM 预训练研究的新政，NVIDIA 官方账号在 X 平台以一句「试图限制研究令人费解」公开表态，单帖收获近 5.9 万点赞，令封闭护栏与开放研究的路线分歧继……"
