@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-23",
+    "weekday": "星期三",
+    "edition": "morning",
+    "path": "2026-12-23/morning.html",
+    "summary": "AI 要闻与安全治理方面，Claude 上线「保存网站登录」测试版，支持在人工审批后自动登录续跑任务；Google DeepMind 披露「安全监督 Agent」，采用确定性规则与选择性 AI 推理混合防御间接提示词注入；Anthrop……"
+  },
+  {
     "date": "2026-12-22",
     "weekday": "星期二",
     "edition": "evening",
