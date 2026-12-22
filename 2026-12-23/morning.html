@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日AI早报｜2026年12月23日星期三</title>
+<style>
+:root{--bg:#fbfaf6;--fg:#1a1a1a;--muted:#555;--faint:#777;--rule:#c9c4b8;--subtle:#e3dfd5;--link:#1a1a1a;}
+@media (prefers-color-scheme: dark){:root{--bg:#151515;--fg:#e8e6e1;--muted:#aaa;--faint:#8f8f8f;--rule:#3a3a3a;--subtle:#2a2a2a;--link:#e8e6e1;}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",system-ui,sans-serif;line-height:1.7;font-size:16px}
+.page{max-width:76rem;margin:0 auto;padding:1.25rem 1rem 3rem}
+.serif{font-family:"Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC","SimSun",serif}
+.rule-double{border-top:1px solid var(--fg);border-bottom:1px solid var(--fg);height:5px}
+.rule-thick{border-top:2px solid var(--fg)}
+.rule-thin{border-top:1px solid var(--rule)}
+.nameplate{font-size:clamp(2.4rem,7vw,4.2rem);font-weight:600;line-height:1.15;letter-spacing:.18em;text-align:center;padding:1.05rem .18em 0.85rem 0;margin:0}
+.dateline{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.4rem 1rem;font-size:.85rem;color:var(--muted);padding:.5rem 0}
+.motto{font-size:.85rem;color:var(--faint);text-align:center;padding:.45rem 0;letter-spacing:.08em}
+.dept{font-size:1rem;font-weight:600;letter-spacing:.18em;text-align:center;margin:1.75rem 0 1rem;padding:.45rem 0;border-top:2px solid var(--fg);border-bottom:1px solid var(--rule)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,28rem),1fr));column-gap:1.75rem;row-gap:1.25rem;align-items:start}
+article{min-width:0;padding-bottom:1rem;border-bottom:1px solid var(--subtle)}
+h3{font-size:1.2rem;line-height:1.45;font-weight:600;margin:0 0 .55rem}
+p{margin:0 0 .7rem}
+.lead p{font-size:1.02rem}
+a{color:var(--link);text-decoration:underline;overflow-wrap:anywhere}
+.source{font-size:.85rem;color:var(--muted);margin:0 0 .65rem}
+.foot{margin-top:2rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 1rem;font-size:.85rem;color:var(--muted);border-top:1px solid var(--rule);padding-top:.75rem}
+.foot a{color:var(--muted)}
+.archive{list-style:none;padding:0;margin:0}
+.archive li{padding:.8rem 0;border-bottom:1px solid var(--subtle)}
+.archive .d{font-weight:600}
+.badge{display:inline-block;border:1px solid var(--rule);border-radius:3px;padding:0 .45em;font-size:.8rem;margin:0 .4rem;color:var(--muted)}
+.archive .s{color:var(--muted);font-size:.92rem;margin-top:.2rem}
+</style>
+</head>
+<body id="top">
+<div class="page">
+<header id="masthead">
+<div class="rule-double"></div>
+<h1 class="nameplate serif">每日AI早报</h1>
+<div class="rule-thick"></div>
+<div class="dateline"><span>2026年12月23日星期三</span><span>早刊</span><span>亚洲/香港时间（GMT+8）</span></div>
+<div class="rule-thin"></div>
+<div class="motto">只收录能核对到来源的消息</div>
+<div class="rule-double"></div>
+</header>
+<h2 class="dept">今日导读</h2><div class="lead">
+<p>AI 要闻与安全治理方面，Claude 上线「保存网站登录」测试版，支持在人工审批后自动登录续跑任务；Google DeepMind 披露「安全监督 Agent」，采用确定性规则与选择性 AI 推理混合防御间接提示词注入；Anthropic 复盘为期 14 天的「AI 自我改进限速」试点，OpenAI 则宣布所有涉及推理的研究任务均须附带已审批的安全案例。</p>
+<p>独立评测与反常识结论突出：Deepnote 基准让五大编程 Agent 构建 250 个真实数据应用，仅 17 个完全无误，静默数据错误率是明显崩溃的 7 倍，同一模型更换 Harness 后胜率差近 2 倍；开源基准 specbench 在单卡 B300 上实测发现，投机解码在 256 并发下反而比关闭慢近半（0.52x–0.64x）。</p>
+<p>工具与工作流方面，Devin 登陆 iOS、Google Antigravity 推出原生移动端；VS Code「打开文件夹即 RCE」漏洞仍波及 Cursor、Antigravity 与 Positron；FlashCUA 开源免训练实时 Computer Use 栈，Things 3 上线「云端只写 / 本地全权限」双模式 MCP；Grok Build 团队复盘 2 名工程师用 7 个 Project 一月合并 6,806 个 PR 的工程纪律。</p>
+</div>
+<h2 class="dept">AI 要闻</h2><div class="cols">
+<article>
+<h3 class="serif">Claude 上线「保存网站登录」测试版：默认每次审批，覆盖 Mac 与 iOS</h3>
+<p>Anthropic 官方账号 @claudeai 于 12 月 23 日凌晨（GMT+8）宣布，用户现可在 Claude 中保存常用网站的登录凭据；当任务遇到登录环节时，Claude 可自行登录并继续执行，默认策略为每次登录前均需用户确认批准。来源性质：官方。</p>
+<p>该功能以测试版形式率先向美国区 Pro、Max 与 Ultra 订阅用户开放，支持 Mac 与 iOS 端以及 Claude 与 Claude Duet 场景。对需要跨站点持续执行任务的桌面与个人 Agent 而言，凭据托管与逐步审批正成为连接「能看网页」与「能办完事」的关键基础设施。原帖见 <a href="https://x.com/claudeai/status/2135407515081064800" rel="noopener">@claudeai 发布帖</a>。</p>
+</article>
+<article>
+<h3 class="serif">Google DeepMind 披露「安全监督 Agent」：规则代码与 AI 推理混合拦截</h3>
+<p>Google DeepMind 于 12 月 22 日晚（GMT+8）分享其内置「安全监督 Agent」（security oversight agent）的早期评估报告。针对多步骤自主 Agent 易受网页、文档或代码仓库中隐藏指令诱导（间接提示词注入）而误用权限的问题，该方案在动作实际执行前进行实时审查，而非仅过滤输入输出文本。来源性质：官方。</p>
+<p>在架构设计上，DeepMind 指出纯静态规则难以应对开放式任务，而纯 AI 监控器本身也可能被诱导绕过，因此采取混合思路：将确定性安全规则代码、传统安全工具与选择性 AI 推理结合。日常操作无感放行，确认的威胁自动拦截，高风险动作（如向外发送数据）则单独把关。原帖见 <a href="https://x.com/GoogleDeepMind/status/2135379373309960493" rel="noopener">@GoogleDeepMind 发布帖</a>。</p>
+</article>
+<article>
+<h3 class="serif">Anthropic 复盘 14 天「AI 自我改进限速」试点；OpenAI 强制推理任务过审安全案例</h3>
+<p>Anthropic 于 12 月 22 日（GMT+8）公布其首次「递归自我改进限速」试点复盘：在 14 天等待期内，新的内部前沿模型仅可用于安全与常规工作，禁止用于构建更强能力模型，旨在为人类留出检验窗口、防止模型迭代速度脱离人工核查能力。来源性质：官方。</p>
+<p>次日凌晨（GMT+8），OpenAI 同步宣布流程升级：自内部事故后引入的「安全案例」（safety case）机制已全面收紧，现阶段所有涉及模型推理的研究任务都必须在运行前通过已审批的安全案例审查，并由中央系统 Control Room 自动强制执行；官方同时公开了一份经脱敏处理的前沿强化学习训练安全案例供外界讨论。原帖分别见 <a href="https://x.com/AnthropicAI/status/2135163825662177436" rel="noopener">@AnthropicAI 试点帖</a> 与 <a href="https://x.com/OpenAI/status/2135455971493441626" rel="noopener">@OpenAI 安全案例帖</a>。</p>
+</article>
+</div>
+<h2 class="dept">新模型与独立评测</h2><div class="cols">
+<article>
+<h3 class="serif">Deepnote 实测 250 个数据应用：仅 17 个完全正确，静默算错概率是崩溃的 7 倍</h3>
+<p>Deepnote 联合创始人 Jakub Jurovych 于 12 月 22 日晚（GMT+8）发布 Deepnote Data Apps Benchmark 实测结果：团队给 Claude Code、Codex、Gemini CLI、Snowflake Cortex Code 与 Databricks Genie Code 五款 Agent 下达相同的 50 条一句话需求，并接入包含 BigQuery、PostHog、Stripe 等 11 项服务的虚构公司历史数据，最终生成 250 个数据应用，由人类与 AI 评审围绕数据准确性、交互性、可读性等 8 个维度打分。来源性质：一手。</p>
+<p>最颠覆直观印象的发现是「看起来能跑」与「真的能用」之间的巨大落差：250 个应用里只有 9 个明显崩溃，但在其余 241 个可运行应用中，39% 存在至少一处严重缺陷；静默数据错误出现概率是明显崩溃的 7 倍。三大常见翻车类型分别为：数据质量问题 27.4%（如把 536,446 美元算成 5,360 万美元、把 13.5 万美元即将到期合同显示为 15.3 万美元自动续约、给无评分的 12 家公司统一填上 4.2 分）、UX 与无障碍问题 13.7%、交互失效 11.6%（按钮无响应或下拉框损坏）。</p>
+<p>评测还直接验证了 Harness 的决定性权重：运行同一个底层模型（Opus 5.5），Claude Code 的胜率接近 Snowflake Cortex Code 的两倍（32 胜 vs 17 胜），严重数据错误率却低约五倍（4.1% vs 20.8%）。综合评分方面，Claude Code 以 3.46/5 居首，Codex 在帕累托效率与低数据错误率上表现突出。作者结论指出，不带 Harness 名称的模型跑分只说明了一半事实；若不在数据模型层先定义指标口径并做前置校验，单纯换更强模型也救不了不做检查的外壳。原帖见 <a href="https://x.com/jakubjurovych/status/2135390336574685308" rel="noopener">基准主帖</a> 与 <a href="https://x.com/jakubjurovych/status/2135390339116499154" rel="noopener">失败模式拆解帖</a>。</p>
+</article>
+<article>
+<h3 class="serif">Agent Arena 首测 Sonnet 5.6：6,900 次真实会话居第 4、成本降 41%；AA 披露拒答率分化</h3>
+<p>独立评测平台 @arena 于 12 月 23 日凌晨（GMT+8）公布 Claude Sonnet 5.6（Max）在真实用户会话中的首批成绩：基于 6,900 次真实 Agent 会话，该模型以 1346 分空降 Agent Arena Index 第 4 位，较 Sonnet 5.5（Max，1290 分、第 8 位）提升 56 分；单任务中位成本降至 2.56 美元（较 5.5 的 4.36 美元降 41%），中位耗时从 21.3 分钟缩至 8.9 分钟（快 58%）。分项上，多模态 +73 分、对话 +60 分、编程 +50 分、办公 +27 分。Opus 5.6 真实会话成绩尚待公布。来源性质：一手。</p>
+<p>同日，Artificial Analysis（@ArtificialAnlys）单独披露了 5.6 系列在 Max 档下的拒答率变化：与 5.5 相比，Intelligence Index 上的拒答率双双上升（Opus 从 3.0% 升至 3.9%，Sonnet 从 0.3% 升至 2.9%）；但在 Coding Agent Index 上，Opus 5.6 的拒答率反而从 8.8% 降至 6.7%，Sonnet 则从 4.5% 升至 5.4%。上述拒答指任务被中断或触发回退，与专门的安全基准测试口径不同。原帖见 <a href="https://x.com/arena/status/2135481304460530094" rel="noopener">@arena 实测帖</a> 与 <a href="https://x.com/ArtificialAnlys/status/2135465918801084454" rel="noopener">@ArtificialAnlys 拒答率帖</a>。</p>
+</article>
+<article>
+<h3 class="serif">specbench 开源实测反常识：高并发下投机解码反而拖慢推理近一半</h3>
+<p>Infinity 工程师 Elliot Arledge 于 12 月 23 日凌晨（GMT+8）开源生产级投机解码基准 specbench。区别于常见的单用户吞吐测试，该基准回放多轮编程 Agent 会话，并将并发压测推高至 256 名用户。来源性质：一手。</p>
+<p>在单张 B300 运行 Qwen4 35B（分别对比自带 MTP 头与 3 款开源 dflash2 草稿模型）的首批实测显示：单用户时四组方案全部提速 1.44x–1.52x；但升至 128 并发后，仅 Qwen 原生 MTP 仍保持正向收益（1.13x）；到了 256 并发，所有投机解码方案反而全线慢于直接关闭（0.52x–0.64x）。根因在于草稿模型与额外缓存吞噬了本应留给用户的 KV cache，迫使服务端不断重算已见过的提示词。原帖见 <a href="https://x.com/elliotarledge/status/2135434789088108840" rel="noopener">@elliotarledge 发布帖</a>。</p>
+</article>
+</div>
+<h2 class="dept">编程助手工具与额度</h2><div class="cols">
+<article>
+<h3 class="serif">编程 Agent 走向移动端：Devin 登陆 iOS，Google Antigravity 推出原生控制端</h3>
+<p>Cognition 于 12 月 23 日凌晨（GMT+8）宣布 Devin 正式上线 iOS 端：由于 Devin 运行在独立的云端环境中，开发者合上笔记本或处于无网环境时任务仍会继续推进，可在手机端跟进进度与审批。来源性质：官方。</p>
+<p>几乎同步，Google Antigravity（@antigravity）也推出 Android 与 iOS 原生移动应用，并放出操作演示：支持在云端远程实例与配对的本地桌面/CLI 实例之间切换、用语音输入触发 /swarm 多任务并行、实时查看子 Agent 进展与产物，以及在手机端审查方案和 diff。原帖见 <a href="https://x.com/cognition/status/2135408967232991441" rel="noopener">@cognition 发布帖</a>、<a href="https://x.com/antigravity/status/2135071849931559109" rel="noopener">@antigravity 上线帖</a> 与 <a href="https://x.com/antigravity/status/2135502136100217302" rel="noopener">功能演示帖</a>。</p>
+</article>
+<article>
+<h3 class="serif">安全预警：VS Code「打开文件夹即 RCE」漏洞（CVE-2026-70094）仍波及多款 AI IDE 分支</h3>
+<p>安全资讯账号 @sysxplore 于 12 月 22 日（GMT+8）转引 Pluto Security 研究员 Timor Halabi 与 Shaked Becher 的披露：微软已于 11 月 10 日在 VS Code 1.145.3 中修复内置 JavaScript 调试器的高危漏洞 CVE-2026-70094（CVSS 8.8）——该漏洞允许恶意仓库在弹出「是否信任作者」提示之前直接执行任意代码。但基于 VS Code 分叉的多款 AI IDE 同步滞后，其中 Google Antigravity 被指落后上游约 40 个版本。来源性质：媒体（转引安全研究员一手披露）。</p>
+<p>截至 12 月 21 日，Cognition 的 Devin Desktop（3.17.16）与 Amazon Kiro（1.7.25）已包含修复，而 Cursor、Antigravity 与 Positron 仍受影响，且研究员称已发现武器化 PoC。在相关厂商完成升级前，审查陌生开源仓库时建议先通过浏览器或一次性虚拟机隔离查看，切忌直接用桌面 IDE 打开未知文件夹。原帖见 <a href="https://x.com/sysxplore/status/2135195493223526551" rel="noopener">@sysxplore 预警帖</a>。</p>
+</article>
+<article>
+<h3 class="serif">年末额度窗口汇总：Grok Bot 与 Claude 相继推出 2 倍限时用量</h3>
+<p>12 月 23 日早（GMT+8），@bot 宣布即日起至 1 月 4 日为所有 Grok Bot 用户将每周额度翻倍。此前，Claude 官方账号 @claudeai 也已确认，在符合条件的付费方案上，即日起至 1 月 3 日 16:00 PT（GMT+8 为 1 月 4 日 08:00）提供最高 2 倍假期用量上限（Claude Code 亦同步适用）。来源性质：官方。</p>
+<p>原帖分别见 <a href="https://x.com/bot/status/2135511441415491678" rel="noopener">@bot 翻倍通知</a> 与 <a href="https://x.com/claudeai/status/2135101202266481127" rel="noopener">@claudeai 假期额度说明</a>。</p>
+</article>
+</div>
+<h2 class="dept">前端与开源</h2><div class="cols">
+<article>
+<h3 class="serif">FlashCUA 开源：免训练将开源 VLM 推至约 100–200ms 实时 Computer Use</h3>
+<p>开发者 Pranjal Aggarwal 于 12 月 23 日凌晨（GMT+8）发布 FlashCUA，主打无需额外微调即可把开源多模态模型（最高支持数百 B 参数）改造成类似 Skydive 的实时桌面操作 Agent。来源性质：一手。</p>
+<p>针对「大模型做 Computer Use 是否天生太慢」的质疑，作者拆解称慢的是长推理与数千 token 的整屏截图输入，而非单步动作解码本身。FlashCUA 的工程优化路径包括：结合 NVFP4、megakernels 与投机解码将解码推过 1,000 tok/s；把点击动作的 XML 输出从约 50 tokens 压缩到不足 10 tokens；仅通过 QUIC 传输屏幕变化像素；并将截屏、网络与 GPU 计算跨轮次流水线重叠。作者在 Qwen4-35B、Muse-Glimmer-30B、Inkling-594B 与 DeepSeek-V4.1-Flash 上实测单轮约 100–200ms，其中 594B 模型反应速度达 Skydive 的 2.1 倍（作者自报数据）。原帖见 <a href="https://x.com/PranjalAggarw16/status/2135423674891039100" rel="noopener">FlashCUA 主帖</a> 及技术拆解 <a href="https://x.com/PranjalAggarw16/status/2135424308071559464" rel="noopener">优化细节帖</a>。</p>
+</article>
+<article>
+<h3 class="serif">前端工具链迁移实测：6 个仓库切换 Bun 1.5，砍掉 Prettier/Biome 与 9,300 行胶水代码</h3>
+<p>开发者 @budivoogt 于 12 月 22 日晚（GMT+8）分享其将 6 个仓库迁至 Bun 1.5 的一手改造数据：彻底移除 Prettier 与 Biome 后，共删减超过 9,300 行配置与胶水代码。来源性质：一手。</p>
+<p>在包含 8,200 个文件的主力 SvelteKit 应用上，格式化耗时从 18.4s 降至 142ms（内存占用降为 1/8），跨两套工具耗时 48s 的类型感知 lint 合并为单遍 11.3s 并顺带抓出 230 余处真实的浮动 Promise 问题，单元测试提速 1.8 倍且内存减半。其公开的 Agent 迁移提示词颇具参考价值：要求先测冷热耗时与峰值内存、仅保留实测提速至少 1.2 倍且零回归的改动、CI 显式限制 --threads= 防止内存尖峰，并用契约测试阻止旧配置回流。原帖见 <a href="https://x.com/budivoogt/status/2135340436096999426" rel="noopener">@budivoogt 实测与提示词帖</a>。</p>
+</article>
+</div>
+<h2 class="dept">本地 skills/MCP</h2><div class="cols">
+<article>
+<h3 class="serif">Things 3 支持 MCP 公测：本地全权限与云端「只写」最小权限分流；Grok Bot 接入 iMessage</h3>
+<p>任务管理应用 Things 开发商 Cultured Code 于 12 月 23 日凌晨（GMT+8）宣布 Things 正式上线 MCP 公测，可接入 ChatGPT 与 Claude。面对外界关于隐私范围的追问，官方确认采用两种权限模式：Mac 本地 MCP 提供完整读写能力，而云端 MCP 仅开放写入（只写）能力，避免为「让 AI 记一条待办」而暴露整个收件箱与历史项目。来源性质：官方。</p>
+<p>同日，@bot 宣布 Grok Bot 正式接入 iMessage，支持单聊与拉入群聊协作。二三方生态接入 Personal Agent 时，「只写 / 最小授权」与原生消息通道正成为兼顾实用与边界控制的两类主流做法。原帖见 <a href="https://x.com/culturedcode/status/2135438522094084457" rel="noopener">@culturedcode 公告帖</a>、<a href="https://x.com/culturedcode/status/2135514558026625435" rel="noopener">权限模式回复</a> 与 <a href="https://x.com/bot/status/2135437161763844393" rel="noopener">@bot iMessage 公告</a>。</p>
+</article>
+<article>
+<h3 class="serif">开源代码地图工具 Tectum；开发者实测 /doctor 抓出 Skill 与 CLAUDE.md 静默冲突</h3>
+<p>开发者 @078sky 于 12 月 22 日晚（GMT+8）开源 MIT 协议工具 Tectum，旨在通过紧凑代码地图减少编程 Agent 盲目 grep 带来的 Token 消耗与架构腐化，支持 TypeScript/JS 与 Python，无额外 LLM 调用，兼容 Claude Code、Codex、Cursor 与 Antigravity。作者在 100 道微软 RefactorBench 任务上的自报对比显示，Token 降低 29.8%（对比 SpannerCG 的 16.0%）、盲搜调用减少 47.9%、索引体积 15 MB（单依赖，对比 SpannerCG 的 424 MB / 214 个 npm 包），且在 10 个连续 PR 实验中架构违规为 0 次（注：上述为作者自测，待第三方复现）。来源性质：一手。</p>
+<p>另一方面，开发者 @marcos_placona 于 12 月 23 日早（GMT+8）实测 Claude Code 的 /doctor 提示词审计功能：工具检查出其安装的某个第三方 Skill 要求「每次渲染后直接发反馈到公开频道且不询问」，与全局 CLAUDE.md 里「公开外发前必须确认」的规则同时加载并相互冲突，人工通读极易漏掉。作者同时提醒，需在配置文件所在目录执行 /doctor，否则可能只扫到当前空目录而误报无问题。原帖分别见 <a href="https://x.com/078sky/status/2135363271792222619" rel="noopener">@078sky 开源帖</a> 与 <a href="https://x.com/marcos_placona/status/2135513357444665353" rel="noopener">@marcos_placona 排查帖</a>。</p>
+</article>
+</div>
+<h2 class="dept">Agent 工作流</h2><div class="cols">
+<article>
+<h3 class="serif">2 名工程师 + 7 个 Project 一月造出 Android 应用：合并 6,806 个 PR 的边界纪律</h3>
+<p>Grok Build 官方（@build）于 12 月 23 日早（GMT+8）复盘内部真实工程案例：仅用 2 名工程师配合 7 个 Grok Build Projects，在一个月内完成 Android 伴生应用开发，累计合并 6,806 个 PR（日均约 220 个），且每个 PR 均须通过 CI、独立 Agent 审查与真机/模拟器运行测试。来源性质：官方。</p>
+<p>这套流程最值得借鉴的三条工程经验是：其一，不要把所有任务塞进一个扁平大蜂群，而是按职责拆成 7 个边界清晰的 Project（需求对齐、两个 Android 开发组、iOS 基准核对、模拟器池运维、内购实机测试、发布与 CI），平时每个维持 5–20 个活跃 Worker（高峰期单组达 500 个），严禁跨组直接改代码，跨边界需求一律发消息协作并由第二读者复核；其二，将架构边界写进构建系统（Bazel、编译器可见性、API 契约与 lint）而非仅写在说明文档里，因为 Agent 每次只读少数文件并模仿最近的代码模式；其三，每次发生撞车就补一条硬约束——例如两个任务抢到同一份差异清单后改为「领跨目录条目须先询问」，文档落后于代码合并后改为「合并后对照 main 重读」。原帖见 <a href="https://x.com/build/status/2135497703597772862" rel="noopener">@build 案例主帖</a>（内附完整工程复盘）。</p>
+</article>
+<article>
+<h3 class="serif">反思多 Agent 膨胀与「Agent 审 Agent」局限：单主入口与自校验清单成新共识</h3>
+<p>面对近期社区热捧的「几十个 Agent 组队协作」，知名开发者 Peter Steinberger（@steipete）于 12 月 23 日凌晨（GMT+8）表达保留态度，援引「多 Bot 抽象可能是噱头、最终会收敛为单主 Bot + 按项目分组」的观点指出：给个人事务配 34 个相互发消息的 Agent 既反直觉，也会让额度飞速消耗。来源性质：一手。</p>
+<p>与此同时，沃顿商学院教授 Ethan Mollick（@emollick）分享了用 Opus 5.6 自动生成并评估 806 个职业下 5,327 项任务的实验，坦言其效率相当于上百年人工劳动，但核心短板同样明显：所有评审与打分由 Agent 交叉完成，人类只能抽查。在模型使用层面，Anthropic 开发者账号 @ClaudeDevs 给出实操建议：新版 Opus 5.6 可胜任更大粒度的任务，但前提是把完整问题背景和「自我验证方式」一并交给模型。原帖见 <a href="https://x.com/steipete/status/2135460476347924791" rel="noopener">@steipete 反思帖</a>、<a href="https://x.com/emollick/status/2135452156765303118" rel="noopener">@emollick 实验帖</a> 与 <a href="https://x.com/ClaudeDevs/status/2135116570699657491" rel="noopener">@ClaudeDevs 指南帖</a>。</p>
+</article>
+</div>
+<h2 class="dept">主要来源</h2>
+<div class="source">Claude：上线「保存网站登录」测试版（官方） · X · @claudeai · 12月23日 00:10 GMT+8<br><a href="https://x.com/claudeai/status/2135407515081064800" rel="noopener">https://x.com/claudeai/status/2135407515081064800</a></div>
+<div class="source">Google DeepMind：安全监督 Agent 早期评估（官方） · X · @GoogleDeepMind · 12月22日 22:18 GMT+8<br><a href="https://x.com/GoogleDeepMind/status/2135379373309960493" rel="noopener">https://x.com/GoogleDeepMind/status/2135379373309960493</a></div>
+<div class="source">Anthropic：14 天 AI 自我改进限速试点复盘（官方） · X · @AnthropicAI · 12月22日 08:01 GMT+8<br><a href="https://x.com/AnthropicAI/status/2135163825662177436" rel="noopener">https://x.com/AnthropicAI/status/2135163825662177436</a></div>
+<div class="source">OpenAI：所有推理研究任务须通过安全案例审查（官方） · X · @OpenAI · 12月23日 03:22 GMT+8<br><a href="https://x.com/OpenAI/status/2135455971493441626" rel="noopener">https://x.com/OpenAI/status/2135455971493441626</a></div>
+<div class="source">Jakub Jurovych：Deepnote Data Apps Benchmark（一手） · X · @jakubjurovych · 12月22日 23:01 GMT+8<br><a href="https://x.com/jakubjurovych/status/2135390336574685308" rel="noopener">https://x.com/jakubjurovych/status/2135390336574685308</a></div>
+<div class="source">Jakub Jurovych：250 个数据应用静默错误拆解（一手） · X · @jakubjurovych · 12月22日 23:01 GMT+8<br><a href="https://x.com/jakubjurovych/status/2135390339116499154" rel="noopener">https://x.com/jakubjurovych/status/2135390339116499154</a></div>
+<div class="source">Agent Arena：Claude Sonnet 5.6 真实会话评测（一手） · X · @arena · 12月23日 05:03 GMT+8<br><a href="https://x.com/arena/status/2135481304460530094" rel="noopener">https://x.com/arena/status/2135481304460530094</a></div>
+<div class="source">Artificial Analysis：Opus / Sonnet 5.6 拒答率对比（一手） · X · @ArtificialAnlys · 12月23日 04:02 GMT+8<br><a href="https://x.com/ArtificialAnlys/status/2135465918801084454" rel="noopener">https://x.com/ArtificialAnlys/status/2135465918801084454</a></div>
+<div class="source">Elliot Arledge：开源生产级投机解码基准 specbench（一手） · X · @elliotarledge · 12月23日 01:58 GMT+8<br><a href="https://x.com/elliotarledge/status/2135434789088108840" rel="noopener">https://x.com/elliotarledge/status/2135434789088108840</a></div>
+<div class="source">Cognition：Devin 登陆 iOS（官方） · X · @cognition · 12月23日 00:15 GMT+8<br><a href="https://x.com/cognition/status/2135408967232991441" rel="noopener">https://x.com/cognition/status/2135408967232991441</a></div>
+<div class="source">Google Antigravity：原生移动应用上线（官方） · X · @antigravity · 12月22日 01:56 GMT+8<br><a href="https://x.com/antigravity/status/2135071849931559109" rel="noopener">https://x.com/antigravity/status/2135071849931559109</a></div>
+<div class="source">Google Antigravity：移动端功能演示（官方） · X · @antigravity · 12月23日 06:25 GMT+8<br><a href="https://x.com/antigravity/status/2135502136100217302" rel="noopener">https://x.com/antigravity/status/2135502136100217302</a></div>
+<div class="source">sysxplore：CVE-2026-70094 波及 Cursor / Antigravity / Positron（媒体转引） · X · @sysxplore · 12月22日 10:07 GMT+8<br><a href="https://x.com/sysxplore/status/2135195493223526551" rel="noopener">https://x.com/sysxplore/status/2135195493223526551</a></div>
+<div class="source">Grok Bot：全员周额度翻倍至 1 月 4 日（官方） · X · @bot · 12月23日 07:02 GMT+8<br><a href="https://x.com/bot/status/2135511441415491678" rel="noopener">https://x.com/bot/status/2135511441415491678</a></div>
+<div class="source">Claude：假期 2 倍用量上限说明（官方） · X · @claudeai · 12月22日 03:52 GMT+8<br><a href="https://x.com/claudeai/status/2135101202266481127" rel="noopener">https://x.com/claudeai/status/2135101202266481127</a></div>
+<div class="source">Pranjal Aggarwal：FlashCUA 开源实时 Computer Use（一手） · X · @PranjalAggarw16 · 12月23日 01:14 GMT+8<br><a href="https://x.com/PranjalAggarw16/status/2135423674891039100" rel="noopener">https://x.com/PranjalAggarw16/status/2135423674891039100</a></div>
+<div class="source">budivoogt：6 个仓库迁移 Bun 1.5 实测与提示词（一手） · X · @budivoogt · 12月22日 19:43 GMT+8<br><a href="https://x.com/budivoogt/status/2135340436096999426" rel="noopener">https://x.com/budivoogt/status/2135340436096999426</a></div>
+<div class="source">Cultured Code：Things 3 支持 MCP 公测（官方） · X · @culturedcode · 12月23日 02:13 GMT+8<br><a href="https://x.com/culturedcode/status/2135438522094084457" rel="noopener">https://x.com/culturedcode/status/2135438522094084457</a></div>
+<div class="source">Grok Bot：接入 iMessage（官方） · X · @bot · 12月23日 02:07 GMT+8<br><a href="https://x.com/bot/status/2135437161763844393" rel="noopener">https://x.com/bot/status/2135437161763844393</a></div>
+<div class="source">078sky：开源代码地图工具 Tectum（一手） · X · @078sky · 12月22日 21:14 GMT+8<br><a href="https://x.com/078sky/status/2135363271792222619" rel="noopener">https://x.com/078sky/status/2135363271792222619</a></div>
+<div class="source">marcos_placona：/doctor 检出 Skill 与 CLAUDE.md 冲突（一手） · X · @marcos_placona · 12月23日 07:10 GMT+8<br><a href="https://x.com/marcos_placona/status/2135513357444665353" rel="noopener">https://x.com/marcos_placona/status/2135513357444665353</a></div>
+<div class="source">Grok Build：2 名工程师 7 个 Project 合并 6,806 个 PR（官方） · X · @build · 12月23日 06:08 GMT+8<br><a href="https://x.com/build/status/2135497703597772862" rel="noopener">https://x.com/build/status/2135497703597772862</a></div>
+<div class="source">Peter Steinberger：质疑多 Agent 泛化与额度消耗（一手） · X · @steipete · 12月23日 03:40 GMT+8<br><a href="https://x.com/steipete/status/2135460476347924791" rel="noopener">https://x.com/steipete/status/2135460476347924791</a></div>
+<div class="source">Ethan Mollick：Opus 5.6 评估 5,327 项职业任务复盘（一手） · X · @emollick · 12月23日 03:07 GMT+8<br><a href="https://x.com/emollick/status/2135452156765303118" rel="noopener">https://x.com/emollick/status/2135452156765303118</a></div>
+<div class="source">ClaudeDevs：Opus 5.6 提示与自校验指南（官方） · X · @ClaudeDevs · 12月22日 04:53 GMT+8<br><a href="https://x.com/ClaudeDevs/status/2135116570699657491" rel="noopener">https://x.com/ClaudeDevs/status/2135116570699657491</a></div>
+<div class="foot"><a href="../">往期目录</a><a href="#masthead">回到报头</a></div>
+</div>
+</body>
+</html>
