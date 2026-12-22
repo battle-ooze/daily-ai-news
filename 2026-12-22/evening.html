@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日AI晚报｜2026年12月22日星期二</title>
+<style>
+:root{--bg:#fbfaf6;--fg:#1a1a1a;--muted:#555;--faint:#777;--rule:#c9c4b8;--subtle:#e3dfd5;--link:#1a1a1a;}
+@media (prefers-color-scheme: dark){:root{--bg:#151515;--fg:#e8e6e1;--muted:#aaa;--faint:#8f8f8f;--rule:#3a3a3a;--subtle:#2a2a2a;--link:#e8e6e1;}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",system-ui,sans-serif;line-height:1.7;font-size:16px}
+.page{max-width:76rem;margin:0 auto;padding:1.25rem 1rem 3rem}
+.serif{font-family:"Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC","SimSun",serif}
+.rule-double{border-top:1px solid var(--fg);border-bottom:1px solid var(--fg);height:5px}
+.rule-thick{border-top:2px solid var(--fg)}
+.rule-thin{border-top:1px solid var(--rule)}
+.nameplate{font-size:clamp(2.4rem,7vw,4.2rem);font-weight:600;line-height:1.15;letter-spacing:.18em;text-align:center;padding:1.05rem .18em 0.85rem 0;margin:0}
+.dateline{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.4rem 1rem;font-size:.85rem;color:var(--muted);padding:.5rem 0}
+.motto{font-size:.85rem;color:var(--faint);text-align:center;padding:.45rem 0;letter-spacing:.08em}
+.dept{font-size:1rem;font-weight:600;letter-spacing:.18em;text-align:center;margin:1.75rem 0 1rem;padding:.45rem 0;border-top:2px solid var(--fg);border-bottom:1px solid var(--rule)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,28rem),1fr));column-gap:1.75rem;row-gap:1.25rem;align-items:start}
+article{min-width:0;padding-bottom:1rem;border-bottom:1px solid var(--subtle)}
+h3{font-size:1.2rem;line-height:1.45;font-weight:600;margin:0 0 .55rem}
+p{margin:0 0 .7rem}
+.lead p{font-size:1.02rem}
+a{color:var(--link);text-decoration:underline;overflow-wrap:anywhere}
+.source{font-size:.85rem;color:var(--muted);margin:0 0 .65rem}
+.foot{margin-top:2rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 1rem;font-size:.85rem;color:var(--muted);border-top:1px solid var(--rule);padding-top:.75rem}
+.foot a{color:var(--muted)}
+.archive{list-style:none;padding:0;margin:0}
+.archive li{padding:.8rem 0;border-bottom:1px solid var(--subtle)}
+.archive .d{font-weight:600}
+.badge{display:inline-block;border:1px solid var(--rule);border-radius:3px;padding:0 .45em;font-size:.8rem;margin:0 .4rem;color:var(--muted)}
+.archive .s{color:var(--muted);font-size:.92rem;margin-top:.2rem}
+</style>
+</head>
+<body id="top">
+<div class="page">
+<header id="masthead">
+<div class="rule-double"></div>
+<h1 class="nameplate serif">每日AI晚报</h1>
+<div class="rule-thick"></div>
+<div class="dateline"><span>2026年12月22日星期二</span><span>晚刊</span><span>亚洲/香港时间（GMT+8）</span></div>
+<div class="rule-thin"></div>
+<div class="motto">只收录能核对到来源的消息</div>
+<div class="rule-double"></div>
+</header>
+<h2 class="dept">今日导读</h2><div class="lead">
+<p>国内大模型与国产算力今日迎来密集节点：月之暗面正式推出首个 Flash 模型 Kimi K3.2 Flash（100 万上下文、原生音视频输入，已针对华为昇腾 950DT 与平头哥真武 M890 优化适配，国内媒体披露 API 为每百万输入 2 元、输出 8 元）；MiniMax 宣布与华大九天、概伦电子、鸿芯微纳、芯和半导体四家国产 EDA 龙头及 EDA 国创中心达成战略合作，并披露基于国产商用 EDA 闭环完成的 740.6 万等效门 MSA 加速器全流程验证；无锡首个昇腾 950DT 智能算力集群在梁溪科技城上线，按 Token 计费并已适配 DeepSeek 与 Kimi；腾讯混元轻量模型 Hy4.1 flash 昨傍晚开放公测申请（报名窗口已于今日 12:00 截止）。</p>
+<p>独立评测方面，Kimi K3.2 Flash（Max）在 Code Arena WebDev 榜单拿下 1776 分（开源第一、总榜第五，前端单项从第 25 跃升至第 6），在 Agent Arena Index 达 1245 分（开源第一）；Artificial Analysis 智能指数录得 43 分（与 K3.1 Pro 持平），同时提示平均每任务输出高达 277K Token，实际使用需留意耗时与用量。MiniMax 联合 12 所高校推出的 Analog Design Bench 论文获 ICLR 2027 接收，M4 在自报评测中达 88.7%，并在 Modal-Bench 跻身 Tier 0。</p>
+<p>工具与开源生态方面，阿里开源编程智能体 Qwen Code 发布 v0.31.0，支持可选 MySQL 8+ 托管存储、虚拟线程解除 64 Worker 上限并新增微信/GitLab/Teams/Aone 通道；推理框架 SGLang 发布 v1.0.1，新增 Qwen4-35B-A3B、混元 Hy4/Hy4-flash 等 21 款模型支持。本地 skills/MCP 与 Agent 工作流方面，收录开源离线创意技能集 creative-skills（36 款）、微信桥 MCP 工具 weixin-bridge，以及掘金多 Agent coordinator 调度实战与官方子 Agent 边界建议。</p>
+</div>
+<h2 class="dept">AI 要闻</h2><div class="cols">
+<article>
+<h3 class="serif">月之暗面发布首个 Flash 模型 Kimi K3.2 Flash：1M 上下文、适配昇腾 950DT 与平头哥真武 M890</h3>
+<p>月之暗面（Moonshot AI）12 月 22 日正式发布首个主打速度与性价比的轻量级模型 Kimi K3.2 Flash。官方技术博客介绍，该模型具备 100 万 Token 上下文窗口并原生支持图片与视频输入，已针对华为昇腾 950DT、阿里平头哥真武 M890 等国产芯片完成适配和优化，旨在充分发挥国产芯片算力、在无损输出质量下高效推理。官方同时坦言，复杂任务表现仍不及旗舰 K3.1 Pro，与其他前沿模型仍有明显差距。</p>
+<p>上线与价格方面，Kimi K3.2 Flash 今日起陆续登陆 Kimi Work、Kimi Code、Kimi.ai / Kimi.com 及 Kimi App（官方称全面覆盖预计需 12 至 24 小时），API 与模型权重将在未来几周内开放。据 IT之家援引官方公众号及联合早报报道，其国内 API 定价为每百万输入 Token 2 元、输出 8 元、缓存命中输入 0.04 元（输入价格的 2%），较 K3.1 Pro 标准版分别降低约 85% 与 88%。</p>
+<p>以上综合官方博客与科技媒体报道。官方博客见 <a href="https://www.kimi.ai/blog/kimi-k3-2-flash" rel="noopener">https://www.kimi.ai/blog/kimi-k3-2-flash</a>；IT之家报道见 <a href="https://www.ithome.com/1/045/486.htm" rel="noopener">https://www.ithome.com/1/045/486.htm</a>；联合早报报道见 <a href="https://www.zaobao.com.sg/news/china/story20261222-10190369" rel="noopener">https://www.zaobao.com.sg/news/china/story20261222-10190369</a>。</p>
+</article>
+<article>
+<h3 class="serif">MiniMax 与四家国产 EDA 龙头达成战略合作，披露 740.6 万等效门加速器全流程验证</h3>
+<p>MiniMax（稀宇科技）12 月 22 日宣布与华大九天（芯片设计 AI Agent）、概伦电子（模拟芯片设计）、鸿芯微纳（数字芯片设计）、芯和半导体（芯片封装方案）四家国产 EDA 企业及国家集成电路设计自动化技术创新中心（EDA 国创中心）达成战略合作。公告称，团队在华大九天支持下已将十余款国产商用 EDA 工具接入强化学习训练环境，利用真实约束体系与运行日志推动模型收敛，并支持智能体以 headless 方式高频调用。</p>
+<p>硬件验证进展方面，MiniMax 官方博客披露其联合合作方使用 M4 与国产商用 EDA 完成了一款 MSA 稀疏注意力加速器的 RTL 到物理版图全流程设计：含 184 个存储宏单元，总等效门数 740.6 万、版图面积 12.05 mm²、利用率 72.35%、1.2 V/100 MHz 下功耗 308 mW。该设计已在两套 FPGA 原型平台（含 HyperS2C VeriTiger-QV19P）上于 100 MHz 频率通过 4,920 万组测试激励的逐位比对，32K 上下文单层耗时 136 微秒；官方称在同延迟约束下，特定负载能效最高可达 RTX PRO 6000 Blackwell CUDA 实现的 7.86 倍。</p>
+<p>以上为官方发布与财经媒体综合报道。官方博客见 <a href="https://www.minimax.io/blog/eda-chip-design" rel="noopener">https://www.minimax.io/blog/eda-chip-design</a>；21 财经报道见 <a href="https://m.21jingji.com/article/20261222/herald/aa1e4db7e99eefb8adc4274aa8a987ea.html" rel="noopener">https://m.21jingji.com/article/20261222/herald/aa1e4db7e99eefb8adc4274aa8a987ea.html</a>。</p>
+</article>
+<article>
+<h3 class="serif">无锡首个华为昇腾 950DT 智能算力集群上线：按 Token 计费，已完成 DeepSeek 与 Kimi 适配</h3>
+<p>中共江苏省委新闻网 12 月 22 日转载《无锡日报》报道称，无锡首个搭载华为昇腾 950DT 芯片的智能算力集群已于 12 月 21 日在梁溪科技城数智经济产业园正式上线。该集群部署华为 Atlas 650E 算力服务器（单机搭载 8 颗昇腾 950DT），已完成 DeepSeek、Kimi 等国内头部大模型的适配验证，可面向本地 AI 企业与制造业提供训练、微调、智能体开发及 AI 代码生成等算力支持。</p>
+<p>商业模式上，该公共算力服务平台打破传统整机包年租赁，改为以词元（Token）为统一计量单位按实际消耗量结算，降低中小团队与初创项目的算力门槛。百度智能云、软通动力、江苏云工场作为生态交易合作伙伴签约，嘉环科技、神州新桥作为本地化运维服务伙伴签约。</p>
+<p>以上为官方媒体报道，原文见 <a href="https://www.zgjssw.gov.cn/shixianchuanzhen/wuxi/202612/t20261222_8601721.shtml" rel="noopener">https://www.zgjssw.gov.cn/shixianchuanzhen/wuxi/202612/t20261222_8601721.shtml</a>。</p>
+</article>
+<article>
+<h3 class="serif">腾讯混元 Hy4.1 flash 开放公测体验：称日常办公任务以 1/12 成本略优于 Hy4（报名已截止）</h3>
+<p>IT之家 12 月 21 日 17:59（GMT+8）报道，腾讯混元宣布轻量级模型 Hy4.1 flash 完成研发并开放公测体验申请。官方介绍称，Hy4.1 flash 面向日常办公等生产力场景，在维持较小模型尺寸的前提下，相比 Hy4 flash 显著提升，且以十二分之一的成本略好于上月旗舰 Hy4。</p>
+<p>获批白名单用户可在 WorkBuddy 中选择模型「Hy4 flash dev」参与测试，覆盖任务完成情况、Agent 能力、前端生成能力与办公任务。需要提醒的是，该批问卷报名已于 12 月 22 日 12:00（GMT+8）截止，尚未报名的团队可留意后续正式上线或公测放量公告。</p>
+<p>以上为科技媒体报道，原文见 <a href="https://www.ithome.com/1/045/233.htm" rel="noopener">https://www.ithome.com/1/045/233.htm</a>。</p>
+</article>
+</div>
+<h2 class="dept">新模型与独立评测</h2><div class="cols">
+<article>
+<h3 class="serif">Kimi K3.2 Flash 独立首测：Code Arena WebDev 开源第一、总榜第五，AA 智能指数 43 分</h3>
+<p>Arena 官方账号 12 月 22 日在 X 公布 Kimi K3.2 Flash（Max）两项榜单成绩：在 Code Arena: WebDev 上取得 1776 分，以领先开源第二名 70 分的成绩成为新晋开源权重第一、总榜第 5，单任务中位成本 0.30 美元（与 GPT-6.2 Astra Max 持平而成本低 94.5%，领先 Claude Sonnet 5.5 xHigh 且成本低 90.3%）。相比 K3.1 Pro（Max，第 25 名、1681 分），其总分提升 95 分、前进 20 位，其中前端（Frontend）从第 25 跃升至第 6（+105 分），3D 从第 28 升至第 8（+131 分），模拟（Simulations）从第 27 升至第 4（+147 分）。</p>
+<p>在 Agent Arena Index 上，K3.2 Flash（Max）拿下 1245 分，同样登顶开源第一（领先第 2 名 K3.1 Pro 88 分，单任务中位成本 0.33 美元、下降 78%；与 GPT-6.2 Astra Max 相差 3 分而成本低 91%）。</p>
+<p>独立评测机构 Artificial Analysis 同日公布的结果显示，K3.2 Flash 在 Intelligence Index 取得 43 分（与 K3.1 Pro 及 MiniMax-M4 max 持平，领先 DeepSeek V4.1 Flash 1214 max 的 38 分），AA-Briefcase 达 1,747 Elo（接近 GPT-6.3 Astra 的 1,750），FrontierCode-AA 2.0 达 30%（+5 分）。但机构同时提示其输出用量偏高——每道智能指数题目平均消耗 277K 输出 Token，是 K3.1 Pro 的 3.4 倍，处于 v5.1 已测模型高位，团队评估总成本时需把 Token 吞吐与延迟一并计入。</p>
+<p>以上为第三方独立评测一手发布。Code Arena 见 <a href="https://x.com/i/status/2135240297693266172" rel="noopener">https://x.com/i/status/2135240297693266172</a>；Agent Arena 见 <a href="https://x.com/i/status/2135216410515448056" rel="noopener">https://x.com/i/status/2135216410515448056</a>；Artificial Analysis 见 <a href="https://x.com/i/status/2135204301094150176" rel="noopener">https://x.com/i/status/2135204301094150176</a>。</p>
+</article>
+<article>
+<h3 class="serif">MiniMax 联合 12 所高校发布模拟芯片基准 Analog Design Bench（ICLR 2027）；M4 跻身 Modal-Bench Tier 0</h3>
+<p>MiniMax 10x 团队联合国内外 12 所高校推出了面向长程模拟与混合信号电路设计的基准 Analog Design Bench，相关论文已被 ICLR 2027 接收。基准包含 50 道原创题目，覆盖电源管理、运放/OTA、信号链、数据转换、射频高速与接口驱动六大类，基于开源 SKY130 PDK 与 ngspice 双沙盒隔离评测，最复杂单题包含超过 2,000 项多 PVT 角与蒙特卡洛仿真检查。</p>
+<p>MiniMax 官方博客报告称，M4 在该基准的单次通过率由 6 月 M3 的 6.0%、10 月 M3.1-Flash 的 24.0% 跃升至 88.7%，位居国产及开源权重模型第一；实验同时发现 DeepSWE 等通用软件基准同分的模型，在模拟电路任务上通过率可相差近 30 个百分点。此外，MiniMax 官方 12 月 22 日在 X 补充披露，M4 在昨日发布的云端工程基准 Modal-Bench 中进入最高性能档 Tier 0，并在 9 个开源权重智能体中性价比排名第一。</p>
+<p>以上为官方自报数据与基准页信息，仍待更多第三方独立复现。基准页见 <a href="https://chipfirstexam.ai/" rel="noopener">https://chipfirstexam.ai/</a>；官方博客见 <a href="https://www.minimax.io/blog/eda-chip-design" rel="noopener">https://www.minimax.io/blog/eda-chip-design</a>；Modal-Bench 动态见 <a href="https://x.com/MiniMax__AI/status/2135275373940146252" rel="noopener">https://x.com/MiniMax__AI/status/2135275373940146252</a>。</p>
+</article>
+</div>
+<h2 class="dept">编程助手工具与额度</h2><div class="cols">
+<article>
+<h3 class="serif">阿里 Qwen Code 发布 v0.31.0：支持 MySQL 8+ 托管存储、解除 64 Worker 上限并新增微信/GitLab 通道</h3>
+<p>阿里开源编程智能体 Qwen Code 于 12 月 22 日 13:29（GMT+8）发布 v0.31.0。根据 GitHub Release 说明，核心企业级改动包括：qwen serve --managed 新增可选 MySQL 8+ 数据库支持（通过 --managed-db-url 或环境变量配置，默认仍为嵌入式 H2）；Managed Agent 协调器与本地运行时读取器迁移至虚拟线程，解除原有 64 Worker 上限与探针饥饿问题。</p>
+<p>协同通道与检索方面，新版本通过托管适配器扩展了微信（WeChat iLink Bot）、GitLab、Microsoft Teams 与 Aone 接入，并新增全量会话内容检索接口（含 Web Shell 片段展示、CLI 对等能力与更新的 OpenAPI 契约）。安全与稳定性上，AUTO 审批模式下读取当前工作区之外路径的工具现已强制要求人工确认（非交互运行直接拒绝，且隐藏「总是允许」），同时新增 SSE 读空闲看门狗与弱网 Last-Event-ID 断线重连。</p>
+<p>以上为 GitHub 官方一手发布说明，见 <a href="https://github.com/QwenLM/qwen-code/releases/tag/v0.31.0" rel="noopener">https://github.com/QwenLM/qwen-code/releases/tag/v0.31.0</a>。</p>
+</article>
+<article>
+<h3 class="serif">国内编程额度与免费 API 窗口核对：ZCode 周末包与 zrouter 免费池昨日收口</h3>
+<p>据第三方整理站点 AI工具网（12 月 21 日汇总），近期多项短期免费窗口已收口：ZCode 周末 1 亿 GLM-5.4 Token 包已于 12 月 21 日 09:00（GMT+8）清零，zrouter 的 SubQ Savant 1.4 免费池于 12 月 21 日 15:30 收口，百度千帆双十二付费折扣亦于昨日截止，避免团队继续按旧攻略排查。</p>
+<p>该汇总列出的仍在开放期的低成本入口包括：MegaSeek 免费 API（邮箱注册、每日早 8 点重置 1 亿 Token 调用 DeepSeek V4.1 Flash、200K 上下文、OpenAI 兼容接口），以及 UCloud Global 圣诞盲盒（1 美元抽 10 亿 Token，含 DeepSeek-V4.1-Flash、GLM-5.3、Kimi K3.1 Pro，有效期随机 30 分钟至 6 个月）。同时，今日发布的 Kimi K3.2 Flash 已开始在 Kimi Code 中上线。上述额度与活动来自第三方汇总，实际可用性、并发限制及数据条款请以各平台官方页面为准。</p>
+<p>以上为第三方整理信息，见 <a href="https://www.aihr.wang/21968.html" rel="noopener">https://www.aihr.wang/21968.html</a>。</p>
+</article>
+</div>
+<h2 class="dept">前端与开源</h2><div class="cols">
+<article>
+<h3 class="serif">推理框架 SGLang v1.0.1 发布：合入 2,256 项 PR、新增 Qwen4 与混元 Hy4 系列等 21 款模型支持</h3>
+<p>开源大模型推理框架 SGLang 于 12 月 22 日 13:08（GMT+8）在 GitHub 发布 v1.0.1，汇集来自 485 位贡献者的 2,256 项 PR，底层升级至 PyTorch 2.15（CUDA 13.4）。新版本新增 21 款模型支持，国内生态涵盖 Qwen4-35B-A3B、混元 Hy4 与 Hy4-flash、Step-5-Preview、Ling-3.2（flash/air）、MiniCPM5-15B-A2.5B、Vidu S3、Ming-Image-0.2-Design-Layer 以及具身模型 LingBot-VLA-2.0 等。</p>
+<p>功能与性能方面，v1.0.1 引入免重训循环推理参数 --training-free-loop（官方举例 gpt-oss-20b 低推理档在 AIME 2025 上提升 7.6 分、多用约 40% 推理 Token），并在密集模型上开放 --quantization nvfp4_online 在线量化（Qwen3.6-27B 在单张 B300 解码提速 1.8 倍、显存由 51 GB 降至 19 GB）。针对国产模型优化还包括：DeepSeek-V4.1-Flash 在 MI355X 上 128K Prefill 提速约 2 倍、GLM-5.3 在 8×B200 吞吐提升 11%–19%、Kimi-K3.1 在 GB300 上 Prefill 提速约 12% 或多留 9% KV 缓存。</p>
+<p>以上为 GitHub 官方一手发布说明，见 <a href="https://github.com/sgl-project/sglang/releases/tag/v1.0.1" rel="noopener">https://github.com/sgl-project/sglang/releases/tag/v1.0.1</a>。</p>
+</article>
+<article>
+<h3 class="serif">12 月 22 日 GitHub Trending 观察：TypeScript「代码驱动视频」与 Agent 周边工具领跑</h3>
+<p>据掘金作者 12 月 22 日抓取的 GitHub Trending 日榜观察（注：含海外热门项目，供开源选型参考），当日增量榜首为 TypeScript 项目 Leonxlnx/cinetic（总 star 8,855、单日 +1,926），定位为用代码生成电影质感发布短片与动态设计，创作过程由编码 Agent「执导」；第二名为谷歌开源参数化人体与感知模型生态 google/GNM（单日 +1,839）；第三名为 TypeScript 开源渗透测试执行框架 openhackai/OpenHack（单日 +1,134）。榜单作者总结称，Agent 技能与运行周边工具仍是开源增长主力。</p>
+<p>以上为社区榜单二次整理，原文见 <a href="https://juejin.cn/post/7721655856928473097" rel="noopener">https://juejin.cn/post/7721655856928473097</a>。</p>
+</article>
+</div>
+<h2 class="dept">本地 skills/MCP</h2><div class="cols">
+<article>
+<h3 class="serif">国内开发者开源 creative-skills：36 款纯本地离线非编程 Agent Skill，生成可编辑 PPTX 与 1080p 视频</h3>
+<p>12 月 21 日，国内开发者在 V2EX 宣布以 Apache-2.0 协议开源 skillandhq/creative-skills，收录 36 款面向非编程日常工作的 AI Agent Skill，主打 100% 本地离线运行、零 API Key、不上传本地截图或数据，适配 Claude Code、Codex、Cursor 与 Gemini CLI。</p>
+<p>技能分为四大类：短视频与动效（10 款，输出 1080p MP4 与透明 WebM/MOV）、PPT 与汇报（7 款，输出含原生 OOXML 图表与演讲者备注的可编辑 .pptx，而非静态截图）、商业视觉与海报（10 款，含 App Store 截图套件与年度数据海报）、社媒图文（9 款，覆盖九宫格与长图）。核对时该 GitHub 仓库尚处早期冷启动阶段（0 star），团队引入前建议先审阅本地脚本与依赖来源。</p>
+<p>以上为开发者社区自荐与开源仓库信息。V2EX 原帖见 <a href="https://www.v2ex.com/t/1266403" rel="noopener">https://www.v2ex.com/t/1266403</a>；GitHub 仓库见 <a href="https://github.com/skillandhq/creative-skills" rel="noopener">https://github.com/skillandhq/creative-skills</a>。</p>
+</article>
+<article>
+<h3 class="serif">开源 MCP 工具 weixin-bridge（微信桥）：在微信里续聊电脑端 Codex / Cursor 并收发文件</h3>
+<p>国内开发者近日开源 MCP 工具 joinwell52-AI/weixin-bridge（微信桥），用于连接个人微信与电脑上正在运行的 Codex、Cursor 等 AI 助手。开发者在 V2EX 分享的典型场景包括：离开工位后通过微信查询未通过测试与报错，或让电脑端 AI 处理完 Excel 后直接把 .xlsx 文件回传微信；多段并行对话抽象为多条「线路」，发消息即可查看并切换。</p>
+<p>需要留意的是，该仓库核对时同样处于早期阶段（0 star），且涉及个人微信通道与本地编码代理权限，团队评估时应优先在测试环境核查代码、授权范围与平台合规风险。</p>
+<p>以上为开发者社区自荐与开源仓库信息。V2EX 原帖见 <a href="https://www.v2ex.com/t/1265944" rel="noopener">https://www.v2ex.com/t/1265944</a>；GitHub 仓库见 <a href="https://github.com/joinwell52-AI/weixin-bridge" rel="noopener">https://github.com/joinwell52-AI/weixin-bridge</a>。</p>
+</article>
+</div>
+<h2 class="dept">Agent 工作流</h2><div class="cols">
+<article>
+<h3 class="serif">掘金 12 月 22 日实战：用 Coordinator + Dispatch ID + 决策门调度多 Agent 并行干活</h3>
+<p>掘金作者「云起无垠」12 月 22 日发布多 Agent 编排实战，指出用 git worktree 开 4 个并行 Agent 并不难，难的是开发者自己变成手动调度器——拆任务、派任务、盯进度、回答阻塞问题全靠人脑。文章以 DevAgent 实验性编排能力为例，拆解了 5 个核心原语：Run（编排命名空间与收件箱）、Task（含依赖与状态机的工作项）、Dispatch（某次尝试 ID）、Message（邮件式异步消息）以及 Decision gate（阻塞任务的决策门）。</p>
+<p>两个值得团队借鉴的工程细节：一是「完成由 Dispatch ID 认定」，worker 汇报必须同时带 Task ID 与 Dispatch ID，防止过期重试把新任务误标为完成；二是读写隔离与事件驱动——只读审计类任务复用 --worktree current，改代码任务用 --worktree new-child 并通过 --deps 声明先后依赖，派发后 coordinator 结束当前轮次，等待 ask 或 worker_done 唤醒，不再空转轮询。全部状态落在本地 SQLite 中，重启不丢。</p>
+<p>以上为国内开发者一线实践分享，原文见 <a href="https://juejin.cn/post/7721659149878165554" rel="noopener">https://juejin.cn/post/7721659149878165554</a>。</p>
+</article>
+<article>
+<h3 class="serif">Kimi K3.2 Flash 官方工作流建议：作旗舰子 Agent 的分工与三条防失控约束</h3>
+<p>月之暗面在 Kimi K3.2 Flash 发布文中直接给出了一套「强弱搭配」的子 Agent 用法：让低价高速的 K3.2 Flash 配合 K3.1 Pro 充当子 Agent，并行承接代码库探索、测试与验证等高频低延迟子任务，复杂规划与最终决策仍交给旗舰模型。</p>
+<p>针对实测暴露的三个问题，官方也同步给出了可落地的工程约束：① 模型倾向过度解释（所谓「雷霆大回复」），建议在提示词中明确期望长度与输出格式；② Max 推理档位易过度思考（与 AA 实测单题 277K 输出 Token 相印证），日常建议优先选 Low 或 High，仅在最难任务使用 Max；③ 偶发越界探索任务范围外的文件或目录，建议在提示词或 AGENTS.md 中写死路径边界，并配合沙箱、目录权限与审批控制。</p>
+<p>以上整理自官方公告与科技媒体报道，见 <a href="https://www.ithome.com/1/045/486.htm" rel="noopener">https://www.ithome.com/1/045/486.htm</a> 及 <a href="https://www.kimi.ai/blog/kimi-k3-2-flash" rel="noopener">https://www.kimi.ai/blog/kimi-k3-2-flash</a>。</p>
+</article>
+</div>
+<h2 class="dept">主要来源</h2>
+<div class="source">Meet Kimi K3.2 Flash, Our First Flash Model for Everyday Work · Kimi 官方博客 · 12月22日<br><a href="https://www.kimi.ai/blog/kimi-k3-2-flash" rel="noopener">https://www.kimi.ai/blog/kimi-k3-2-flash</a></div>
+<div class="source">月之暗面首个 Flash 模型 Kimi K3.2 Flash 发布：百万 Tokens 上下文，针对国产芯片优化适配 · IT之家 · 12月22日 10:28 GMT+8<br><a href="https://www.ithome.com/1/045/486.htm" rel="noopener">https://www.ithome.com/1/045/486.htm</a></div>
+<div class="source">月之暗面推适配中国国产晶片的低成本AI模型 · 联合早报 · 12月22日<br><a href="https://www.zaobao.com.sg/news/china/story20261222-10190369" rel="noopener">https://www.zaobao.com.sg/news/china/story20261222-10190369</a></div>
+<div class="source">MiniMax Forms Strategic Partnerships with Four Leading EDA Companies to Advance AI-Powered Chip Design · MiniMax 官方博客 · 12月22日<br><a href="https://www.minimax.io/blog/eda-chip-design" rel="noopener">https://www.minimax.io/blog/eda-chip-design</a></div>
+<div class="source">MiniMax，与华大九天、概伦电子、鸿芯微纳、芯和半导体4家国产EDA龙头达成合作 · 21财经 · 12月22日 15:02 GMT+8<br><a href="https://m.21jingji.com/article/20261222/herald/aa1e4db7e99eefb8adc4274aa8a987ea.html" rel="noopener">https://m.21jingji.com/article/20261222/herald/aa1e4db7e99eefb8adc4274aa8a987ea.html</a></div>
+<div class="source">无锡首个昇腾950DT智能算力集群上线 · 中共江苏省委新闻网（来源：无锡日报） · 12月22日 09:34 GMT+8<br><a href="https://www.zgjssw.gov.cn/shixianchuanzhen/wuxi/202612/t20261222_8601721.shtml" rel="noopener">https://www.zgjssw.gov.cn/shixianchuanzhen/wuxi/202612/t20261222_8601721.shtml</a></div>
+<div class="source">腾讯混元 Hy4.1 flash 开放公测，以 1/12 的成本略好于 Hy4 · IT之家 · 12月21日 17:59 GMT+8<br><a href="https://www.ithome.com/1/045/233.htm" rel="noopener">https://www.ithome.com/1/045/233.htm</a></div>
+<div class="source">Kimi K3.2 Flash (Max) Code Arena: WebDev &amp; Agent Arena Index 评测动态 · Arena 官方（X） · 12月22日<br><a href="https://x.com/i/status/2135240297693266172" rel="noopener">https://x.com/i/status/2135240297693266172</a></div>
+<div class="source">Kimi K3.2 Flash (Max) Agent Arena Index 评测动态 · Arena 官方（X） · 12月22日<br><a href="https://x.com/i/status/2135216410515448056" rel="noopener">https://x.com/i/status/2135216410515448056</a></div>
+<div class="source">Kimi K3.2 Flash Artificial Analysis Intelligence Index 评测动态 · Artificial Analysis 官方（X） · 12月22日<br><a href="https://x.com/i/status/2135204301094150176" rel="noopener">https://x.com/i/status/2135204301094150176</a></div>
+<div class="source">Analog Design Bench 基准主页（ICLR 2027 接收） · MiniMax / 联合高校 · 12月22日<br><a href="https://chipfirstexam.ai/" rel="noopener">https://chipfirstexam.ai/</a></div>
+<div class="source">MiniMax M4 Modal-Bench Tier 0 官方动态 · MiniMax 官方（X） · 12月22日<br><a href="https://x.com/MiniMax__AI/status/2135275373940146252" rel="noopener">https://x.com/MiniMax__AI/status/2135275373940146252</a></div>
+<div class="source">Qwen Code Release v0.31.0 · GitHub（QwenLM/qwen-code） · 12月22日 13:29 GMT+8<br><a href="https://github.com/QwenLM/qwen-code/releases/tag/v0.31.0" rel="noopener">https://github.com/QwenLM/qwen-code/releases/tag/v0.31.0</a></div>
+<div class="source">AI薅羊毛日报54：ZCode周末包今晨09:00清零、zrouter免费池15:30收口 · AI工具网（第三方汇总） · 12月21日<br><a href="https://www.aihr.wang/21968.html" rel="noopener">https://www.aihr.wang/21968.html</a></div>
+<div class="source">SGLang Release v1.0.1 · GitHub（sgl-project/sglang） · 12月22日 13:08 GMT+8<br><a href="https://github.com/sgl-project/sglang/releases/tag/v1.0.1" rel="noopener">https://github.com/sgl-project/sglang/releases/tag/v1.0.1</a></div>
+<div class="source">GitHub 今日 star 增长 TOP10｜cinetic 单日 +1,926 · 掘金 · 12月22日<br><a href="https://juejin.cn/post/7721655856928473097" rel="noopener">https://juejin.cn/post/7721655856928473097</a></div>
+<div class="source">开源了 36 个非编程场景的 AI Agent Skill（creative-skills） · V2EX / GitHub · 12月21日<br><a href="https://www.v2ex.com/t/1266403" rel="noopener">https://www.v2ex.com/t/1266403</a></div>
+<div class="source">微信桥 MCP 开源（weixin-bridge） · V2EX / GitHub · 12月20日<br><a href="https://www.v2ex.com/t/1265944" rel="noopener">https://www.v2ex.com/t/1265944</a></div>
+<div class="source">把多个 AI agent 当团队调度：coordinator 拆活、派活、收活的编排实战 · 掘金 · 12月22日<br><a href="https://juejin.cn/post/7721659149878165554" rel="noopener">https://juejin.cn/post/7721659149878165554</a></div>
+<div class="foot"><a href="../">往期目录</a><a href="#masthead">回到报头</a></div>
+</div>
+</body>
+</html>
