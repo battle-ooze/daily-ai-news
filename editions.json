@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-24",
+    "weekday": "星期四",
+    "edition": "morning",
+    "path": "2026-12-24/morning.html",
+    "summary": "AI 要闻与工程化落地方面，OpenAI 开放 Agents API 公测，将内部用于代码审查与定位不稳定测试的工程实践封装为 CI 诊断、代码审查与安全审查三款可定制内置 Agent；Anthropic 披露内部已由大规模多 Agen……"
+  },
+  {
     "date": "2026-12-23",
     "weekday": "星期三",
     "edition": "evening",
