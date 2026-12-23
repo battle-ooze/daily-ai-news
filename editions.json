@@ -2,6 +2,13 @@
   {
     "date": "2026-12-23",
     "weekday": "星期三",
+    "edition": "evening",
+    "path": "2026-12-23/evening.html",
+    "summary": "面壁智能发布全双工全模态智能体 MiniCPM-o 5.5；豆包工作火速接入 Kimi K3.2 Flash；PrimePCB 评测揭露 74.7% 硬失败系 AI 自称通过；同模型同提示词横评豆包工作与 WorkBuddy 费用相差 18.7 倍；MiniMax Code AMA 披露 1M 窗口成本反高于 400K。"
+  },
+  {
+    "date": "2026-12-23",
+    "weekday": "星期三",
     "edition": "morning",
     "path": "2026-12-23/morning.html",
     "summary": "AI 要闻与安全治理方面，Claude 上线「保存网站登录」测试版，支持在人工审批后自动登录续跑任务；Google DeepMind 披露「安全监督 Agent」，采用确定性规则与选择性 AI 推理混合防御间接提示词注入；Anthrop……"
