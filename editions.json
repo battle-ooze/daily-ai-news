@@ -2,6 +2,13 @@
   {
     "date": "2026-12-24",
     "weekday": "星期四",
+    "edition": "evening",
+    "path": "2026-12-24/evening.html",
+    "summary": "混元 Hy4.1 Flash 开源并进军 CUA、腾讯 QClaw 今日零点停服并入 WorkBuddy、Deepnote 实测揭露同模型不同 Harness 错误率差 5 倍、从 CLI 回到 MCP 年底复盘与常驻 Agent 休眠架构拆解。"
+  },
+  {
+    "date": "2026-12-24",
+    "weekday": "星期四",
     "edition": "morning",
     "path": "2026-12-24/morning.html",
     "summary": "AI 要闻与工程化落地方面，OpenAI 开放 Agents API 公测，将内部用于代码审查与定位不稳定测试的工程实践封装为 CI 诊断、代码审查与安全审查三款可定制内置 Agent；Anthropic 披露内部已由大规模多 Agen……"
