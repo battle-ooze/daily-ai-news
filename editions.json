@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-25",
+    "weekday": "星期五",
+    "edition": "morning",
+    "path": "2026-12-25/morning.html",
+    "summary": "AI 要闻与底层架构方面，Elon Musk 确认 xAI 的 Grok 4.8 将采用 1.8T 循环架构（Looped Model），实测表现大幅击败 1.7T 非循环版并计划圣诞后发布测试版，3.6T 循环版已启动训练；Think……"
+  },
+  {
     "date": "2026-12-24",
     "weekday": "星期四",
     "edition": "evening",
