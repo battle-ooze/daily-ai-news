@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日AI晚报｜2026年12月25日星期五</title>
+<style>
+:root{--bg:#fbfaf6;--fg:#1a1a1a;--muted:#555;--faint:#777;--rule:#c9c4b8;--subtle:#e3dfd5;--link:#1a1a1a;}
+@media (prefers-color-scheme: dark){:root{--bg:#151515;--fg:#e8e6e1;--muted:#aaa;--faint:#8f8f8f;--rule:#3a3a3a;--subtle:#2a2a2a;--link:#e8e6e1;}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",system-ui,sans-serif;line-height:1.7;font-size:16px}
+.page{max-width:76rem;margin:0 auto;padding:1.25rem 1rem 3rem}
+.serif{font-family:"Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC","SimSun",serif}
+.rule-double{border-top:1px solid var(--fg);border-bottom:1px solid var(--fg);height:5px}
+.rule-thick{border-top:2px solid var(--fg)}
+.rule-thin{border-top:1px solid var(--rule)}
+.nameplate{font-size:clamp(2.4rem,7vw,4.2rem);font-weight:600;line-height:1.15;letter-spacing:.18em;text-align:center;padding:1.05rem .18em 0.85rem 0;margin:0}
+.dateline{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.4rem 1rem;font-size:.85rem;color:var(--muted);padding:.5rem 0}
+.motto{font-size:.85rem;color:var(--faint);text-align:center;padding:.45rem 0;letter-spacing:.08em}
+.dept{font-size:1rem;font-weight:600;letter-spacing:.18em;text-align:center;margin:1.75rem 0 1rem;padding:.45rem 0;border-top:2px solid var(--fg);border-bottom:1px solid var(--rule)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,28rem),1fr));column-gap:1.75rem;row-gap:1.25rem;align-items:start}
+article{min-width:0;padding-bottom:1rem;border-bottom:1px solid var(--subtle)}
+h3{font-size:1.2rem;line-height:1.45;font-weight:600;margin:0 0 .55rem}
+p{margin:0 0 .7rem}
+.lead p{font-size:1.02rem}
+a{color:var(--link);text-decoration:underline;overflow-wrap:anywhere}
+.source{font-size:.85rem;color:var(--muted);margin:0 0 .65rem}
+.foot{margin-top:2rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 1rem;font-size:.85rem;color:var(--muted);border-top:1px solid var(--rule);padding-top:.75rem}
+.foot a{color:var(--muted)}
+.archive{list-style:none;padding:0;margin:0}
+.archive li{padding:.8rem 0;border-bottom:1px solid var(--subtle)}
+.archive .d{font-weight:600}
+.badge{display:inline-block;border:1px solid var(--rule);border-radius:3px;padding:0 .45em;font-size:.8rem;margin:0 .4rem;color:var(--muted)}
+.archive .s{color:var(--muted);font-size:.92rem;margin-top:.2rem}
+</style>
+</head>
+<body id="top">
+<div class="page">
+<header id="masthead">
+<div class="rule-double"></div>
+<h1 class="nameplate serif">每日AI晚报</h1>
+<div class="rule-thick"></div>
+<div class="dateline"><span>2026年12月25日星期五</span><span>晚刊</span><span>亚洲/香港时间（GMT+8）</span></div>
+<div class="rule-thin"></div>
+<div class="motto">只收录能核对到来源的消息</div>
+<div class="rule-double"></div>
+</header>
+<h2 class="dept">今日导读</h2><div class="lead">
+<p>本期晚报全部取材自 X 平台第一手原帖。AI 要闻与新模型方面，蚂蚁集团 inclusionAI 开源桌面与工具调用模型 Agent-Venus（125B-A6B / 35B-A3B），在 OSWorld-Verified 分别拿下 85.9 与 83.1 分并在 17/20 项智能体基准居首；OpenRouter 上线 3D 生成 API（Alpha）并首发接入腾讯混元 HY 3D 3.6；Kimi 公布 AgentSwarm 压力实测，用 174 个子 Agent 耗时 60 小时、消耗 92.9 亿 Token 造出 39.3 万行代码的 3D 可玩游戏；inclusionAI 另开源无重训多专家融合方案 Uni-merge。</p>
+<p>工具额度、桌面开源与 Skills 治理方面，MiniMax Code 负责人下场回应 119 元套餐封号争议，披露单 IP 15 分钟轮转 30+ 账号的中转灰产细节；阶跃星辰 Step Plan 同价接入 DeepSeek V4.1 Flash 主打双模型分工；国内独立开发者 yetone 以 MIT 协议全面开源跨平台 Agent 桌面与移动客户端 Alma（Go 原生桌面 + 端到端加密手机中继）；另有 GPUI 录屏工具 Capwise 与跨端阅读器 Sip 的原生工程观察，以及年底清理过时 Skill（加 disable-model-invocation: true）与逆向专家 Skill 封装实践。</p>
+<p>Agent 工作流方面，MiniMax Code 与 UC Berkeley《HarnessTax》一作探讨「多 Agent 未必更好」与「去 Session 化」方向；Kaspresso 核心作者撰文《单元测试已死，也没关系》，反思 AI 狂写 Mock 测试制造安全幻觉的陷阱，主张将工程重心转向 E2E、契约测试与 Feature Flag 安全发布；一线开发者还实测了 Codex Skydive 跨 4 台电脑远程排障与 6.3 Astra 串联 Blender/Codex 的 3D 动作绑定工作流。</p>
+</div>
+<h2 class="dept">AI 要闻</h2><div class="cols">
+<article>
+<h3 class="serif">蚂蚁 inclusionAI 开源桌面与工具调用模型 Agent-Venus：OSWorld-Verified 最高 85.9 分，17/20 项智能体基准居首</h3>
+<p>蚂蚁集团旗下 inclusionAI 开源面向桌面操作、文件、浏览器与工具调用的多模态 MoE 智能体模型家族 Agent-Venus，提供 125B（单 Token 激活 6B）与 35B（单 Token 激活 3B）两个尺寸，vLLM 部署示例支持 256K 上下文（见 <a href="https://x.com/ModelScope2022/status/2136092035035668600" rel="noopener">@ModelScope2022</a> 官方平台发布，来源性质：官方/一手）。</p>
+<p>基准表现上，Agent-Venus-125BA6B 在 7 款对比模型中于 20 项智能体基准里直接领跑 17 项，在 OSWorld-Verified 桌面操作基准上达到 85.9 分；较小的 Agent-Venus-35BA3B 也达到 83.1 分，并在 19 项测试中击败 Qwen4-35B-A3B、在 WebArena-Verified 打平。在 10 项行为安全测试中，125B 与 35B 均分分别为 85.6 与 81.6，均高于最佳基线（80.5）。选型时需注意开源协议差异：35B 权重与项目代码采用 Apache 2.0，而 125B 权重采用 Qwen Community License 1.0，针对商业 MaaS 与 AI 工作助手场景有单独授权要求。</p>
+</article>
+<article>
+<h3 class="serif">OpenRouter 上线 3D 生成 API（Alpha）首发接入腾讯混元 HY 3D 3.6；Hy4.1 Flash 补齐 GGUF 与推理引擎 Day-0 支持</h3>
+<p>模型聚合平台 <a href="https://x.com/OpenRouter/status/2136135079894393031" rel="noopener">@OpenRouter</a> 宣布推出 3D Generation API（Alpha），允许开发者通过单一接口实现文生 3D 与图生 3D 资产生成，首发接入腾讯混元 HY 3D 3.6（<a href="https://x.com/TencentHunyuan/status/2136397303116337280" rel="noopener">@TencentHunyuan</a> 同步确认，来源性质：官方）。这意味着 3D 资产生成开始与主流文本、图像模型一样具备标准化 API 接入路径。</p>
+<p>此外，针对前一日开源的混元 Hy4.1 Flash，腾讯混元官方进一步补齐本地与集群部署生态，放出 <a href="https://x.com/TencentHunyuan/status/2136036924641189931" rel="noopener">GGUF 量化权重</a>，并确认 vLLM 与 SGLang 已实现 Day-0 推理支持，降低本地端与自建推理集群的接入验证门槛。</p>
+</article>
+</div>
+<h2 class="dept">新模型与独立评测</h2><div class="cols">
+<article>
+<h3 class="serif">Kimi AgentSwarm 极限压力实测：174 个子 Agent 跑 60 小时烧掉 92.9 亿 Token，造出 39 万行代码 3D 游戏</h3>
+<p>月之暗面 <a href="https://x.com/KimiProduct/status/2136031539461030058" rel="noopener">@KimiProduct</a> 公开了一组超大规模多智能体工程实测数据：由 Kimi K3.1 Pro 搭配 K3.2 Flash 通过 AgentSwarm 编排 174 个子 Agent，在 Blender 与 Godot 中构建出一款可玩的 3D 废土机甲游戏（来源性质：官方一手演示）。成品包含 10 余辆战车、7 处地标与 7 个可进入的室内场景，以及驾驶、战斗、地形变形等 15 套玩法系统，累计产出约 39.3 万行代码。</p>
+<p>这组演示最值得工程团队留意的不仅是成果，更是背后的资源账单：整个流程耗时约 60 小时，总计消耗 9.29B（92.9 亿）Token。同期 <a href="https://x.com/KimiProduct/status/2136095801051095425" rel="noopener">@KimiProduct</a> 还展示了更轻量的前端 WebGL 场景——由 K3.1 Pro 协调 10 个 K3.2 Flash 子 Agent 生成基于 Three.js 的 3D 圣诞村（含 57 座木屋、2,600 个雪花粒子与自定义极光、水面反射 Shader）。两项案例直观标定了「主模型编排 + 轻量 Flash 子 Agent 并行」在中小前端项目与重型长周期工程之间的算力跨度。</p>
+</article>
+<article>
+<h3 class="serif">蚂蚁 inclusionAI 开源 Uni-merge 无重训融合方案：单模型合并最多 16 个专家，9B 综合推理均分跳涨 23.6 分</h3>
+<p>面对多场景微调导致模型碎片化的问题，inclusionAI 开源了无需重新训练即可将最多 16 个专家模型合入单个 Qwen3.5 基座的 Uni-merge 方案及 6 个开源检查点（覆盖 2B、4B、9B，均支持 256K 上下文，见 <a href="https://x.com/ModelScope2022/status/2136031630900756876" rel="noopener">@ModelScope2022</a>，来源性质：官方/一手）。</p>
+<p>其中 General-10in1 融合了 5 个语言模型与 5 个多模态模型，DomainMix-16in1 则再叠加入 6 个垂直领域专家。实测数据显示，在 16K 思考预算下，9B General 版在 GPQA-Diamond、MATH-500 与 LiveCodeBench 三项基准上的平均分从原版 Qwen3.5-9B 的 46.05 跃升至 69.73，且全部 6 个检查点在 Common-8 通用基准上的能力保留率均超过 100%。协议方面，工具包与 2B/9B 为 Apache 2.0，两款 4B 检查点附带 Modified OpenRAIL-M 条款。</p>
+</article>
+</div>
+<h2 class="dept">编程助手工具与额度</h2><div class="cols">
+<article>
+<h3 class="serif">MiniMax 封号争议与风控真相：负责人公开「单 IP 15 分钟轮转 30+ 账号」日志，编程订阅反中转进入硬拦截期</h3>
+<p>国内 AI 编程订阅池化与中转灰产的矛盾再次公开化。用户 <a href="https://x.com/xiax0603/status/2136137808662438217" rel="noopener">@xiax0603</a> 发帖控诉，自己花费 119 元购买 MiniMax M Plan Explore 月度会员仅 3 天即被永久封号，页面仅提示违反《用户协议》却不给出具体证据，随后在站内申诉无果、在线客服窗口打不开、官网客服邮箱退信（550 User not found），最终通过支付渠道投诉才按天折算退回 107.10 元（来源性质：当事人一手发帖）。</p>
+<p>MiniMax Code 负责人 <a href="https://x.com/Ronny_MiniMax/status/2136326508679717228" rel="noopener">@Ronny_MiniMax</a> 随后罕见亲自下场回应，直接披露风控拦截原因：该账号经由美国 VPS 中转，在同一 IP 下 15 分钟内轮转了 30 多个账号，明确违背折扣订阅面向个人真实开发者的服务条款，而非供二次转售（来源性质：官方负责人一手回应）。事件既说明国内厂商对共享池/中转站的识别与封禁已趋于精准严厉，也暴露出风控命中后申诉透明度和基础客服链路仍需补课。</p>
+</article>
+<article>
+<h3 class="serif">阶跃星辰 Step Plan 同价接入 DeepSeek V4.1 Flash：主打「Step 5 写实现 + DeepSeek 写边界测试」双模型协作</h3>
+<p>阶跃星辰 <a href="https://x.com/StepFun_ai/status/2136039197232529851" rel="noopener">@StepFun_ai</a> 宣布，DeepSeek V4.1 Flash 现已正式纳入 Step Plan 订阅套餐（来源性质：官方）。符合条件的订阅用户无需加价即可在同一套餐内调用，采用共享 Credits 计费并附带 DeepSeek 月度用量上限。</p>
+<p>值得关注的是官方直接主推的跨模型工程用法：用 Step 5 完成核心代码实现，再将代码交给 DeepSeek V4.1 Flash 专门补齐边界条件测试。将不同模型放进同一订阅并明确「实现 vs 挑刺/单测」分工，正成为多模型编程工具的常见落地形态。</p>
+</article>
+</div>
+<h2 class="dept">前端与开源</h2><div class="cols">
+<article>
+<h3 class="serif">国内独立开发者 yetone 以 MIT 协议全面开源跨平台 Agent 套件 Alma：Go 原生桌面端 + 端到端加密手机中继</h3>
+<p>国内独立开发者 <a href="https://x.com/yetone/status/2136138336209432857" rel="noopener">@yetone</a> 宣布将跨平台 AI Agent 客户端与 Harness 工具 Alma 全面开源，桌面端、iOS、Android 与服务端全部代码采用 MIT 协议公开，原帖短时间内获得超 3,400 赞与近 2,500 次收藏（来源性质：一手开源发布）。</p>
+<p>结合其公开仓库架构说明，Alma 既内置支持主流模型、Skills、MCP、内置浏览器与本地记忆的自研 Agent，也可作为多 Agent 统一 GUI 工作台，将多个运行中的 Claude Code、Codex 与 pi 会话呈现为聊天流，主动提醒哪条任务需要人工介入。工程选型上颇具参考价值：桌面端放弃纯 Electron 壳，改用 Go + Mygo 构建 macOS/Windows/Linux 原生窗口，后端正从 Node.js（SQLite + WebSocket）逐步迁往 Go；移动端使用 Swift 6/SwiftUI 与 Kotlin/Compose 原生实现，通过端到端加密 Relay 服务实现手机随时接管桌面 Agent，仓库甚至保留了 &lt;code&gt;postmortem/&lt;/code&gt; 故障复盘目录供改代码前查阅。</p>
+</article>
+<article>
+<h3 class="serif">GPUI 开源录屏工具 Capwise 与跨端 AI 阅读器 Sip 一线迭代：原生性能红利与 Windows 真机测试难题</h3>
+<p>中文桌面开源生态也有两则扎实的一手工程更新。开发者 <a href="https://x.com/vista8/status/2136314721976582580" rel="noopener">@vista8</a> 分享了 Screen Studio 开源替代品 Capwise 的最新进展（来源性质：一手开发者）：除录屏自动缩放外，工具集成「本地 ASR + LLM」自动生成双语字幕、去口水词与断句，支持直接修改字幕文字反向剪辑，底层采用 Rust GPUI 框架换取流畅响应速度。</p>
+<p>同日 <a href="https://x.com/vista8/status/2136369704667349025" rel="noopener">@vista8</a> 复盘了另一款开源 AI 阅读桌面工具 Sip 的分发数据：累计安装已超 5,000 次，过半用户通过 OTA 自动更新；用户分布上 Windows 与 macOS 各占一半，但作者坦言自己没有 Windows 测试设备，Windows 端 Bug 基本依靠社区网友提 PR 修复。这组真实数据也提醒做跨平台桌面应用的团队，Windows 侧的自动化回归与真机覆盖往往比预期更早成为瓶颈。</p>
+</article>
+</div>
+<h2 class="dept">本地 skills/MCP</h2><div class="cols">
+<article>
+<h3 class="serif">年底反常识工程提醒：赶紧给 Agent 清理 Skill，年初给弱模型写的「最优路径」正在束缚强模型</h3>
+<p>经过一整年的 Skill 爆发潮，社区开始出现「Skill 过载反噬」的一线反思。开发者 <a href="https://x.com/oran_ge/status/2136359541101261101" rel="noopener">@oran_ge</a> 指出，Skill 装一次就容易遗忘，很多人的本地环境一年下来不知不觉攒了上百个；更关键的是，年初不少 Skill 是为了弥补当时弱模型能力短板而手写的死板步骤，如今套在更强的新模型上反而形成路径依赖，挤占上下文并抑制智能涌现（来源性质：一手工程观察）。</p>
+<p>作者给出了立即可执行的瘦身清单：趁年底全量盘点，不用的 Skill 直接删除；确实需要保留的，在 &lt;code&gt;SKILL.md&lt;/code&gt; 头部加入 &lt;code&gt;disable-model-invocation: true&lt;/code&gt;，改为仅在用户显式输入斜杠命令时触发，杜绝模型自动误召回；今后安装新 Skill 时也建议让 Agent 默认判断是否需要开启自动调用。</p>
+</article>
+<article>
+<h3 class="serif">领域隐性经验转向可执行 Skill：`reverse-skill` 把逆向老手的拆解决策路径封装进编码 Agent</h3>
+<p>安全与逆向领域的资深经验也开始以 Skill 形式被模块化复用。开发者 <a href="https://x.com/dongps88/status/2136300400194032065" rel="noopener">@dongps88</a> 分享了社区项目 &lt;code&gt;reverse-skill&lt;/code&gt; 的体验观察（来源性质：一手社区观察）：将其装入 Codex、Cursor 或 Claude Code 后，面对 APK、前端打包代码或固件，Agent 不再只是机械敲反编译命令，而是能够判断从哪里下刀、按什么顺序调用哪类工具以及后续如何拆解。</p>
+<p>真正有价值的并非单个工具封装，而是把逆向工程师多年踩坑攒下的判断「路径感」写进结构化指令。对研发团队而言，这也印证了高价值 Skill 的演化方向：减少对基础命令的包装，重点沉淀跨工具的排障与诊断决策树。</p>
+</article>
+</div>
+<h2 class="dept">Agent 工作流</h2><div class="cols">
+<article>
+<h3 class="serif">MiniMax Code × UC Berkeley HarnessTax 一作对谈：多 Agent 未必更好，模型在原生 Harness 里也未必最强</h3>
+<p>围绕 Agent 底层架构的「Harness 税」问题，<a href="https://x.com/MiniMax__AI/status/2136083220273766877" rel="noopener">@MiniMax__AI</a> 邀请 UC Berkeley《HarnessTax》论文第一作者 <a href="https://x.com/melissapan/status/2136088654741402014" rel="noopener">@melissapan</a> 与 MiniMax Code 负责人展开对谈（来源性质：官方/一手研究者）。</p>
+<p>双方把讨论聚焦在三个直接影响工程架构的反常识命题上：叠加更多子 Agent 是否总能带来更高收益、一个模型是否一定在自家原生 Harness 中发挥最佳表现，以及行业是否能迈向不再依赖传统「会话（Session）」边界的常驻 Agent 形态。这与近期社区反复观察到的「Harness 决定同模型数倍表现差异」相互印证，提醒团队在堆叠多 Agent 编排前先审视 Harness 本身的损耗。</p>
+</article>
+<article>
+<h3 class="serif">测试老兵亲手告别 TDD：《单元测试已死，也没关系》——AI 时代该留 E2E、契约测试与安全发布</h3>
+<p>开源测试框架 Kaspresso 核心作者、MarathonLabs 联创兼 X 团队工程师 <a href="https://x.com/e_matsyuk/status/2135801619799572710" rel="noopener">@e_matsyuk</a> 发表长文，结合自己一年多不再手写代码、全部交由 Agent 编写的经历，提出颇具冲击力的观点：传统单元测试与很大一部分细粒度集成测试在 AI 时代已经失去原有意义（来源性质：一手长文）。</p>
+<p>作者逐一拆解了过去写单元测试的两大支柱为何失效：其一，如今主流模型配合跨模型 Review 闭环已极少写出低级逻辑 Bug，真正出问题往往是需求本身没想清，而单元测试只会把错误需求死死锁进代码；其二，过去靠写单测倒逼类与方法级的微架构设计，如今工程师已上移至模块边界与系统架构层，细粒度重构交给 Agent 只需几分钟。更危险的是现实仓库中普遍出现的反作用：Agent 动辄生成占代码库一半的单元测试，人类根本不读，Agent 甚至会「为让 CI 变绿而改 Mock、按自己的实现去凑测试」，制造虚假的安全感。</p>
+<p>他主张告别传统 TDD，把测试预算集中到三道真正有效的防线上：验证端到端用户体验的 &lt;strong&gt;E2E 测试&lt;/strong&gt;、仅针对复杂核心业务域清晰输入输出边界的 &lt;strong&gt;契约集成测试&lt;/strong&gt;，以及以 &lt;strong&gt;Feature Flag + 监控告警&lt;/strong&gt; 为核心的安全发布体系；至于代码风格与局部规范，则交给静态分析等确定性检查与精简规则集。</p>
+</article>
+<article>
+<h3 class="serif">一线实战：500 美元续费 Codex Skydive 跨 4 台电脑调远程桌面；6.3 Astra 串联 Blender 与 Codex 音效打通 3D 动作绑定</h3>
+<p>Computer Use 与跨工具链工作流在中文圈继续跑出接地气的实测案例。开发者 <a href="https://x.com/sitinme/status/2136365159195058600" rel="noopener">@sitinme</a> 分享了自费 500 美元续订 Codex 主用 Skydive 的真实账单与场景（来源性质：一手实测）：Pro 档 100 美元每周约 5 小时、500 美元档约 25 小时。他用 Skydive 在主电脑上直接操作远程桌面，一次性搞定了自己折腾二三十分钟没调好的 4 台跨平台设备（Mac mini、Windows、Mac Studio、MacBook Pro）远程分辨率问题，并通过 iPhone 镜像在半个多小时内完成 200 个好友打标签（同时提醒高风控社交软件切勿拿主力账号测试自动化）。其核心体会是：不再学习各种软件的晦涩设置，直接给 Agent 目标结果让它自行摸索执行。</p>
+<p>另一则多模态工程实战来自 <a href="https://x.com/op7418/status/2136314128528740462" rel="noopener">@op7418</a>（来源性质：一手实测）：全程不依赖专用 3D 生成模型，仅用 6.3 Astra 串联 Blender、GPT-Image（重绘双套 UV 贴图）与 Codex 新上线的立体声音效能力，走通了从参考图到 360 度视频拆帧建模、2,968 个可编辑对象 / 131 万三角面 / 167 根骨骼绑定、动作轨迹微调、物理受击与体积散射浮尘特效，再到同步生成脚步与电机打击音效的完整管线。</p>
+</article>
+</div>
+<h2 class="dept">主要来源</h2>
+<div class="source">蚂蚁 inclusionAI 开源桌面与工具调用模型 Agent-Venus-125BA6B / 35BA3B（官方平台发布） · X · @ModelScope2022 · 12月24日 21:30 GMT+8<br><a href="https://x.com/ModelScope2022/status/2136092035035668600" rel="noopener">https://x.com/ModelScope2022/status/2136092035035668600</a></div>
+<div class="source">OpenRouter 推出 3D Generation API（Alpha），首发接入腾讯混元 HY 3D 3.6（官方） · X · @OpenRouter · 12月25日 00:21 GMT+8<br><a href="https://x.com/OpenRouter/status/2136135079894393031" rel="noopener">https://x.com/OpenRouter/status/2136135079894393031</a></div>
+<div class="source">腾讯混元确认 HY 3D 3.6 登陆 OpenRouter，并放出 Hy4.1 Flash GGUF 链接（官方） · X · @TencentHunyuan · 12月25日 17:43 GMT+8<br><a href="https://x.com/TencentHunyuan/status/2136397303116337280" rel="noopener">https://x.com/TencentHunyuan/status/2136397303116337280</a></div>
+<div class="source">Kimi AgentSwarm 编排 174 个子 Agent 消耗 9.29B Token 造 3D 废土机甲游戏（官方） · X · @KimiProduct · 12月24日 17:29 GMT+8<br><a href="https://x.com/KimiProduct/status/2136031539461030058" rel="noopener">https://x.com/KimiProduct/status/2136031539461030058</a></div>
+<div class="source">Kimi K3.1 Pro + 10 个 K3.2 Flash 子 Agent 构建 Three.js 3D 圣诞村（官方） · X · @KimiProduct · 12月24日 21:45 GMT+8<br><a href="https://x.com/KimiProduct/status/2136095801051095425" rel="noopener">https://x.com/KimiProduct/status/2136095801051095425</a></div>
+<div class="source">蚂蚁 inclusionAI 开源 Uni-merge 无重训融合 16 专家方案（官方平台发布） · X · @ModelScope2022 · 12月24日 17:30 GMT+8<br><a href="https://x.com/ModelScope2022/status/2136031630900756876" rel="noopener">https://x.com/ModelScope2022/status/2136031630900756876</a></div>
+<div class="source">MiniMax Code 负责人回应封号争议：单 IP 15 分钟轮转 30+ 账号中转（官方负责人一手回应） · X · @Ronny_MiniMax · 12月25日 13:01 GMT+8<br><a href="https://x.com/Ronny_MiniMax/status/2136326508679717228" rel="noopener">https://x.com/Ronny_MiniMax/status/2136326508679717228</a></div>
+<div class="source">用户发帖反映 MiniMax 119 元套餐 3 天封号与申诉、退费波折（当事人一手发帖） · X · @xiax0603 · 12月25日 00:31 GMT+8<br><a href="https://x.com/xiax0603/status/2136137808662438217" rel="noopener">https://x.com/xiax0603/status/2136137808662438217</a></div>
+<div class="source">阶跃星辰 Step Plan 同价接入 DeepSeek V4.1 Flash，主打双模型实现与测试分工（官方） · X · @StepFun_ai · 12月24日 18:00 GMT+8<br><a href="https://x.com/StepFun_ai/status/2136039197232529851" rel="noopener">https://x.com/StepFun_ai/status/2136039197232529851</a></div>
+<div class="source">yetone 宣布 Alma 全面开源（桌面/iOS/Android/服务端，MIT 协议）（一手） · X · @yetone · 12月25日 00:34 GMT+8<br><a href="https://x.com/yetone/status/2136138336209432857" rel="noopener">https://x.com/yetone/status/2136138336209432857</a></div>
+<div class="source">GPUI 开源录屏工具 Capwise 更新与跨平台 AI 阅读工具 Sip 5,000+ 安装复盘（一手） · X · @vista8 · 12月25日 12:14 GMT+8<br><a href="https://x.com/vista8/status/2136314721976582580" rel="noopener">https://x.com/vista8/status/2136314721976582580</a></div>
+<div class="source">2026 年末建议清理过时 Agent Skill 并使用 disable-model-invocation: true（一手） · X · @oran_ge · 12月25日 15:13 GMT+8<br><a href="https://x.com/oran_ge/status/2136359541101261101" rel="noopener">https://x.com/oran_ge/status/2136359541101261101</a></div>
+<div class="source">reverse-skill 将逆向拆解路径封装进 Codex / Cursor / Claude Code（一手社区观察） · X · @dongps88 · 12月25日 11:18 GMT+8<br><a href="https://x.com/dongps88/status/2136300400194032065" rel="noopener">https://x.com/dongps88/status/2136300400194032065</a></div>
+<div class="source">MiniMax Code 邀请 UC Berkeley HarnessTax 一作探讨多 Agent 与 Harness 机制（官方） · X · @MiniMax__AI · 12月24日 20:55 GMT+8<br><a href="https://x.com/MiniMax__AI/status/2136083220273766877" rel="noopener">https://x.com/MiniMax__AI/status/2136083220273766877</a></div>
+<div class="source">《Unit Tests Are Dead. And That’s Fine》：Kaspresso 核心作者反思 AI 时代测试策略（一手长文） · X · @e_matsyuk · 12月24日 02:16 GMT+8<br><a href="https://x.com/e_matsyuk/status/2135801619799572710" rel="noopener">https://x.com/e_matsyuk/status/2135801619799572710</a></div>
+<div class="source">500 美元续费 Codex 跑 Skydive 跨 4 台电脑调分辨率与操控手机镜像实测（一手） · X · @sitinme · 12月25日 15:35 GMT+8<br><a href="https://x.com/sitinme/status/2136365159195058600" rel="noopener">https://x.com/sitinme/status/2136365159195058600</a></div>
+<div class="source">6.3 Astra 串联 Blender、GPT-Image 与 Codex 音效完成 167 骨骼人形 3D 动作绑定（一手） · X · @op7418 · 12月25日 12:12 GMT+8<br><a href="https://x.com/op7418/status/2136314128528740462" rel="noopener">https://x.com/op7418/status/2136314128528740462</a></div>
+<div class="foot"><a href="../">往期目录</a><a href="#masthead">回到报头</a></div>
+</div>
+</body>
+</html>
