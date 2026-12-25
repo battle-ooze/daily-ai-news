@@ -2,6 +2,13 @@
   {
     "date": "2026-12-25",
     "weekday": "星期五",
+    "edition": "evening",
+    "path": "2026-12-25/evening.html",
+    "summary": "蚂蚁开源桌面智能体模型 Agent-Venus（OSWorld 85.9）、yetone 开源跨平台 Agent 套件 Alma、Kimi 174 子 Agent 92.9 亿 Token 极限实测、MiniMax 封号争议与中转风控真相、年末清理 Skill 反常识建议，以及测试老兵反思单元测试价值。"
+  },
+  {
+    "date": "2026-12-25",
+    "weekday": "星期五",
     "edition": "morning",
     "path": "2026-12-25/morning.html",
     "summary": "AI 要闻与底层架构方面，Elon Musk 确认 xAI 的 Grok 4.8 将采用 1.8T 循环架构（Looped Model），实测表现大幅击败 1.7T 非循环版并计划圣诞后发布测试版，3.6T 循环版已启动训练；Think……"
