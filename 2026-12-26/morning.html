@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日AI早报｜2026年12月26日星期六</title>
+<style>
+:root{--bg:#fbfaf6;--fg:#1a1a1a;--muted:#555;--faint:#777;--rule:#c9c4b8;--subtle:#e3dfd5;--link:#1a1a1a;}
+@media (prefers-color-scheme: dark){:root{--bg:#151515;--fg:#e8e6e1;--muted:#aaa;--faint:#8f8f8f;--rule:#3a3a3a;--subtle:#2a2a2a;--link:#e8e6e1;}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",system-ui,sans-serif;line-height:1.7;font-size:16px}
+.page{max-width:76rem;margin:0 auto;padding:1.25rem 1rem 3rem}
+.serif{font-family:"Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC","SimSun",serif}
+.rule-double{border-top:1px solid var(--fg);border-bottom:1px solid var(--fg);height:5px}
+.rule-thick{border-top:2px solid var(--fg)}
+.rule-thin{border-top:1px solid var(--rule)}
+.nameplate{font-size:clamp(2.4rem,7vw,4.2rem);font-weight:600;line-height:1.15;letter-spacing:.18em;text-align:center;padding:1.05rem .18em 0.85rem 0;margin:0}
+.dateline{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.4rem 1rem;font-size:.85rem;color:var(--muted);padding:.5rem 0}
+.motto{font-size:.85rem;color:var(--faint);text-align:center;padding:.45rem 0;letter-spacing:.08em}
+.dept{font-size:1rem;font-weight:600;letter-spacing:.18em;text-align:center;margin:1.75rem 0 1rem;padding:.45rem 0;border-top:2px solid var(--fg);border-bottom:1px solid var(--rule)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,28rem),1fr));column-gap:1.75rem;row-gap:1.25rem;align-items:start}
+article{min-width:0;padding-bottom:1rem;border-bottom:1px solid var(--subtle)}
+h3{font-size:1.2rem;line-height:1.45;font-weight:600;margin:0 0 .55rem}
+p{margin:0 0 .7rem}
+.lead p{font-size:1.02rem}
+a{color:var(--link);text-decoration:underline;overflow-wrap:anywhere}
+.source{font-size:.85rem;color:var(--muted);margin:0 0 .65rem}
+.foot{margin-top:2rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 1rem;font-size:.85rem;color:var(--muted);border-top:1px solid var(--rule);padding-top:.75rem}
+.foot a{color:var(--muted)}
+.archive{list-style:none;padding:0;margin:0}
+.archive li{padding:.8rem 0;border-bottom:1px solid var(--subtle)}
+.archive .d{font-weight:600}
+.badge{display:inline-block;border:1px solid var(--rule);border-radius:3px;padding:0 .45em;font-size:.8rem;margin:0 .4rem;color:var(--muted)}
+.archive .s{color:var(--muted);font-size:.92rem;margin-top:.2rem}
+</style>
+</head>
+<body id="top">
+<div class="page">
+<header id="masthead">
+<div class="rule-double"></div>
+<h1 class="nameplate serif">每日AI早报</h1>
+<div class="rule-thick"></div>
+<div class="dateline"><span>2026年12月26日星期六</span><span>早刊</span><span>亚洲/香港时间（GMT+8）</span></div>
+<div class="rule-thin"></div>
+<div class="motto">只收录能核对到来源的消息</div>
+<div class="rule-double"></div>
+</header>
+<h2 class="dept">今日导读</h2><div class="lead">
+<p>基础设施与模型评测方面，vLLM 发布包含 1,055 次提交的 v0.36.0 圣诞版本，Rust 前端原生落地 Anthropic /v1/messages 接口并新增 Hopper SM90 FA4 原生 FP8-KV；Inferact 披露其自主推理 Agent「Agent V」在 AMD MI355X 上用 FlyDSL 重写 vLLM 内核，原生精度下在 c=4–48 并发区间追平并部分突破 OpenAI GPT-Ada 的帕累托前沿；端侧与专项评测领域，Loyal AI 开源三值量化 30B 模型 Puli 1.5（仅 6.9 GB，缩小约 8 倍），Artificial Analysis 更新决策与语音榜，Nace AI Drex Max v2.5 并列决策榜第一，语音识别与实时语音成本继续下探。</p>
+<p>开发工具、开源与 Agent 工作流方面，一线实测暴露了 Codex 0.180.0 与 Claude Code 2.1.358 在无人值守 429 限流下的两种极端默认行为并给出可落地的超时护栏；开源本地防泄密模型 Lacuna 以 308 MB ONNX 在 CPU 上 6–15 ms 拦截编程 Agent 密钥泄露；Phollama v0.18.0 将桌面端启动提速 45 倍，Skills over MCP 探讨了多 Agent 共享技能的动态加载权衡；工作流复盘中，YC 掌门 Garry Tan 将编程 Agent 并发从 165 线程砍到 24 线程，17 小时合并数反增且测试运行减少 69%，另有一家 800 人企业失控案例总结出可立刻落地的 6 列在跑 Agent 登记表。</p>
+</div>
+<h2 class="dept">AI 要闻</h2><div class="cols">
+<article>
+<h3 class="serif">vLLM 发布 v0.36.0 圣诞大版本：Rust 前端原生支持 Anthropic `/v1/messages`，Hopper FA4 落地 FP8-KV</h3>
+<p>vLLM 官方团队于 12 月 25 日发布 v0.36.0 节日大版本，共汇集来自 427 位贡献者（含 107 位新贡献者）的 1,055 次提交。模型支持方面，新版本覆盖 Qwen4 MoE（CUDA/ROCm/XPU 全平台）、Amazon-FMR Ergo、Molmo3、Cohere Transcribe 2.0、SigLIP2 NaFlex 与 Alpamayo 2 Edge。来源性质：官方。</p>
+<p>对编程与智能体工程最直接的变化是 Rust 前端正式支持 Anthropic `/v1/messages` 接口与 P/D 转发，并加入原生 Harmony 解析器、gRPC KV 事件流与 NVFP4+FP8 混合 KV 缓存——这意味着基于 Messages API 的编程 Agent 可直接对接本地或自建 vLLM，无需额外协议转换层。性能上，GLM-5.3-Flash 在 Hopper 上端到端提速 12%，Humming WNA16 端到端提速 1.1–3.4 倍，Triton 采样器提速约 3 倍，并落地 Hopper SM90 FA4 原生 FP8-KV。原帖见 <a href="https://x.com/vllm_project/status/2136428406824976432" rel="noopener">@vllm_project 原帖</a>。</p>
+</article>
+<article>
+<h3 class="serif">Inferact 自主推理 Agent「Agent V」重写 vLLM 内核：AMD MI355X 上追平并部分反超 GPT-Ada</h3>
+<p>在 OpenAI 与 SemiAnalysis 展示 GPT-Ada 在 AMD MI355X 上推高 InferenceX 性能曲线 4 天后，Inferact 团队成员 @benenzhu 于 12 月 25 日披露，他们让自主推理优化 Agent「Agent V」使用改进版 FlyDSL 重写 vLLM 内核并执行端到端优化。初步 AgentX 测试覆盖并发 `c=4–48`，全部运行在原生精度并通过评测，在 MI355X 上追平并在部分区间突破了 GPT-Ada 的帕累托前沿。来源性质：一手。</p>
+<p>vLLM 官方随后转发确认了这一实测曲线，Inferact 表示将把完整结果提交至 InferenceX 供公开复核。这一案例也说明，面向底层算子与推理引擎的自主 Agent 优化已从单一实验室演示演变为多团队同台竞速的工程赛道。原帖见 <a href="https://x.com/benenzhu/status/2136367972872761387" rel="noopener">@benenzhu 原帖</a> 与 <a href="https://x.com/vllm_project/status/2136375615737786449" rel="noopener">@vllm_project 原帖</a>。</p>
+</article>
+</div>
+<h2 class="dept">新模型与独立评测</h2><div class="cols">
+<article>
+<h3 class="serif">Loyal AI 开源 30B 三值量化模型 Puli 1.5：6.9 GB 逼近 56 GB BF16 性能，站上本地 AI 帕累托前沿</h3>
+<p>Loyal AI 发布并开源了面向个人本地设备的 30B 参数三值量化模型 Loyal Puli 1.5。该模型基于 Meta Muse Glimmer 1.5 30B 压缩而来，整体体积仅 6.9 GB，相比 56 GB 的 BF16 原版缩小约 8 倍，可在入门级 MacBook Air 等常规消费硬件上流畅运行，权重已在 Hugging Face 公开（采用 No Anthropic License v1.0 协议）。来源性质：官方。</p>
+<p>团队成员 @0xSigil 称 Puli 1.5 在同等 6.9 GB 体积下全面超越前代 Puli 1.0 并逼近全精度原版表现；Loyal AI 于 12 月 26 日进一步披露，Puli 1.5 在 Hugging Face Local AI Intelligence Index 上站上帕累托前沿，同时指出其模型在训练阶段即与自有 Harness 协同优化，因此在配套客户端内效果更佳。原帖见 <a href="https://x.com/loyal/status/2136078896999108611" rel="noopener">@loyal 原帖</a>、<a href="https://x.com/0xSigil/status/2136226003337031753" rel="noopener">@0xSigil 原帖</a> 与 <a href="https://x.com/loyal/status/2136563911017066510" rel="noopener">@loyal 评测更新</a>。</p>
+</article>
+<article>
+<h3 class="serif">Artificial Analysis 专项榜连更：Drex Max v2.5 并列决策榜第一，语音识别与实时语音成本继续下探</h3>
+<p>独立评测机构 Artificial Analysis 更新 Decision Index v2.1：Nace AI 的 Drex Max v2.5 拿下 81 分（较 v2 提升 4 分），与 Salesforce Koa Decisions（Preview）并列第一；其在决策一致性测试 AA-Symmetry 上以 94 分居首，单任务耗时从 v2 的 300 ms 砍半至 134 ms，输入定价降至 0.035 美元/百万 Token（输出免费），百万任务成本 119 美元，显著低于 Gemini Decision 2 的 341 美元，支持 262K 上下文与图文输入。来源性质：独立评测。</p>
+<p>语音专项榜同步更新：字节跳动 Seed ASR 2.5 以 1.59% 词错率登顶非流式语音转文本 AA-WER 榜（单价 2.00 美元/千分钟，28 倍实时速）；阿里 Qwen Audio 3.1 Realtime Flash 在 Speech-to-Speech 指数上由前代 64.9 跃升至 84.7（τ-Voice 2.0 由 28.0% 跳涨至 76.0%），每小时输入音频仅 0.49 美元为全榜最低，但首音延迟 2.09 秒排在倒数第二。原帖见 <a href="https://x.com/ArtificialAnlys/status/2136122299883389378" rel="noopener">决策榜原帖</a>、<a href="https://x.com/ArtificialAnlys/status/2136262993071751595" rel="noopener">ASR 榜原帖</a> 与 <a href="https://x.com/ArtificialAnlys/status/2136265640675881372" rel="noopener">实时语音榜原帖</a>。</p>
+</article>
+</div>
+<h2 class="dept">编程助手工具与额度</h2><div class="cols">
+<article>
+<h3 class="serif">无人值守限流踩坑实测：Codex 0.180.0 死等 18 小时，Claude Code 2.1.358 超过 60 秒直接退出</h3>
+<p>开发者 Tiberiu Serbaneci 搭建本地测试服务器，向两款主流 CLI 编程工具返回相同的 HTTP 429 响应（`Retry-After: 65,943` 秒，约 18 小时），结果暴露出截然相反的默认行为隐患。Codex 0.180.0（`codex exec`）完全照单全收，仅打印一行 `reconnecting, 1 of 5` 且不提示等待时长，直到 150 秒手动中断仍在干等；而 Claude Code 2.1.358（`claude -p`）对超过 60 秒的限流几乎立刻以退出码 1 终止——60 秒会等待完成，61 秒直接放弃，导致哪怕 90 秒的短暂限流也会打断整晚批处理任务。来源性质：一手。</p>
+<p>他给出了可直接抄作业的「带上限等待」配置：Claude Code 可显式开启 `CLAUDE_CODE_RETRY_WATCHDOG=1` 并将 `CLAUDE_CODE_RETRY_WATCHDOG_MAX_WAIT_MS` 设为 `1800000`（30 分钟），开启后 90 秒限流只会平滑暂停而不再失败；Codex 则建议外层包一层 `timeout` 并在返回退出码 `124` 时触发告警。原帖见 <a href="https://x.com/TSerbaneci/status/2136280864573034559" rel="noopener">@TSerbaneci 原帖</a>。</p>
+</article>
+<article>
+<h3 class="serif">开源本地防泄密模型 Lacuna（Apache 2.0）：308 MB ONNX 模型 6–15 ms 拦截编程 Agent 密钥泄露</h3>
+<p>开发者 @eimen0 团队以 Apache 2.0 协议开源了面向编程 Agent 的本地密钥拦截工具 Lacuna。不同于容易漏报或误报的正则表达式，Lacuna 采用一个 308 MB 的量化 ONNX 小模型在本地 CPU 推理（Apple Silicon 耗时约 6–15 ms），在真实 GitHub 代码上 F1 达 99.0%，在 Agent 提示词与工具输出上达 98.9%，显著高于 Gitleaks 与 Betterleaks 的 45%–68%。来源性质：一手。</p>
+<p>Lacuna 会在提示词、文件读取内容和工具输出离开本机前完成拦截，支持行内脱敏、阻断或放行，并提供 Claude Code、Codex 与 OpenCode 原生插件，适合在高频调用外部模型时作为本地安全护栏。原帖见 <a href="https://x.com/eimen0/status/2136532786483974160" rel="noopener">@eimen0 原帖</a>。</p>
+</article>
+</div>
+<h2 class="dept">前端与开源</h2><div class="cols">
+<article>
+<h3 class="serif">桌面端与跨平台工具更新：Phollama v0.18.0 启动提速 45 倍；Gemini Web Bridge v0.2.0 零依赖接入多款 Harness</h3>
+<p>跨平台本地工具 Phollama 发布 v0.18.0：桌面端冷启动时间从 `16.377s` 压降至 `0.360s`（提速约 45 倍），并新增跨平台 Computer Use（覆盖桌面端、MCP 与 CLI）、远程 SSH 主机与分离式 SSE 会话、流式代码语法高亮以及 Metal FP4 SIMD 加速。来源性质：一手。</p>
+<p>另有一款零外部 npm 依赖的开源代理框架 Gemini Web Bridge 发布 v0.2.0，作者通过逆向解锁了 Gemini Web 任务模式下的 Medium/High 思考深度，并将其桥接至 Codex、Pi、Hermes、OpenCode、Mistral Vibe 与 Aider 等外部 Agent Harness，同时集成了免 Playwright 的 Browser Use、跨平台 Computer Use、双向 MCP、视觉反馈闭环、OS 级沙箱、Web 控制台与 macOS 菜单栏应用（注意其通过账号 Cookie 登录，生产使用需评估平台条款风险）。原帖见 <a href="https://x.com/yuuichieguchi/status/2136547046215815230" rel="noopener">@yuuichieguchi 原帖</a> 与 <a href="https://x.com/ANAg2bGOD/status/2136495111005769738" rel="noopener">@ANAg2bGOD 原帖</a>。</p>
+</article>
+<article>
+<h3 class="serif">独立开发者开源 10 款本地优先 Agent 控制面与 CLI 工具，累计获 1.93 万星</h3>
+<p>开发者 @nykdotdev 整理公开了其因不满托管 SaaS 频繁故障与锁定而自研的 10 个本地优先开源仓库，总计已获 19,382 颗星。其中与 Agent 工程直接相关的包括：自托管 Agent 控制面 `mission-control`（6,604 星，负责任务派发、运行审查与费用追踪）、多视角审议工具 `council-of-high-intelligence`（5,100 星）、CLI 编程 Agent 本地策略/证据/记忆/恢复层 `lacp`（312 星）以及跨 Claude/Codex/Cursor/Grok 的终端额度面板 `llmquota`（56 星）。来源性质：一手。</p>
+<p>这一组工具集中体现了当前开发者对 Agent 运行时「本地可控、可审计、跨供应商额度可视」的刚需，仓库均支持直接 Fork 改造。原帖见 <a href="https://x.com/nykdotdev/status/2136523048006123533" rel="noopener">@nykdotdev 原帖</a>。</p>
+</article>
+</div>
+<h2 class="dept">本地 skills/MCP</h2><div class="cols">
+<article>
+<h3 class="serif">「Skills over MCP」模式拆解：多 Agent 共享技能何时该脱离本地文件系统</h3>
+<p>开发者 @Mijuraaa 针对 Agent Skill 存放位置给出架构权衡：当多个 Agent 共享同一批 Skill、Skill 变更频繁或需要自定义分发/鉴权逻辑时，继续把 Skill 放在本地文件系统会带来同步与版本漂移问题。通过 MCP Server 发布 Skill 并让 Agent 在运行时按需动态发现与加载（即 Skills over MCP），可实现单一事实源、松耦合与更小的初始上下文占用。来源性质：一手。</p>
+<p>他同时提醒不要过度设计：该模式会引入服务端可用性依赖，且远程执行脚本存在信任与安全风险；如果是单仓库内的单 Agent 场景，本地文件夹仍然是最稳妥的方案。作者也在 12 月 26 日放出了可运行的运行时动态发现与加载示例。原帖见 <a href="https://x.com/Mijuraaa/status/2136383094269583377" rel="noopener">架构分析原帖</a> 与 <a href="https://x.com/Mijuraaa/status/2136528326495998443" rel="noopener">示例原帖</a>。</p>
+</article>
+<article>
+<h3 class="serif">Claude Opus 5.6 + Higgsfield MCP 端到端分工：浏览器 WebGPU 直接跑通可玩 3D 滑板游戏</h3>
+<p>Higgsfield 展示了一个通过 MCP 把代码推理与多模态资产生成解耦的完整前端案例：Claude Opus 5.6 负责编写游戏逻辑、运动物理与特技系统，Higgsfield MCP 负责按需生成角色、贴图与场景资产，最终由 Three.js 与 WebGPU 直接在浏览器中渲染出可玩的 3D 滑板游戏。来源性质：官方。</p>
+<p>相比让编程模型硬写占位几何体或人工反复导出贴图，这种「代码 Agent 管逻辑 + 专用 MCP 管重资产」的协作边界为前端与互动应用原型开发提供了清晰范式。原帖见 <a href="https://x.com/higgsfield_ai/status/2136478641848463818" rel="noopener">@higgsfield_ai 原帖</a>。</p>
+</article>
+</div>
+<h2 class="dept">Agent 工作流</h2><div class="cols">
+<article>
+<h3 class="serif">反常识实测复盘：YC 掌门 Garry Tan 把编程 Agent 并发从 165 线程砍到 24，产出反升、测试开销暴降 69%</h3>
+<p>Y Combinator CEO Garry Tan 公开了在项目 GBrain 上的 Agent 集群减肥复盘：前一天他同时开了 165 条编程 Agent 线程，次日果断砍到 24 条（并设 10 条活跃硬上限）。结果在同样 17 小时内，成功合并的变更反而从 86 个微增至 87 个，而测试运行次数从 775 次骤降至 237 次（下降 69%），彻底验证了「多 Agent 只是看起来快，少而稳才能少内耗、更省钱」。来源性质：一手。</p>
+<p>他总结了 5 条砍掉「Agent 官僚主义」的具体做法：① 谁改代码谁负责合并，取消交接；② 待合并队列超过 10 个完成变更时，禁止新开任务；③ 上线失控检测器，发现只烧 Token 不落地合并即停机；④ 压缩指令文档（从 27 KB 砍到 6 KB）并直接删掉 3 个不划算的 Skill（共删去 23,869 行）；⑤ 分层路由模型——用 `particle-1` 写小修复、Opus 只审一次（首批 3 个合并总计不到 7 美元），同时把个人 OpenClaw 上 146 个定时 Agent 中的 89 个迁至 `particle-1`，成本降至约 1/15。原帖见 <a href="https://x.com/garrytan/status/2136219911873855935" rel="noopener">并发复盘原帖</a>、<a href="https://x.com/garrytan/status/2136208634954789360" rel="noopener">分层成本原帖</a> 与 <a href="https://x.com/garrytan/status/2136540370943246390" rel="noopener">集群自检 Prompt</a>。</p>
+</article>
+<article>
+<h3 class="serif">800 人企业 Agent 失控复盘：买治理平台之前，先填完这张 6 列「在跑 Agent 清单」</h3>
+<p>顾问 @mardehaym 分享了一家 800 人医疗服务企业的真实踩坑：公司花半年全员力推 AI，员工迅速上线了数十个小 Agent 应用；等 COO 追问「公司到底跑着多少 Agent、各自能访问哪些数据」时，竟然没人答得上来。核心教训在于：你无法给连清单都没有的 Agent 立规矩，团队第一位 AI 负责人最先要做的不是再造新应用，而是盘清资产。来源性质：一手。</p>
+<p>他给出一份本周就能落地的一页纸 6 列登记表：① 运行位置（托管在哪，避免绑死在创建者个人电脑）；② 独立登录身份（绝不借用员工个人账号，防越权也防离职即挂）；③ 可读/可写权限（紧挨着登录身份列出，先于制度暴露风险）；④ 具名负责人（故障时找谁）；⑤ 统一模型网关密钥与费用上限（看得见账单、停得住失控）；⑥ 复审到期日（到期不续审就关停，避免僵尸 Agent 永不下线）。原帖见 <a href="https://x.com/mardehaym/status/2136510535034454348" rel="noopener">@mardehaym 原帖</a>。</p>
+</article>
+</div>
+<h2 class="dept">主要来源</h2>
+<div class="source">vLLM：v0.36.0 圣诞版发布，Rust 前端支持 Anthropic /v1/messages 与 Hopper FA4 FP8-KV（官方） · X · @vllm_project · 12月25日 19:46 GMT+8<br><a href="https://x.com/vllm_project/status/2136428406824976432" rel="noopener">https://x.com/vllm_project/status/2136428406824976432</a></div>
+<div class="source">Inferact / Benen Zhu：Agent V 用 FlyDSL 重写 vLLM 内核在 MI355X 上追平并突破 GPT-Ada（一手） · X · @benenzhu · 12月25日 15:46 GMT+8<br><a href="https://x.com/benenzhu/status/2136367972872761387" rel="noopener">https://x.com/benenzhu/status/2136367972872761387</a></div>
+<div class="source">vLLM：确认 Inferact Agent V 在 AMD MI355X c=4–48 并发区间的实测曲线（官方） · X · @vllm_project · 12月25日 16:16 GMT+8<br><a href="https://x.com/vllm_project/status/2136375615737786449" rel="noopener">https://x.com/vllm_project/status/2136375615737786449</a></div>
+<div class="source">Loyal AI：开源 6.9 GB 三值量化 30B 模型 Loyal Puli 1.5（官方） · X · @loyal · 12月24日 20:37 GMT+8<br><a href="https://x.com/loyal/status/2136078896999108611" rel="noopener">https://x.com/loyal/status/2136078896999108611</a></div>
+<div class="source">Loyal AI：Loyal Puli 1.5 站上 Hugging Face 本地 AI 指数帕累托前沿（官方） · X · @loyal · 12月26日 04:45 GMT+8<br><a href="https://x.com/loyal/status/2136563911017066510" rel="noopener">https://x.com/loyal/status/2136563911017066510</a></div>
+<div class="source">Artificial Analysis：Nace AI Drex Max v2.5 并列 Decision Index v2.1 第一（独立评测） · X · @ArtificialAnlys · 12月24日 23:30 GMT+8<br><a href="https://x.com/ArtificialAnlys/status/2136122299883389378" rel="noopener">https://x.com/ArtificialAnlys/status/2136122299883389378</a></div>
+<div class="source">Artificial Analysis：Seed ASR 2.5 以 1.59% WER 登顶非流式语音转文本榜（独立评测） · X · @ArtificialAnlys · 12月25日 08:49 GMT+8<br><a href="https://x.com/ArtificialAnlys/status/2136262993071751595" rel="noopener">https://x.com/ArtificialAnlys/status/2136262993071751595</a></div>
+<div class="source">Artificial Analysis：Qwen Audio 3.1 Realtime Flash 语音榜 84.7 分、每小时 0.49 美元（独立评测） · X · @ArtificialAnlys · 12月25日 08:59 GMT+8<br><a href="https://x.com/ArtificialAnlys/status/2136265640675881372" rel="noopener">https://x.com/ArtificialAnlys/status/2136265640675881372</a></div>
+<div class="source">Tiberiu Serbaneci：Codex 0.180.0 与 Claude Code 2.1.358 面对长 429 限流的对比实测与护栏（一手） · X · @TSerbaneci · 12月25日 10:00 GMT+8<br><a href="https://x.com/TSerbaneci/status/2136280864573034559" rel="noopener">https://x.com/TSerbaneci/status/2136280864573034559</a></div>
+<div class="source">eimen：开源本地防密钥泄露 ONNX 模型 Lacuna（Apache 2.0，99.0% F1）（一手） · X · @eimen0 · 12月26日 02:41 GMT+8<br><a href="https://x.com/eimen0/status/2136532786483974160" rel="noopener">https://x.com/eimen0/status/2136532786483974160</a></div>
+<div class="source">Yuuichi Eguchi：Phollama v0.18.0 发布，跨平台 Computer Use 与桌面端 45 倍提速（一手） · X · @yuuichieguchi · 12月26日 03:38 GMT+8<br><a href="https://x.com/yuuichieguchi/status/2136547046215815230" rel="noopener">https://x.com/yuuichieguchi/status/2136547046215815230</a></div>
+<div class="source">ANAg2bGOD：Gemini Web Bridge v0.2.0 零依赖支持多款 Harness 与免 Playwright 浏览器控制（一手） · X · @ANAg2bGOD · 12月26日 00:11 GMT+8<br><a href="https://x.com/ANAg2bGOD/status/2136495111005769738" rel="noopener">https://x.com/ANAg2bGOD/status/2136495111005769738</a></div>
+<div class="source">nyk：10 款本地优先开源 Agent 控制面与开发工具合集（一手） · X · @nykdotdev · 12月26日 02:02 GMT+8<br><a href="https://x.com/nykdotdev/status/2136523048006123533" rel="noopener">https://x.com/nykdotdev/status/2136523048006123533</a></div>
+<div class="source">Mijuraaa：Skills over MCP 动态发现加载模式权衡分析与示例代码（一手） · X · @Mijuraaa · 12月25日 16:46 GMT+8<br><a href="https://x.com/Mijuraaa/status/2136383094269583377" rel="noopener">https://x.com/Mijuraaa/status/2136383094269583377</a></div>
+<div class="source">Higgsfield：Claude Opus 5.6 + Higgsfield MCP + Three.js/WebGPU 3D 滑板游戏实战（官方） · X · @higgsfield_ai · 12月25日 23:06 GMT+8<br><a href="https://x.com/higgsfield_ai/status/2136478641848463818" rel="noopener">https://x.com/higgsfield_ai/status/2136478641848463818</a></div>
+<div class="source">Garry Tan：将编程 Agent 并发从 165 线程降至 24 线程的 17 小时实测复盘（一手） · X · @garrytan · 12月25日 05:58 GMT+8<br><a href="https://x.com/garrytan/status/2136219911873855935" rel="noopener">https://x.com/garrytan/status/2136219911873855935</a></div>
+<div class="source">Garry Tan：将 89/146 个定时 Agent 迁至 particle-1 降低成本至约 1/15（一手） · X · @garrytan · 12月25日 05:13 GMT+8<br><a href="https://x.com/garrytan/status/2136208634954789360" rel="noopener">https://x.com/garrytan/status/2136208634954789360</a></div>
+<div class="source">mardehaym：800 人医疗服务企业 Agent 失控复盘与 6 列资产登记表（一手） · X · @mardehaym · 12月26日 01:13 GMT+8<br><a href="https://x.com/mardehaym/status/2136510535034454348" rel="noopener">https://x.com/mardehaym/status/2136510535034454348</a></div>
+<div class="foot"><a href="../">往期目录</a><a href="#masthead">回到报头</a></div>
+</div>
+</body>
+</html>
