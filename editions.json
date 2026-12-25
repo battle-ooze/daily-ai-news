@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-26",
+    "weekday": "星期六",
+    "edition": "morning",
+    "path": "2026-12-26/morning.html",
+    "summary": "vLLM 发布 v0.36.0 圣诞版支持 Rust 前端 Anthropic /v1/messages；Inferact Agent V 在 AMD MI355X 上用 FlyDSL 重写内核正面追平 GPT-Ada；Loyal Puli 1.5 将 30B 模型压至 6.9 GB；Garry Tan 实测把编程 Agent 并发从 165 砍到 24 反降 69% 测试开销。"
+  },
+  {
     "date": "2026-12-25",
     "weekday": "星期五",
     "edition": "evening",
