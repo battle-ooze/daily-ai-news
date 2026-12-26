@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日AI晚报｜2026年12月26日星期六</title>
+<style>
+:root{--bg:#fbfaf6;--fg:#1a1a1a;--muted:#555;--faint:#777;--rule:#c9c4b8;--subtle:#e3dfd5;--link:#1a1a1a;}
+@media (prefers-color-scheme: dark){:root{--bg:#151515;--fg:#e8e6e1;--muted:#aaa;--faint:#8f8f8f;--rule:#3a3a3a;--subtle:#2a2a2a;--link:#e8e6e1;}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",system-ui,sans-serif;line-height:1.7;font-size:16px}
+.page{max-width:76rem;margin:0 auto;padding:1.25rem 1rem 3rem}
+.serif{font-family:"Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC","SimSun",serif}
+.rule-double{border-top:1px solid var(--fg);border-bottom:1px solid var(--fg);height:5px}
+.rule-thick{border-top:2px solid var(--fg)}
+.rule-thin{border-top:1px solid var(--rule)}
+.nameplate{font-size:clamp(2.4rem,7vw,4.2rem);font-weight:600;line-height:1.15;letter-spacing:.18em;text-align:center;padding:1.05rem .18em 0.85rem 0;margin:0}
+.dateline{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.4rem 1rem;font-size:.85rem;color:var(--muted);padding:.5rem 0}
+.motto{font-size:.85rem;color:var(--faint);text-align:center;padding:.45rem 0;letter-spacing:.08em}
+.dept{font-size:1rem;font-weight:600;letter-spacing:.18em;text-align:center;margin:1.75rem 0 1rem;padding:.45rem 0;border-top:2px solid var(--fg);border-bottom:1px solid var(--rule)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,28rem),1fr));column-gap:1.75rem;row-gap:1.25rem;align-items:start}
+article{min-width:0;padding-bottom:1rem;border-bottom:1px solid var(--subtle)}
+h3{font-size:1.2rem;line-height:1.45;font-weight:600;margin:0 0 .55rem}
+p{margin:0 0 .7rem}
+.lead p{font-size:1.02rem}
+a{color:var(--link);text-decoration:underline;overflow-wrap:anywhere}
+.source{font-size:.85rem;color:var(--muted);margin:0 0 .65rem}
+.foot{margin-top:2rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 1rem;font-size:.85rem;color:var(--muted);border-top:1px solid var(--rule);padding-top:.75rem}
+.foot a{color:var(--muted)}
+.archive{list-style:none;padding:0;margin:0}
+.archive li{padding:.8rem 0;border-bottom:1px solid var(--subtle)}
+.archive .d{font-weight:600}
+.badge{display:inline-block;border:1px solid var(--rule);border-radius:3px;padding:0 .45em;font-size:.8rem;margin:0 .4rem;color:var(--muted)}
+.archive .s{color:var(--muted);font-size:.92rem;margin-top:.2rem}
+</style>
+</head>
+<body id="top">
+<div class="page">
+<header id="masthead">
+<div class="rule-double"></div>
+<h1 class="nameplate serif">每日AI晚报</h1>
+<div class="rule-thick"></div>
+<div class="dateline"><span>2026年12月26日星期六</span><span>晚刊</span><span>亚洲/香港时间（GMT+8）</span></div>
+<div class="rule-thin"></div>
+<div class="motto">只收录能核对到来源的消息</div>
+<div class="rule-double"></div>
+</header>
+<h2 class="dept">今日导读</h2><div class="lead">
+<p>本期晚报全部取材自 X 平台第一手原帖。模型与评测方面，蚂蚁集团 inclusionAI 以 MIT 协议开源原生多模态 MoE 模型 Ling-3.3-flash（560B 总参数 / 25B 激活、1M 上下文、63 KDA + 9 CSA 混合线性架构），AA 智力指数跃升至 41 并已上线 DeepInfra API，但社区首日实测呈现出 3D 物理与 Token 效率亮眼、简单前端绘图一般的能力分化；ModelScope 同步上线基于 Next Concept Prediction（NCP）架构的 8.9B 稠密模型家族 Sage-NCP-Preview-9B（Apache 2.0）。</p>
+<p>成本、桌面开源与 Agent 工程方面，Kimi K3.2 Flash 登陆 OpenRouter（输入 $0.30/M，缓存读取折价 98%），将千万 Token 编程 Agent 会话成本压至 $0.59；开源桌面 Agent 客户端 Alma 引发源码拆解热潮，去 Electron 原生 GPU 渲染、Go/Node 懒唤醒、四端同构状态机与 518 篇事故复盘成为焦点，而作者本人则发帖降温直言部分代码写得糟糕；MiniMax Code 负责人公布 111 道真题 Benchmark，实证「小脑指挥大脑」因弱主控遇难仅 22% 主动求助导致返工反贵 8%，已彻底废弃并改用「大脑指挥小脑」直省 55%–77%。</p>
+</div>
+<h2 class="dept">AI 要闻</h2><div class="cols">
+<article>
+<h3 class="serif">蚂蚁 inclusionAI 以 MIT 协议开源 560B 原生多模态 MoE 模型 Ling-3.3-flash，支持 1M 上下文并上线 DeepInfra API</h3>
+<p>蚂蚁集团旗下 <a href="https://x.com/AntLingAGI/status/2136548667024883920" rel="noopener">@AntLingAGI</a> 与魔搭社区 <a href="https://x.com/ModelScope2022/status/2136472607000289625" rel="noopener">@ModelScope2022</a> 正式开源原生多模态 MoE 模型 Ling-3.3-flash（来源性质：官方）。该模型总参数 560B、单 Token 激活 25B，原生支持文本、图像与视频输入及 1M Token 上下文窗口，权重与代码均采用 MIT 协议发布（见 <a href="https://x.com/AntLingAGI/status/2136550636460405044" rel="noopener">@AntLingAGI</a> 下载公告），今日已同步登陆 DeepInfra 的 OpenAI 兼容 API，支持单请求多模态输入、Function Calling 与结构化输出（见 <a href="https://x.com/AntLingAGI/status/2136706951782510762" rel="noopener">@AntLingAGI</a>）。</p>
+<p>架构与部署细节上，Ling-3.3-flash 采用 72 层混合线性 MoE 设计（63 层 KDA 搭配 9 层 CSA 压缩稀疏注意力，512 路由专家 + 1 共享专家，每 Token 激活 8 个），提供 FP8 权重并默认开启思考模式；vLLM 与 SGLang 已提供首日支持，原生 1M 上下文可在 8×141GB 级 GPU（H200/B200，SGLang TP8）或 4×GB300（TP4）上部署。按模型卡对比上一代 Ling-3.2-flash 的评测数据：AA Intelligence Index v5.1.1 由 30 升至 41，HLE Diamond 由 18.5 升至 37.1，Terminal-Bench-Science 0.1 由 19.1% 升至 39.0%，AutomationBench-AA 由 64.4 升至 78.7，AA-Omniscience 幻觉率则由 34.7% 降至 20.8%。</p>
+</article>
+<article>
+<h3 class="serif">ModelScope 上线 8.9B 概念预测模型家族 Sage-NCP-Preview-9B（Apache 2.0），包含 Agent 与 Blender 专用变体</h3>
+<p>魔搭社区 <a href="https://x.com/ModelScope2022/status/2136350159072330050" rel="noopener">@ModelScope2022</a> 发布 8.9B 稠密模型家族 Sage-NCP-Preview-9B，以 Apache 2.0 协议开源权重与代码（来源性质：官方平台发布）。与常规仅做 Next Token Prediction 的模型不同，该系列基于 Next Concept Prediction（NCP）架构，在预测下一个 Token 的同时预测未来 4 个 Token 的概念表征。</p>
+<p>该批共放出 18 个检查点，涵盖 Base（8K 上下文）以及支持 262K 上下文的 Instruct、Agent（多步工具调用）与 Blender（Blender 5.0 Python 脚本生成）等变体。按研发团队在同提示词与同评分口径下公布的 Base 评测结果，Sage-NCP-Preview-9B 在代码（49.97 vs 45.36）与数学（71.34 vs 67.46）上高于 Qwen3.5-9B-Base，但在知识与常识项（74.76 vs 77.52）仍落后后者；在 H200 BF16、关闭前缀缓存的 61 项负载实测中，其解码速度为 Qwen3.5-9B-Base 的 1.23× 至 2.60×。</p>
+</article>
+</div>
+<h2 class="dept">新模型与独立评测</h2><div class="cols">
+<article>
+<h3 class="serif">Ling-3.3-flash 开源首日社区实测分化：3D 水体物理与 Token 效率优于 DeepSeek-V4.1-flash，但简单绘图被指前端表现一般</h3>
+<p>Ling-3.3-flash 开源后，多名开发者第一时间放出实测对比（来源性质：一手）。<a href="https://x.com/ItsmeAjayKV/status/2136474398911770891" rel="noopener">@ItsmeAjayKV</a> 使用相同提示词并在最大推理强度（max effort）下对比 Ling-3.3-flash-1225 与 DeepSeek-V4.1-flash-1214 的一次性生成表现，认为 Ling-3.3-flash 在水体深度、风效、碎浪与焦散渲染上更完整，而 DeepSeek-V4.1-flash 在沙滩与棕榈树构图上更准确；更值得工程关注的是输出效率差距——同一任务 Ling-3.3-flash 消耗 72,796 tokens（思考 58,809 + 回答 13,987），不到 DeepSeek-V4.1-flash 140,347 tokens（思考 119,272 + 回答 21,075）的一半。</p>
+<p>另一侧，社区反馈也揭示出明显的能力边界：<a href="https://x.com/0x_kaero/status/2136525229090566148" rel="noopener">@0x_kaero</a> 将手动微调后的 Ling-3.3-flash 与 GPT-6.2 Astra xhigh 首次输出做流体粘性动画并排对比，称未见预期中的大幅代差；但中文开发者 <a href="https://x.com/dragono64v/status/2136478805455970548" rel="noopener">@dragono64v</a> 用经典「鹈鹕骑自行车」测试后给出负面观感，认为其单次图形绘制质量较平庸、前端直出能力未必占优。综合来看，该模型在长链路推理与 Token 成本上优势显著，但前端视觉生成仍需结合具体场景抽测验证。</p>
+</article>
+</div>
+<h2 class="dept">编程助手工具与额度</h2><div class="cols">
+<article>
+<h3 class="serif">Kimi K3.2 Flash 登陆 OpenRouter：1M 上下文输入 $0.30/M，98% 缓存折价将千万 Token 编程会话压至 $0.59</h3>
+<p>模型聚合平台 <a href="https://x.com/OpenRouter/status/2136474367517507698" rel="noopener">@OpenRouter</a> 与 <a href="https://x.com/ModelsOnOR/status/2136473268056203393" rel="noopener">@ModelsOnOR</a> 宣布月之暗面首款 Flash 模型 Kimi K3.2 Flash 正式上线（来源性质：官方）。该模型支持 1M 上下文与原生图像、视频输入，面向编程、推理与智能体场景，标准 API 定价为输入 $0.30/M、输出 $1.20/M。</p>
+<p>围绕仓库级编程 Agent 的实际账单结构，开发者 <a href="https://x.com/__suha__/status/2136482272488362371" rel="noopener">@__suha__</a> 按 OpenRouter 实时价格做了拆解（来源性质：一手）：主流前沿模型通常提供 95% 的缓存读取折扣，而 Kimi K3.2 Flash 的缓存读取折价高达 98%（$0.006/M）。按一次典型的 1,000 万输入（90% 缓存命中）+ 20 万输出编程 Agent 会话折算，Kimi K3.2 Flash 总成本仅 $0.59（其中缓存读取仅占 $0.054），对比 Gemini Helium（$3.68）、Claude Sonnet 5.6 / GPT-6.2 Sol（$4.90）与 Claude Opus 5.6（$9.80）拉开 6 至 16 倍价差。作者同时提醒，该对比仅计 API 价格而非质量基准，月之暗面自身也指出复杂规划与代码审查仍以 K3.1 Pro 更强，适合将 Flash 放在高频执行层降本。</p>
+</article>
+</div>
+<h2 class="dept">前端与开源</h2><div class="cols">
+<article>
+<h3 class="serif">Alma 开源引发桌面端 Agent 架构深度拆解：去 Electron 与 518 篇事故复盘获赞，作者 @yetone 亲自泼冷水称「部分代码写得很糟」</h3>
+<p>跨平台 Agent 客户端 Alma 以 MIT 协议开源后，中文开发者圈掀起源码精读热潮。<a href="https://x.com/xiaoyushui2022/status/2136360788453437528" rel="noopener">@xiaoyushui2022</a> 通读源码后总结出多处反套路工程取舍（来源性质：一手）：其一，弃用 Electron，改用 Go 搭配 MyGo 实现原生 GPU 渲染，并用 38 行入口代码编译成 WASM 复用同一套 WebGL 前端；前后端零私有 IPC、纯走 HTTP + WebSocket，顺带解锁无本地后端的远程瘦客户端模式，还通过兼容 Electron 升级协议的自研打包器静默迁移存量用户。其二，后端采用「绞杀者模式」渐进迁移——Go 网关独占端口接管冷启动、SQLite、流式对话与记忆检索热路径，默认不启动 Node 子进程，仅在命中未迁完的长尾插件时按需懒唤醒并在闲置后休眠，底下垫了 450+ 份契约测试兜底。</p>
+<p>在 Agent 内部机制与桌面体验上，拆解指出 Alma 架构规范严禁通过堆砌内置工具扩展功能，而是把 49 种能力下沉为 CLI 子命令与按需挂载的 Markdown Skill 以保住 Prompt Cache；长期记忆在凌晨 3 点跑「三层成本漏斗」（零模型精确去重 → 本地 sqlite-vec 余弦聚类 → 仅模糊簇交小模型合并）；四端（TypeScript/Go/Swift/Kotlin）共用一套 1:1 同构单调状态账本治理流式消息乱序与丢字；macOS 侧甚至穿透 Carbon CPS / SkyLight 窗口服务实现后台输入不抢前台焦点与鼠标。仓库根目录还沉淀了 518 篇编号事故复盘（Postmortem），并强制要求人与 AI 改代码前先查历史坑（<a href="https://x.com/xiaomovps/status/2136740955936203134" rel="noopener">@xiaomovps</a> 另从工程侧对同构账本与 Skill-first 架构做了补充验证）。</p>
+<p>耐人寻味的是，面对社区一边倒的盛赞，作者本人 <a href="https://x.com/yetone/status/2136486274941014162" rel="noopener">@yetone</a> 连发多帖主动泼冷水（来源性质：一手），直言自己之所以迟迟未开源「就是因为对 Alma 的代码很不满意，有些地方写得非常糟糕，一直羞于开源」，此次开源只是为了回应因闭源而却步的用户；他同时直言 Alma 仍比不过 T3 code、Lody 以及 <a href="https://x.com/yetone/status/2136491516877213725" rel="noopener">Orca</a>，提醒社区「吹得太狠、德不配位」，应中立理性看待开源项目、按需借鉴而非盲目神化。</p>
+</article>
+</div>
+<h2 class="dept">本地 skills/MCP</h2><div class="cols">
+<article>
+<h3 class="serif">自托管个人 AI 资产库 Open Agent Vault（oav）开源：一套主规则同步多款编程 Agent，内置原生 MCP 与密钥泄露扫描</h3>
+<p>针对开发者长期积累的 Skills、`AGENTS.md` / `CLAUDE.md` 规范与项目索引散落在本地隐藏目录、换机或切换编程工具（Claude Code / Codex / Cursor / Antigravity）就得从头调教的痛点，开发者 <a href="https://x.com/blockchain_shi/status/2136492727940612218" rel="noopener">@blockchain_shi</a> 开源了自托管项目 Open Agent Vault（oav）（来源性质：一手）。</p>
+<p>该项目支持一键部署在个人 Cloudflare 免费额度（Workers + D1 + R2）上，将一套主规则编译同步至多款主流编程 Agent，并提供原生 MCP 接口让 Agent 直接读取上下文与项目代码索引；数据层支持通过 iCloud、Google Drive、WebDAV、Alist 或 rclone 做增量镜像以避免云厂商绑定，安全侧内置入库防密钥泄露扫描、分权 Token、版本回滚与客户端 AES-256-GCM 零知识加密。作者已将自己 60 份本地资产迁移跑通并接入真实使用监测，供同路人对照审视。</p>
+</article>
+<article>
+<h3 class="serif">OpenRouter MCP 轻量实测：2 条提示词、$3.76 让单个 Agent 自动横评 13 款图像与视频模型</h3>
+<p><a href="https://x.com/OpenRouter/status/2136505195354067383" rel="noopener">@OpenRouter</a> 分享了一则内部轻量 Agent 用法案例（来源性质：官方）：团队成员仅给 Agent 接入 OpenRouter MCP，用 2 条提示词让其围绕同一圣诞动画需求自动调用 13 款图像与视频模型，逐一检查输出效果并给出排名，最后交由人类拍板选择，全程总花费 $3.76。该案例展示了将「多模型横向盲测与初筛」这类繁琐对比工作下放给 MCP Agent 的低成本工作流。</p>
+</article>
+</div>
+<h2 class="dept">Agent 工作流</h2><div class="cols">
+<article>
+<h3 class="serif">MiniMax Code 负责人 111 题实证推翻「小脑指挥大脑」：弱主控仅 22% 主动求助导致返工反贵 8%，改用「大脑指挥小脑」直省 55%–77%</h3>
+<p>多 Agent 系统的协调层与执行层到底该怎么配模型？MiniMax Code 负责人 <a href="https://x.com/Shijie_MiniMax/status/2136412419350024278" rel="noopener">@Shijie_MiniMax</a> 公开了构建常驻工作管家 Bunny（基于 Inbox/Outbox 事件驱动、异步软线压缩与持久状态层解耦，见 <a href="https://x.com/Shijie_MiniMax/status/2135958034560291222" rel="noopener">前序架构帖</a>）过程中的内部路线争论与实证结果（来源性质：官方负责人一手）。初期团队分成「小脑指挥大脑」（轻量快模型拆任务、派重活给旗舰）和「大脑指挥小脑」（旗舰 M4 坐镇协调把关，把读仓、写代码、跑测试交给高性价比 Flash）两派，最终直接拉出 111 道真实工程题跑 Benchmark 算总账（以全旗舰 M4 协调 + M4 执行为 1.00× 成本基准，单题 12.87 元，质量 Q = 0.700）。</p>
+<p>实测数据彻底推翻了「用便宜小模型当路由省钱」的直觉：「大脑指挥小脑」（10% M4 协调 + 90% Flash 执行）将单题成本压至 0.23×–0.45×（直省 55%–77%），质量仍达 0.689、紧贴全旗舰；而「小脑指挥大脑」（Flash 协调 + M4 执行）不仅质量跌至 0.654，总成本反而飙升至 1.08×（反贵 8%）。复盘根因在于弱主控遇到难题时只有 22% 会主动求助，且频繁遗漏约束条件，导致底层的旗舰大模型反复返工烧 Token，该方案已被团队彻底废弃（另见作者 <a href="https://x.com/Shijie_MiniMax/status/2136271707740811343" rel="noopener">补充回复</a> 与 <a href="https://x.com/Shijie_MiniMax/status/2136616249262272661" rel="noopener">「做 Harness 是一门实验科学」</a> 观点）。这一实证为多 Agent 路由与 Orchestrator/Worker 成本治理提供了明确的架构减法依据。</p>
+</article>
+</div>
+<h2 class="dept">主要来源</h2>
+<div class="source">蚂蚁 inclusionAI 开源 560B 原生多模态 MoE 模型 Ling-3.3-flash（官方） · X · @AntLingAGI · 12月26日 03:44 GMT+8<br><a href="https://x.com/AntLingAGI/status/2136548667024883920" rel="noopener">https://x.com/AntLingAGI/status/2136548667024883920</a></div>
+<div class="source">Ling-3.3-flash 架构细节、1M 上下文部署与模型卡基准数据（官方平台发布） · X · @ModelScope2022 · 12月25日 22:42 GMT+8<br><a href="https://x.com/ModelScope2022/status/2136472607000289625" rel="noopener">https://x.com/ModelScope2022/status/2136472607000289625</a></div>
+<div class="source">Ling-3.3-flash 登陆 DeepInfra OpenAI 兼容 API（官方） · X · @AntLingAGI · 12月26日 14:13 GMT+8<br><a href="https://x.com/AntLingAGI/status/2136706951782510762" rel="noopener">https://x.com/AntLingAGI/status/2136706951782510762</a></div>
+<div class="source">ModelScope 上线 Next Concept Prediction 架构模型家族 Sage-NCP-Preview-9B（官方平台发布） · X · @ModelScope2022 · 12月25日 14:35 GMT+8<br><a href="https://x.com/ModelScope2022/status/2136350159072330050" rel="noopener">https://x.com/ModelScope2022/status/2136350159072330050</a></div>
+<div class="source">Ling-3.3-flash-1225 vs DeepSeek-V4.1-flash-1214 水体物理与 Token 效率对比实测（一手） · X · @ItsmeAjayKV · 12月25日 22:49 GMT+8<br><a href="https://x.com/ItsmeAjayKV/status/2136474398911770891" rel="noopener">https://x.com/ItsmeAjayKV/status/2136474398911770891</a></div>
+<div class="source">Ling-3.3-flash（手动微调）vs GPT-6.2 Astra xhigh 流体粘性动画对比（一手） · X · @0x_kaero · 12月26日 02:11 GMT+8<br><a href="https://x.com/0x_kaero/status/2136525229090566148" rel="noopener">https://x.com/0x_kaero/status/2136525229090566148</a></div>
+<div class="source">Ling-3.3-flash「鹈鹕骑自行车」实测与前端能力反面观感（一手） · X · @dragono64v · 12月25日 23:06 GMT+8<br><a href="https://x.com/dragono64v/status/2136478805455970548" rel="noopener">https://x.com/dragono64v/status/2136478805455970548</a></div>
+<div class="source">Kimi K3.2 Flash 登陆 OpenRouter，1M 上下文与定价公布（官方） · X · @OpenRouter · 12月25日 22:49 GMT+8<br><a href="https://x.com/OpenRouter/status/2136474367517507698" rel="noopener">https://x.com/OpenRouter/status/2136474367517507698</a></div>
+<div class="source">Kimi K3.2 Flash 98% 缓存折价下 1,000 万 Token 编程会话成本拆解（一手） · X · @__suha__ · 12月25日 23:20 GMT+8<br><a href="https://x.com/__suha__/status/2136482272488362371" rel="noopener">https://x.com/__suha__/status/2136482272488362371</a></div>
+<div class="source">Alma 源码深度拆解：去 Electron、Go/Node 懒唤醒、四端同构状态机与 518 篇事故复盘（一手） · X · @xiaoyushui2022 · 12月25日 15:17 GMT+8<br><a href="https://x.com/xiaoyushui2022/status/2136360788453437528" rel="noopener">https://x.com/xiaoyushui2022/status/2136360788453437528</a></div>
+<div class="source">Alma 作者回应开源吹捧：对代码很不满意、部分地方写得很糟，呼吁理性看待（一手） · X · @yetone · 12月25日 23:36 GMT+8<br><a href="https://x.com/yetone/status/2136486274941014162" rel="noopener">https://x.com/yetone/status/2136486274941014162</a></div>
+<div class="source">开源自托管个人 AI 资产库 Open Agent Vault（oav）（一手） · X · @blockchain_shi · 12月26日 00:02 GMT+8<br><a href="https://x.com/blockchain_shi/status/2136492727940612218" rel="noopener">https://x.com/blockchain_shi/status/2136492727940612218</a></div>
+<div class="source">OpenRouter MCP 实测：2 条提示词、$3.76 自动横评 13 款图像/视频模型（官方） · X · @OpenRouter · 12月26日 00:51 GMT+8<br><a href="https://x.com/OpenRouter/status/2136505195354067383" rel="noopener">https://x.com/OpenRouter/status/2136505195354067383</a></div>
+<div class="source">MiniMax Code 负责人 111 题实测推翻「小脑指挥大脑」，验证「大脑指挥小脑」直省 55%–77%（官方负责人一手） · X · @Shijie_MiniMax · 12月25日 18:43 GMT+8<br><a href="https://x.com/Shijie_MiniMax/status/2136412419350024278" rel="noopener">https://x.com/Shijie_MiniMax/status/2136412419350024278</a></div>
+<div class="foot"><a href="../">往期目录</a><a href="#masthead">回到报头</a></div>
+</div>
+</body>
+</html>
