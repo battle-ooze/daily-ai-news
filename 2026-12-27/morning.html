@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日AI早报｜2026年12月27日星期日</title>
+<style>
+:root{--bg:#fbfaf6;--fg:#1a1a1a;--muted:#555;--faint:#777;--rule:#c9c4b8;--subtle:#e3dfd5;--link:#1a1a1a;}
+@media (prefers-color-scheme: dark){:root{--bg:#151515;--fg:#e8e6e1;--muted:#aaa;--faint:#8f8f8f;--rule:#3a3a3a;--subtle:#2a2a2a;--link:#e8e6e1;}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",system-ui,sans-serif;line-height:1.7;font-size:16px}
+.page{max-width:76rem;margin:0 auto;padding:1.25rem 1rem 3rem}
+.serif{font-family:"Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC","SimSun",serif}
+.rule-double{border-top:1px solid var(--fg);border-bottom:1px solid var(--fg);height:5px}
+.rule-thick{border-top:2px solid var(--fg)}
+.rule-thin{border-top:1px solid var(--rule)}
+.nameplate{font-size:clamp(2.4rem,7vw,4.2rem);font-weight:600;line-height:1.15;letter-spacing:.18em;text-align:center;padding:1.05rem .18em 0.85rem 0;margin:0}
+.dateline{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.4rem 1rem;font-size:.85rem;color:var(--muted);padding:.5rem 0}
+.motto{font-size:.85rem;color:var(--faint);text-align:center;padding:.45rem 0;letter-spacing:.08em}
+.dept{font-size:1rem;font-weight:600;letter-spacing:.18em;text-align:center;margin:1.75rem 0 1rem;padding:.45rem 0;border-top:2px solid var(--fg);border-bottom:1px solid var(--rule)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,28rem),1fr));column-gap:1.75rem;row-gap:1.25rem;align-items:start}
+article{min-width:0;padding-bottom:1rem;border-bottom:1px solid var(--subtle)}
+h3{font-size:1.2rem;line-height:1.45;font-weight:600;margin:0 0 .55rem}
+p{margin:0 0 .7rem}
+.lead p{font-size:1.02rem}
+a{color:var(--link);text-decoration:underline;overflow-wrap:anywhere}
+.source{font-size:.85rem;color:var(--muted);margin:0 0 .65rem}
+.foot{margin-top:2rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 1rem;font-size:.85rem;color:var(--muted);border-top:1px solid var(--rule);padding-top:.75rem}
+.foot a{color:var(--muted)}
+.archive{list-style:none;padding:0;margin:0}
+.archive li{padding:.8rem 0;border-bottom:1px solid var(--subtle)}
+.archive .d{font-weight:600}
+.badge{display:inline-block;border:1px solid var(--rule);border-radius:3px;padding:0 .45em;font-size:.8rem;margin:0 .4rem;color:var(--muted)}
+.archive .s{color:var(--muted);font-size:.92rem;margin-top:.2rem}
+</style>
+</head>
+<body id="top">
+<div class="page">
+<header id="masthead">
+<div class="rule-double"></div>
+<h1 class="nameplate serif">每日AI早报</h1>
+<div class="rule-thick"></div>
+<div class="dateline"><span>2026年12月27日星期日</span><span>早刊</span><span>亚洲/香港时间（GMT+8）</span></div>
+<div class="rule-thin"></div>
+<div class="motto">只收录能核对到来源的消息</div>
+<div class="rule-double"></div>
+</header>
+<h2 class="dept">今日导读</h2><div class="lead">
+<p>要闻与机制评测方面，GitHub 披露安全漏洞赏金项目 2026 年共收到超 4,100 份提交（较 2025 年翻倍以上），部分受 AI 辅助安全研究推动，官方强调工具不限但必须核验并证明真实影响；哈佛与斯坦福学者联名质疑 Anthropic「Claude Conjecture #163」生物学猜想，在社区引发对 AI 生成科学假设易而验证难的讨论。工程实测方面，GPU 实验推翻「压缩 Agent 上下文就能加速推理」的直觉——压缩破坏 KV-Cache 复用反致重算，改用 KV-Cache 感知调度器 ContextLab 后，单张 H100 上 16 个 Agent 任务从 10 分钟未完缩至 5 分 21 秒；同模型三套 Harness 横评显示，1 工具 FreeHand、4 工具 Pi Agent 与 11 工具 OMP 在首轮开销、耗时与工程自主度上呈现显著权衡。</p>
+<p>工具、开源与 Agent 工作流方面，Pydantic 发布可扩展编程 Agent「Pax 1.0」，本地工具 ctxflame 与 skill-audit 分别瞄准开场上下文膨胀与 SKILL.md/MCP 静态防投毒；从零编写的 26 MB 无头浏览器 Blood Browser（MIT）开源并在 11 款自动化工具横评中居首，原生 Tauri v2 桌面端 VOOL Goblin v1.0.4 登陆 Windows（安装包 23.5 MiB）。工作流与架构层面，企业平台工程正用内部 MCP 封装 SaaS API 削减低频 UI 席位；Vercel CEO Guillermo Rauch 提醒「AI 生成演示容易、生产签收极难」，开源作者 Mario Zechner 则分享了用 pi roam 在 codemode 下跑通小时级抓取、分类、翻译与每日播报的实战案例。</p>
+</div>
+<h2 class="dept">AI 要闻</h2><div class="cols">
+<article>
+<h3 class="serif">GitHub 安全漏洞赏金项目 12 周年复盘：2026 年提交超 4,100 份翻倍以上，AI 辅助研究成推手</h3>
+<p>GitHub 官方于 12 月 27 日发布安全漏洞赏金项目 12 周年年度回顾：2026 年研究者共提交超过 4,100 份漏洞报告，较 2025 年全年翻倍以上，官方明确指出其中一部分增长由 AI 辅助安全研究推动；全年累计发放赏金 967,280 美元。来源性质：官方。</p>
+<p>面对 AI 工具带来的提交量激增，GitHub 给研究者的建议非常克制：可以使用任何有帮助的工具，但必须独立验证发现并证明真实安全影响；同时 GitHub 重组了赏金项目，更加聚焦核心 VIP 研究者。这一变化也反映出 AI 普及后，安全响应团队的核心压力正从「发现线索」转向「过滤低质噪音与验证真实危害」。原帖见 <a href="https://x.com/github/status/2136927535631900793" rel="noopener">@github 原帖</a>。</p>
+</article>
+<article>
+<h3 class="serif">哈佛与斯坦福学者联名质疑 Anthropic「Claude Conjecture #163」：AI 科学假设生成快但生物学推理存硬伤</h3>
+<p>针对 Anthropic 此前放出约 270 条 AI 生成生物学假设（Claude Conjectures）并配套科研验证资助的举措，研究者 @abe_hou 联合 @mushrooo00m 与 @haoxuan_tang7 发布中英双语技术复核，明确对第 163 号猜想表示怀疑。该复核于 12 月 26 日在英文社区引发广泛讨论。来源性质：一手。</p>
+<p>作者团队从多个生物学视角指出，Claude 对大肠杆菌酶 YgiC 能完成的功能过于激进，并在拆解过程中观察到模型在生物学知识、空间定位与类比推理上的系统性问题，进而提出需要重新思考如何为生物学场景扩展模型推理能力。这一案例也为「AI 科研自动化」敲响工程警钟：生成海量看似合理的假设成本已大幅下降，但专业领域的事实验证与纠错仍是难以跳过的瓶颈。原帖见 <a href="https://x.com/abe_hou/status/2135411133960106050" rel="noopener">@abe_hou 原帖</a>。</p>
+</article>
+</div>
+<h2 class="dept">新模型与独立评测</h2><div class="cols">
+<article>
+<h3 class="serif">反常识 GPU 实测：压缩 Agent 上下文反而拖慢推理，KV-Cache 感知调度在单张 H100 上提速近倍</h3>
+<p>开发者 @devps03 于 12 月 27 日复盘了一项推翻直觉的失败实验：项目最初假设「压缩 AI Agent 的上下文即可让推理更快」，但实际 GPU 基准测试结果恰恰相反——上下文压缩破坏了前缀 KV-Cache 复用，反而导致模型反复重算，拉低整体吞吐。来源性质：一手。</p>
+<p>这次踩坑促使作者转向多 Agent 并发争抢同一张 GPU 显存的调度问题，最终做出不改动推理引擎、模型权重与提示词的 KV-Cache 感知调度器 ContextLab。作者公布的实测显示：在单张 H100 上并发运行 16 个上下文持续增长的 Agent 处理相同负载，默认 vLLM 跑到 10 分钟截断时仅完成约 75%，而 ContextLab 在 5 分 21 秒内跑完全部任务。对多 Agent 推理基础设施而言，保护缓存局部性往往比盲目裁剪上下文更有效。原帖见 <a href="https://x.com/devps03/status/2136887196888244279" rel="noopener">@devps03 复盘帖</a> 与 <a href="https://x.com/devps03/status/2134627660584407427" rel="noopener">@devps03 实测原帖</a>。</p>
+</article>
+<article>
+<h3 class="serif">同模型跨 Harness 实测：FreeHand（1 工具）vs Pi Agent（4 工具）vs OMP（11 工具）工程行为分化显著</h3>
+<p>开发者 @analogalok 于 12 月 27 日发布了一组控制变量实测：把同一模型（DeepSeek-V4.1-Flash, high）与同一条 3D 轨道场景提示词分别放进 3 套编程 Agent 框架中运行（全程开启视觉、零手工改 HTML、零 JS 报错），观察工具数量如何改变模型的工程行为。来源性质：一手。</p>
+<p>实测数据呈现清晰权衡：仅提供 1 个 bash 工具的 Microsoft FreeHand 首轮提示词开销仅 857 Token，共跑 147 轮、284.6K Token、耗时 71.5 分钟，不满足于程序化贴图而自主编写 `tools/build.py` 烘焙 4K WebP 贴图并内联成 1.68 MB 单文件 HTML；4 工具（read/edit/write/bash）的 Pi Agent 首轮 1,565 Token，跑 158 轮、258.1K Token、耗时 47.7 分钟，在上下文中保留多达 57 张截图做精细视觉迭代；11 工具的 Oh My Pi（OMP）首轮开销高达 9,564 Token（FreeHand 的 11 倍），但仅用 117 轮、31.7 分钟最快完工并交付多视角相机控制。结论直指选型核心：相同模型权重配不同 Harness，会表现出截然不同的工程师风格——极简工具更慢但更有创造力，中等工具适合视觉紧循环，重型框架牺牲首轮开销换取交付速度。原帖见 <a href="https://x.com/analogalok/status/2136865583962738778" rel="noopener">@analogalok 原帖</a>。</p>
+</article>
+</div>
+<h2 class="dept">编程助手工具与额度</h2><div class="cols">
+<article>
+<h3 class="serif">Pydantic 正式发布可扩展编程 Agent「Pax 1.0」：支持自写斜杠命令与接续 Claude Code 会话</h3>
+<p>Pydantic 官方于 12 月 26 日发布编程 Agent「Pax 1.0」，开发者可通过 `uvx pydantic-ai-pax` 直接启动。产品定位为「可按需扩展的编程 Agent」，强调把工作流定制权交还给开发者。来源性质：官方。</p>
+<p>官方列出的四项核心能力均瞄准一线日常研发痛点：向它口头提出需求即可自动生成新的斜杠命令；支持在内部运行开发者自建的 Pydantic AI Agent；可直接接续已有的 Claude Code 会话；支持在代码 diff 上逐行留下评审批注。这种「可组合 + 跨会话衔接」的形态，正成为新一代编程 Agent 与原有终端工具共存的常见方向。原帖见 <a href="https://x.com/pydantic/status/2136809309384093931" rel="noopener">@pydantic 原帖</a>。</p>
+</article>
+<article>
+<h3 class="serif">本地零依赖 CLI「ctxflame」开源：诊断编程 Agent 开场先烧 3.5 万 Token 的上下文黑盒</h3>
+<p>针对多款主流编程 Agent 在用户还没输入第一句话前就已消耗数万 Token 系统提示词、规则与 MCP 工具定义的问题，开发者 @HarrjinderSi 于 12 月 26 日以 MIT 协议开源零依赖本地 CLI 工具 `ctxflame`，适配 Claude Code、Cursor、Codex 与 MCP。来源性质：一手。</p>
+<p>工具 100% 本地运行，内置上下文火焰图（定位 Token 占用大户）、18 条安全规则 X 光检查、一键上下文瘦身以及死循环回放排查。随着各工具叠加的规则文件与外部插件越来越多，把上下文当成性能分析对象来做「火焰图剖析」，正成为控制成本与提升命中率的实用工程手段。原帖见 <a href="https://x.com/HarrjinderSi/status/2136759846993289293" rel="noopener">@HarrjinderSi 原帖</a>。</p>
+</article>
+</div>
+<h2 class="dept">前端与开源</h2><div class="cols">
+<article>
+<h3 class="serif">从零手搓的无 Chromium 浏览器「Blood Browser」MIT 开源：26 MB 体积，11 款自动化工具横评居首</h3>
+<p>开发者 @mynameisyahia 于 12 月 26 日以 MIT 协议开源从零构建的无头浏览器 Blood Browser：二进制体积仅 26 MB、完全不含 Chromium、内置自研 JavaScript 引擎、支持截图，并兼容 Playwright、Puppeteer 与 Selenium。作者公布的对比数据显示，相较轻量级 Headless Chromium，其在轻页面抓取场景下提速约 4 倍、内存降低 97%、CPU 时间降低 94%。随后他在公开成本拆解中解释为何愿意免费开源浏览器内核：以每天抓取 1 万个 SaaS 价格页（月均 30 万次）为例，自建 VM 加住宅代理在硬场景下月成本可达 2,150 美元（还不算维护与重试工程），真正难做的是规模化代理与稳定抓取基础设施，而非浏览器本身。来源性质：一手。</p>
+<p>开源次日即出现多方独立验证：开发者 @athrix_codes 发布涵盖抓取、JS、交互、截图、吞吐与内存维度的 11 款浏览器与自动化工具开源基准测试，Blood Browser 以 95.1 分居首，领先 Obscura（87.9）、Lightpanda（79.7）、Chromium（73.0）、Puppeteer（71.7）与 agent-browser（71.6）；另有团队 @lukas_undefined 实测配合 Bloodplay 运行自家 ERP 全量 E2E 测试，耗时从 20 分钟降至 16 分钟且资源消耗减半。对于高频网页操作型 Agent 而言，轻量非 Chromium 引擎正成为降低容器与内存开销的新选项。原帖见 <a href="https://x.com/mynameisyahia/status/2136600291478798415" rel="noopener">@mynameisyahia 开源原帖</a>、<a href="https://x.com/mynameisyahia/status/2136854039023305133" rel="noopener">@mynameisyahia 成本拆解</a>、<a href="https://x.com/athrix_codes/status/2136812199146647675" rel="noopener">@athrix_codes 基准原帖</a> 与 <a href="https://x.com/lukas_undefined/status/2136948109590634700" rel="noopener">@lukas_undefined 实测原帖</a>。</p>
+</article>
+<article>
+<h3 class="serif">原生 Tauri v2 桌面端 AI 客户端 VOOL Goblin v1.0.4 登陆 Windows：23.5 MiB 安装包告别 Electron 臃肿</h3>
+<p>@Parad0x_Labs 于 12 月 26 日发布开源（Apache-2.0）桌面端 AI 客户端 VOOL Goblin v1.0.4，正式补齐 Windows 10/11（x64）原生支持，与 macOS、Linux 同步。该项目放弃动辄 500 MB 的 Electron 封装及 Python/Node 运行环境要求，原生 Tauri v2 安装包仅 23.5 MiB，空闲内存约 115 MiB，零运行时 npm 依赖。来源性质：一手。</p>
+<p>新版本在桌面端工程细节上颇具参考价值：集成 Windows Credential Manager（DPAPI）密钥保险库并确保密钥绝不进入 LLM 上下文；内置 `&lt;80 ms` 离线 NVIDIA CUDA 显存顾问以自动匹配本地 Ollama/LM Studio/llama-server 模型规格；提供 21 族 KV Prompt 缓存引擎（本地 llama-server 命中率达 97.4%）；界面侧把多工具长回合的连续思考步骤折叠为单行栏，并将 Windows PowerShell 工具冷启动压到 0.5 秒以内（跳过沉重的第三方云模块扫描）。原帖见 <a href="https://x.com/Parad0x_Labs/status/2136577331984576579" rel="noopener">@Parad0x_Labs 原帖</a>。</p>
+</article>
+</div>
+<h2 class="dept">本地 skills/MCP</h2><div class="cols">
+<article>
+<h3 class="serif">静态扫描器「skill-audit」（MIT）开源：18 ms 拦截恶意 SKILL.md 与 MCP 配置投毒</h3>
+<p>随着开发者越来越频繁地从社区直接安装第三方 `SKILL.md` 与 MCP 服务，提示词注入与凭据窃取正成为新的本地供应链风险。开发者 @0xGently 于 12 月 26 日以 MIT 协议开源静态 CLI 扫描器 `skill-audit`，可在不执行任何一行代码的前提下，于 18 ms 内完成对本地技能目录、MCP 配置文件或 GitHub 链接的安全检查。来源性质：一手。</p>
+<p>该工具开箱支持四类检测：不可见 Unicode（如 `U+200B`）、BiDi 双向文本覆盖与隐藏 HTML 提示词注入；试图读取 `.env`、`~/.ssh`、`~/.aws` 或私钥文件的行为；`curl | sh` 与未锁定版本的 `npx` MCP 启动陷阱；并输出清晰的 `SAFE / SUSPICIOUS / DANGER` 分级结论及可接入 CI 的 JSON 报告。原帖见 <a href="https://x.com/0xGently/status/2136828424824013254" rel="noopener">@0xGently 原帖</a>。</p>
+</article>
+<article>
+<h3 class="serif">企业 SaaS「无头化 MCP」趋势拆解：用内部 MCP 封装现有 API，续约反削 80% 低频席位</h3>
+<p>观察者 @mardehaym 于 12 月 27 日用一笔典型的《财富》500 强 CRM/ITSM 续约账本，拆解了 MCP 接入如何改写企业软件的席位经济：假设客户原有 1 万个授权席位（年费 800 万美元），厂商在 UI 里加了一个聊天侧边栏 AI Copilot 并加价每人每月 30 美元，账面上想增收 360 万美元。来源性质：一手。</p>
+<p>但买方平台工程团队早已在自有 AWS Bedrock 或 Azure OpenAI 租户跑通前沿模型，席位审计发现其中 8,000 名员工每天只登录两次查字段、点审批或改工单状态，根本不需要复杂前端界面。于是团队直接把该 SaaS 的 REST API 与 Webhook 封装成内部 MCP Tool Server，通过 Entra ID 或 Okta 实施细粒度 RBAC，让员工在 Slack、Teams 或邮件中触发操作——续约时果断放弃 360 万美元的 Copilot 附加包，将席位砍到 1,500 个管理员账户，其余 8,500 条工作流全部无头化走 API。这意味着当 Agent 把「数据存储」与「前端 UI」剥离后，传统按人头收席位税的模式正面临直接冲击。原帖见 <a href="https://x.com/mardehaym/status/2136873678617137510" rel="noopener">@mardehaym 原帖</a>。</p>
+</article>
+</div>
+<h2 class="dept">Agent 工作流</h2><div class="cols">
+<article>
+<h3 class="serif">Vercel CEO 提醒「AI 造奇迹容易、生产签收极难」：最小 CLI 也背负庞大安全与正确性表面</h3>
+<p>Vercel CEO Guillermo Rauch（@rauchg）于 12 月 27 日发文泼了一盆务实的冷水：未来大多数人都能用 AI 做出令人惊叹的「奇迹作品」，然后很快忘记并感到厌倦；但没人宣传的真相是，把软件真正「签收上线（sign off）」、交付生产并持续打磨维护，依然极其困难。来源性质：一手。</p>
+<p>他指出，哪怕是一个看起来最无害、最迷你的 CLI 工具，也拥有极其庞大的安全与正确性表面——每一次发版或替换依赖都像打开一个小潘多拉魔盒，涉及供应链安全、发布生命周期、持续演变的安全威胁，以及清晰定义系统不变量并加以证明。对研发团队而言，真正的超额收益并不在「十分钟跑出 Demo」，而在把其中一个 AI 产物一路扛进生产并长期守住工程质量。原帖见 <a href="https://x.com/rauchg/status/2136922186317496670" rel="noopener">@rauchg 原帖</a>。</p>
+</article>
+<article>
+<h3 class="serif">实战案例：用 pi roam + codemode 搭出「小时级抓取 + 分类 + 子 Agent 翻译 + 每日播报」全自动看板</h3>
+<p>开源作者 Mario Zechner（@badlogicgames）于 12 月 27 日分享了一个非常落地的个人自动化工作流：他用一个 `pi roam` 会话接入 Discord 插件、X API Key 以及 HN/Reddit 抓取脚本，让 Agent 自己配好两条定时任务，搭出了实时追踪社区动态的在线看板。来源性质：一手。</p>
+<p>整个流水线的分工清晰地体现了「确定性代码 + 模型判断 + 一次性子 Agent」的混合编排思路：第一条任务每小时触发，先用确定性代码拉取增量数据，再交给 `clef` 分类，随后派发一次性子 Agent 将内容翻译为英文，最后合并数据并发布更新（全程运行在 codemode）；第二条任务则每天上午 9 点汇总过去 24 小时的新进展并推送到 Discord。这种把高频数据搬运留给确定性代码、只在分类与翻译环节调用模型与子 Agent 的模式，兼顾了稳定性与 Token 成本。原帖见 <a href="https://x.com/badlogicgames/status/2136911579555807479" rel="noopener">@badlogicgames 原帖</a>。</p>
+</article>
+</div>
+<h2 class="dept">主要来源</h2>
+<div class="source">GitHub：安全漏洞赏金项目 12 周年年度回顾，2026 年提交超 4,100 份翻倍以上（官方） · X · @github · 12月27日 04:50 GMT+8<br><a href="https://x.com/github/status/2136927535631900793" rel="noopener">https://x.com/github/status/2136927535631900793</a></div>
+<div class="source">Abe Hou 等：联名质疑 Anthropic「Claude Conjecture #163」生物学猜想（一手） · X · @abe_hou · 12月23日 00:24 GMT+8<br><a href="https://x.com/abe_hou/status/2135411133960106050" rel="noopener">https://x.com/abe_hou/status/2135411133960106050</a></div>
+<div class="source">Dev Pratap Singh：上下文压缩破坏 KV-Cache 复用导致推理变慢及 ContextLab 调度器复盘（一手） · X · @devps03 · 12月27日 02:09 GMT+8<br><a href="https://x.com/devps03/status/2136887196888244279" rel="noopener">https://x.com/devps03/status/2136887196888244279</a></div>
+<div class="source">Dev Pratap Singh：ContextLab 单张 H100 运行 16 个 Agent 对比默认 vLLM 实测（一手） · X · @devps03 · 12月20日 20:31 GMT+8<br><a href="https://x.com/devps03/status/2134627660584407427" rel="noopener">https://x.com/devps03/status/2134627660584407427</a></div>
+<div class="source">Alok：同模型 DeepSeek-V4.1-Flash 对比 Microsoft FreeHand、Pi Agent 与 OMP 实测（一手） · X · @analogalok · 12月27日 00:43 GMT+8<br><a href="https://x.com/analogalok/status/2136865583962738778" rel="noopener">https://x.com/analogalok/status/2136865583962738778</a></div>
+<div class="source">Pydantic：发布可扩展编程 Agent「Pax 1.0」（官方） · X · @pydantic · 12月26日 21:00 GMT+8<br><a href="https://x.com/pydantic/status/2136809309384093931" rel="noopener">https://x.com/pydantic/status/2136809309384093931</a></div>
+<div class="source">Harrjinder：MIT 开源零依赖上下文火焰图与安全检查 CLI「ctxflame」（一手） · X · @HarrjinderSi · 12月26日 17:43 GMT+8<br><a href="https://x.com/HarrjinderSi/status/2136759846993289293" rel="noopener">https://x.com/HarrjinderSi/status/2136759846993289293</a></div>
+<div class="source">Yahia：从零构建并 MIT 开源 26 MB 无 Chromium 浏览器 Blood Browser（一手） · X · @mynameisyahia · 12月26日 07:09 GMT+8<br><a href="https://x.com/mynameisyahia/status/2136600291478798415" rel="noopener">https://x.com/mynameisyahia/status/2136600291478798415</a></div>
+<div class="source">Yahia：公开 30 万次/月抓取成本账本，解释为何开源 Blood Browser（一手） · X · @mynameisyahia · 12月26日 23:57 GMT+8<br><a href="https://x.com/mynameisyahia/status/2136854039023305133" rel="noopener">https://x.com/mynameisyahia/status/2136854039023305133</a></div>
+<div class="source">Athrix：11 款浏览器与自动化工具开源基准横评，Blood Browser 居首（一手） · X · @athrix_codes · 12月26日 21:11 GMT+8<br><a href="https://x.com/athrix_codes/status/2136812199146647675" rel="noopener">https://x.com/athrix_codes/status/2136812199146647675</a></div>
+<div class="source">Lukas：Bloodplay + Blood Browser 实测将 ERP E2E 测试从 20 分钟压至 16 分钟（一手） · X · @lukas_undefined · 12月27日 06:11 GMT+8<br><a href="https://x.com/lukas_undefined/status/2136948109590634700" rel="noopener">https://x.com/lukas_undefined/status/2136948109590634700</a></div>
+<div class="source">Parad0x Labs：原生 Tauri v2 桌面端 AI 客户端 VOOL Goblin v1.0.4 登陆 Windows（一手） · X · @Parad0x_Labs · 12月26日 05:38 GMT+8<br><a href="https://x.com/Parad0x_Labs/status/2136577331984576579" rel="noopener">https://x.com/Parad0x_Labs/status/2136577331984576579</a></div>
+<div class="source">0xGently：MIT 开源 18 ms 静态扫描器 skill-audit，防范 SKILL.md 与 MCP 投毒（一手） · X · @0xGently · 12月26日 22:16 GMT+8<br><a href="https://x.com/0xGently/status/2136828424824013254" rel="noopener">https://x.com/0xGently/status/2136828424824013254</a></div>
+<div class="source">mardehaym：拆解企业用内部 MCP 封装 SaaS API 削减 80% 低频席位的续约逻辑（一手） · X · @mardehaym · 12月27日 01:16 GMT+8<br><a href="https://x.com/mardehaym/status/2136873678617137510" rel="noopener">https://x.com/mardehaym/status/2136873678617137510</a></div>
+<div class="source">Guillermo Rauch：AI 生成演示容易，软件生产签收与安全维护仍极其困难（一手） · X · @rauchg · 12月27日 04:28 GMT+8<br><a href="https://x.com/rauchg/status/2136922186317496670" rel="noopener">https://x.com/rauchg/status/2136922186317496670</a></div>
+<div class="source">Mario Zechner：用 pi roam 在 codemode 下搭建小时级抓取、分类、翻译与每日播报看板（一手） · X · @badlogicgames · 12月27日 03:46 GMT+8<br><a href="https://x.com/badlogicgames/status/2136911579555807479" rel="noopener">https://x.com/badlogicgames/status/2136911579555807479</a></div>
+<div class="foot"><a href="../">往期目录</a><a href="#masthead">回到报头</a></div>
+</div>
+</body>
+</html>
