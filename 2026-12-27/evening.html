@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日AI晚报｜2026年12月27日星期日</title>
+<style>
+:root{--bg:#fbfaf6;--fg:#1a1a1a;--muted:#555;--faint:#777;--rule:#c9c4b8;--subtle:#e3dfd5;--link:#1a1a1a;}
+@media (prefers-color-scheme: dark){:root{--bg:#151515;--fg:#e8e6e1;--muted:#aaa;--faint:#8f8f8f;--rule:#3a3a3a;--subtle:#2a2a2a;--link:#e8e6e1;}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",system-ui,sans-serif;line-height:1.7;font-size:16px}
+.page{max-width:76rem;margin:0 auto;padding:1.25rem 1rem 3rem}
+.serif{font-family:"Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC","SimSun",serif}
+.rule-double{border-top:1px solid var(--fg);border-bottom:1px solid var(--fg);height:5px}
+.rule-thick{border-top:2px solid var(--fg)}
+.rule-thin{border-top:1px solid var(--rule)}
+.nameplate{font-size:clamp(2.4rem,7vw,4.2rem);font-weight:600;line-height:1.15;letter-spacing:.18em;text-align:center;padding:1.05rem .18em 0.85rem 0;margin:0}
+.dateline{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.4rem 1rem;font-size:.85rem;color:var(--muted);padding:.5rem 0}
+.motto{font-size:.85rem;color:var(--faint);text-align:center;padding:.45rem 0;letter-spacing:.08em}
+.dept{font-size:1rem;font-weight:600;letter-spacing:.18em;text-align:center;margin:1.75rem 0 1rem;padding:.45rem 0;border-top:2px solid var(--fg);border-bottom:1px solid var(--rule)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,28rem),1fr));column-gap:1.75rem;row-gap:1.25rem;align-items:start}
+article{min-width:0;padding-bottom:1rem;border-bottom:1px solid var(--subtle)}
+h3{font-size:1.2rem;line-height:1.45;font-weight:600;margin:0 0 .55rem}
+p{margin:0 0 .7rem}
+.lead p{font-size:1.02rem}
+a{color:var(--link);text-decoration:underline;overflow-wrap:anywhere}
+.source{font-size:.85rem;color:var(--muted);margin:0 0 .65rem}
+.foot{margin-top:2rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 1rem;font-size:.85rem;color:var(--muted);border-top:1px solid var(--rule);padding-top:.75rem}
+.foot a{color:var(--muted)}
+.archive{list-style:none;padding:0;margin:0}
+.archive li{padding:.8rem 0;border-bottom:1px solid var(--subtle)}
+.archive .d{font-weight:600}
+.badge{display:inline-block;border:1px solid var(--rule);border-radius:3px;padding:0 .45em;font-size:.8rem;margin:0 .4rem;color:var(--muted)}
+.archive .s{color:var(--muted);font-size:.92rem;margin-top:.2rem}
+</style>
+</head>
+<body id="top">
+<div class="page">
+<header id="masthead">
+<div class="rule-double"></div>
+<h1 class="nameplate serif">每日AI晚报</h1>
+<div class="rule-thick"></div>
+<div class="dateline"><span>2026年12月27日星期日</span><span>晚刊</span><span>亚洲/香港时间（GMT+8）</span></div>
+<div class="rule-thin"></div>
+<div class="motto">只收录能核对到来源的消息</div>
+<div class="rule-double"></div>
+</header>
+<h2 class="dept">今日导读</h2><div class="lead">
+<p>本期晚报全部取材自 X 平台第一手原帖。Agent 机制方面，MiniMax Code 负责人说明常驻管家 Bunny 不再等上下文塞满 95% 才压缩：那时模型注意力最涣散，单次压缩会丢掉 83% 的红线禁令，界面还会卡几十秒。压缩线提前到 60% 后，长对话得分没有下降，总成本净省 23%；内部在 M4 上把 50% 到 95% 都比过，60% 是成本和效果较合适的位置。</p>
+<p>Browser Use 方面，MiniMax Code 公开表示 Real-Time BU 目前没有做到 SkyDive 那种模型层 WebRTC 实时音视频流和全双工交互，现阶段是基于 M4 与 ds-flash-1214、用语音识别加周期停顿检测做出的近实时浏览器控制。模型评测方面，上海交大研究者把黎曼猜想相关 Lean 证明库整理成 Riemann-8K，共 8,058 条经验证的证明样本，微调后三个模型在四个数学基准上的平均 pass@1 都超过原来的两倍。</p>
+<p>工具与工作流方面，开发者记录了用 ego lite 导入 Chrome 登录态、在后台 Space 处理邮件下载和草稿上传，并提醒 Codex 里要写成 $ego-browser，避免误触桌面点击；另一则实战把白天的交互排错和夜里的 SSH MCP 巡检分开，并列出 npx 路径、确认提示和长训练超时等坑。工作流上，「shift left」被具体化为：改掉当前错误之后，再补一道能更早发现同类错误的检查，并故意撤掉修复，确认这道检查真的会失败。</p>
+</div>
+<h2 class="dept">AI 要闻</h2><div class="cols">
+<article>
+<h3 class="serif">MiniMax Code 说明 Real-Time Browser Use 仍是近实时级联方案，与 SkyDive 的模型层实时流差距很大</h3>
+<p>MiniMax Code 的 <a href="https://x.com/Ronny_MiniMax/status/2136849610161508575" rel="noopener">@Ronny_MiniMax</a> 在 12 月 26 日表示，团队近一两周在跟进 SkyDive 的进展和技术方案，预研跑通后，Real-Time BU（Browser Use）即将登陆 MiniMax Code 浏览器插件，目标是用一句话语音指令，在网页上画图、填表、搭问卷，并按实时原速完成。来源性质：官方一手。</p>
+<p>随后他补充了能力边界：当前基于 M4 和 ds-flash-1214，先改善浏览器控制体验，Computer Use 版本也在路上；用语音识别加周期停顿检测，可以做出近实时音频流的体验，但会有一些损失。12 月 27 日他再次说明，目前没有从模型层面做 SkyDive 的 WebRTC 实时视频音频流，也没有做到全双工交互，距离仍然很大，需要等模型范式升级；现阶段是在已有的 Browser Use 和 Computer Use 场景里做渐进改进。他还指出，稳定提供 1000+ TPS 推理，并在服务侧压缩和预填充图片、做全双工流式输出，是主要差距，目前只能做级联方案（见 <a href="https://x.com/Ronny_MiniMax/status/2136850275789078636" rel="noopener">能力边界说明</a>、<a href="https://x.com/Ronny_MiniMax/status/2136851478568697971" rel="noopener">语音链路说明</a>、<a href="https://x.com/Ronny_MiniMax/status/2137022834291691703" rel="noopener">12 月 27 日补充</a> 与 <a href="https://x.com/Ronny_MiniMax/status/2136992979122589734" rel="noopener">推理与流式差距</a>）。</p>
+</article>
+</div>
+<h2 class="dept">新模型与独立评测</h2><div class="cols">
+<article>
+<h3 class="serif">上海交大研究者发布 Riemann-8K：从 Lean 证明库整理 8,058 条验证样本，三个模型平均 pass@1 均翻倍以上</h3>
+<p>上海交通大学计算机方向博士生 <a href="https://x.com/waltonfuture/status/2135448124675985682" rel="noopener">@waltonfuture</a> 发帖介绍 Riemann-8K：团队把黎曼猜想相关的 Lean 证明库整理成 8,058 条经过验证的证明样本，用来做监督微调。作者写道，微调之后，三个模型在四个数学基准上的平均 pass@1 都超过原来的两倍。来源性质：作者一手。</p>
+<p>这条结果讨论的是公开证明材料能否变成高质量微调数据，而不是线上模型已经替换。作者给出的可核对结论止于样本量、三个模型和四个基准上的平均 pass@1 变化；中文社区随后流传的分项分数口径并不完全一致，引用时应以作者原帖和论文为准。</p>
+</article>
+</div>
+<h2 class="dept">前端与开源</h2><div class="cols">
+<article>
+<h3 class="serif">ego lite 使用记录：先用 Computer Use 下载邮件附件耗时很长，改到后台浏览器后明显加快，并留下调用名和账号隔离的坑</h3>
+<p>开发者 <a href="https://x.com/AdrianPunk115/status/2136612970138681525" rel="noopener">@AdrianPunk115</a> 记录了一次具体用法：让 Codex 自己读邮件并下载讲课视频。一开始做成了 Computer Use，下载耗时很长；发现后改用 ego lite，他写道效率明显加快。12 月 27 日他又写到，长文写完后用技能生成封面，再用 ego lite 分别上传到 X 草稿箱和微信草稿箱。来源性质：使用者一手。</p>
+<p>他在 12 月 25 日总结了四类用法和避坑线：一个账号开一个 Profile（约 600MB 内存），Agent 在后台独立 Space 运行，单个 Space 最多 8 个窗口，前台可以继续干活；可以把一次手动操作录屏，再拆成可复用技能；API 先筛异常，卡住的后台网页任务再交给 ego lite 登录处理。避坑方面，Codex 里要点名 $ego-browser，避免误触桌面操控；遇到 WebGL 网站要靠截图核对；敏感账号和付款页不要交给它；并关掉默认数据遥测（见 <a href="https://x.com/AdrianPunk115/status/2136443090466709614" rel="noopener">四招与避坑</a> 与 <a href="https://x.com/AdrianPunk115/status/2136975356775334301" rel="noopener">草稿箱用法</a>）。</p>
+</article>
+</div>
+<h2 class="dept">本地 skills/MCP</h2><div class="cols">
+<article>
+<h3 class="serif">本地 SSH MCP 实战：白天交互排错、夜里巡检训练，并列出 npx 路径、确认提示和长任务超时等坑</h3>
+<p>开发者 <a href="https://x.com/kaihuCalcium/status/2137127258166812707" rel="noopener">@kaihuCalcium</a> 分享了一套科研算力分工：白天用 Antigravity 连服务器，精细写代码、调实验、交互式排错；晚上切到 Gemini 桌面端的 Task 模式，接上本地 SSH MCP，在对话里用 @ssh server 点名调用，夜里查显存、拉起训练、做算力巡检。来源性质：一手实践。</p>
+<p>他对比本地自定义 MCP 和 Computer Use，认为前者走纯文本 STDIO，不必每一步传高分辨率截图；直接执行命令并拿回 stdout、stderr 和退出码，不会点错终端窗口；默认沙盒对 ~/.ssh 只开放只读，密钥留在本机。验收不能只看配置保存成功：先列出 ~/.ssh/config 里的主机，再对目标机器执行 hostname，退出码为 0 且拿到远程标准输出，才算接通。</p>
+<p>容易卡住的地方包括：桌面端后台用 /bin/sh -c 启动，不加载 ~/.zshrc，直接写 npx 会报 command not found，要填 which npx 查出的完整路径；命令要加 -y，否则确认提示或输密码会卡死超时；长训练不要同步跑，应用 nohup 或 tmux 放到后台，再间歇查看日志和显存。</p>
+</article>
+<article>
+<h3 class="serif">编程助手的常驻 MCP 瘦身：低频工具先关掉，能用标准 CLI 完成的少套一层，操作手册放到 skills 里按需加载</h3>
+<p>开发者 <a href="https://x.com/KevinHan62008/status/2136796064221208817" rel="noopener">@KevinHan62008</a> 提醒，不要给 AI 编程助手挂一堆 MCP。常驻服务每一轮都会塞进冗长的 schema，还没开始干活就先消耗额度，也会稀释注意力。来源性质：一手经验。</p>
+<p>他给出的自查顺序是：先翻配置，把低频工具全部关掉；标准 CLI 加 jq 能搞定的，少套一层 MCP；操作手册放到 skills 目录，用到时再按需加载。</p>
+</article>
+</div>
+<h2 class="dept">Agent 工作流</h2><div class="cols">
+<article>
+<h3 class="serif">MiniMax Code 负责人：等上下文到 95% 再压缩会丢掉 83% 的红线禁令，提前到 60% 后长对话得分未降、总成本净省 23%</h3>
+<p>MiniMax Code 负责人 <a href="https://x.com/Shijie_MiniMax/status/2137035510568923366" rel="noopener">@Shijie_MiniMax</a> 复盘了常驻管家 Bunny 的上下文压缩。他写道，等上下文塞满 95% 才触发自动压缩，是小窗口、单任务时代留下的默认习惯；那时模型注意力最涣散，再让它给自己写纯文本摘要，单次压缩会丢掉 83% 的红线禁令，界面还要卡死几十秒。来源性质：官方负责人一手。</p>
+<p>Bunny 删掉了「新建对话」按钮，把压缩线提前到 60%。他给出的结果是：长对话得分一分没掉，总成本反而净省 23%。帖中还提出三个工程问题：一条永不新建的对话如何靠后台异步换段做到 0 秒卡顿；怎样把规矩和待答问题移出散文摘要；以及「压完能翻回原话」为何能把得分从 0.47 拉到 0.65。回复里他补充，内部在 M4 上从 50% 到 95% 都做过对比，目前 60% 是成本和效果比较好的曲线；执行过程会像日志一样追加进上下文，并维持动态窗口，内容冲突时以最新的为准。信息召回有两条路：压缩时召回，以及新一轮用户提问时由模型判断是否召回（见 <a href="https://x.com/Shijie_MiniMax/status/2137036892495581312" rel="noopener">60% 阈值说明</a>、<a href="https://x.com/Shijie_MiniMax/status/2137086758496121119" rel="noopener">追加式日志</a> 与 <a href="https://x.com/Shijie_MiniMax/status/2137086271029944412" rel="noopener">召回路径</a>）。</p>
+</article>
+<article>
+<h3 class="serif">纠正智能体时要求它「shift left」：不只修这一次，还要补一道更早发现同类错误的检查，并亲眼看它失败一次</h3>
+<p>工程师 <a href="https://x.com/poteto/status/2134680206749352047" rel="noopener">@poteto</a> 在 12 月 20 日写道：每当你发现自己在纠正智能体时，就告诉它 “shift left”。来源性质：一手。</p>
+<p><a href="https://x.com/addyosmani/status/2137071457217786299" rel="noopener">@addyosmani</a> 在 12 月 27 日把这句话展开成可执行步骤。shift left 指把检查尽量提前到错误最早可能被抓住的环节：先修好当前错误，再修让错误漏过去的流程。他举的例子是，智能体给系统加接口时忘了权限检查，评审时补上了，但下周换一个接口仍可能再犯。更好的做法是让它写一个测试，任何缺少权限检查的接口都会失败，并放进 CI；类型或 lint 规则如果做得到，比测试更早，因为智能体一跑类型检查或 lint 就会发现。写进说明文件的一句话只是请求，失败的构建才是检查。并发问题还可以再提前，在写代码之前用 TLA+ 检查设计。</p>
+<p>他给出的提示词是：修好这个问题并 shift left。什么检查本可以在我发现之前抓住它？把那道检查加上，并让我看到：如果没有你刚才的修复，它会失败。最后一步不能省，因为一道检查只有在你见过它失败之后，才能确认它真的在查。</p>
+</article>
+</div>
+<h2 class="dept">主要来源</h2>
+<div class="source">MiniMax Code：Real-Time BU 即将登陆浏览器插件（官方一手） · X · @Ronny_MiniMax · 12月26日 23:40 GMT+8<br><a href="https://x.com/Ronny_MiniMax/status/2136849610161508575" rel="noopener">https://x.com/Ronny_MiniMax/status/2136849610161508575</a></div>
+<div class="source">MiniMax Code：说明与 SkyDive 的模型层实时流和全双工仍有很大差距（官方一手） · X · @Ronny_MiniMax · 12月27日 11:08 GMT+8<br><a href="https://x.com/Ronny_MiniMax/status/2137022834291691703" rel="noopener">https://x.com/Ronny_MiniMax/status/2137022834291691703</a></div>
+<div class="source">上海交大研究者发布 Riemann-8K：8,058 条验证证明样本（作者一手） · X · @waltonfuture · 12月23日 02:51 GMT+8<br><a href="https://x.com/waltonfuture/status/2135448124675985682" rel="noopener">https://x.com/waltonfuture/status/2135448124675985682</a></div>
+<div class="source">ego lite 使用记录：Computer Use 下载改到后台浏览器（一手） · X · @AdrianPunk115 · 12月26日 08:00 GMT+8<br><a href="https://x.com/AdrianPunk115/status/2136612970138681525" rel="noopener">https://x.com/AdrianPunk115/status/2136612970138681525</a></div>
+<div class="source">ego lite 四类用法与调用名、账号隔离等避坑（一手） · X · @AdrianPunk115 · 12月25日 20:45 GMT+8<br><a href="https://x.com/AdrianPunk115/status/2136443090466709614" rel="noopener">https://x.com/AdrianPunk115/status/2136443090466709614</a></div>
+<div class="source">本地 SSH MCP 昼夜分工与接入踩坑（一手） · X · @kaihuCalcium · 12月27日 18:03 GMT+8<br><a href="https://x.com/kaihuCalcium/status/2137127258166812707" rel="noopener">https://x.com/kaihuCalcium/status/2137127258166812707</a></div>
+<div class="source">编程助手常驻 MCP 瘦身自查（一手） · X · @KevinHan62008 · 12月26日 20:07 GMT+8<br><a href="https://x.com/KevinHan62008/status/2136796064221208817" rel="noopener">https://x.com/KevinHan62008/status/2136796064221208817</a></div>
+<div class="source">MiniMax Code 负责人：Bunny 将压缩线提前到 60%，成本净省 23%（官方负责人一手） · X · @Shijie_MiniMax · 12月27日 11:59 GMT+8<br><a href="https://x.com/Shijie_MiniMax/status/2137035510568923366" rel="noopener">https://x.com/Shijie_MiniMax/status/2137035510568923366</a></div>
+<div class="source">纠正智能体时告诉它 shift left（一手） · X · @poteto · 12月20日 23:59 GMT+8<br><a href="https://x.com/poteto/status/2134680206749352047" rel="noopener">https://x.com/poteto/status/2134680206749352047</a></div>
+<div class="source">Addy Osmani 展开 shift left：补检查并确认它会失败（一手） · X · @addyosmani · 12月27日 14:21 GMT+8<br><a href="https://x.com/addyosmani/status/2137071457217786299" rel="noopener">https://x.com/addyosmani/status/2137071457217786299</a></div>
+<div class="foot"><a href="../">往期目录</a><a href="#masthead">回到报头</a></div>
+</div>
+</body>
+</html>
