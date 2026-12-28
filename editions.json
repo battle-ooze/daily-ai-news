@@ -2,6 +2,13 @@
   {
     "date": "2026-12-28",
     "weekday": "星期一",
+    "edition": "evening",
+    "path": "2026-12-28/evening.html",
+    "summary": "MiniMax Code 公布三步演进路线与 9 条跨代 Agent 工程原理；商汤开源 4B 多模态决策模型 SenseNova-Decision-4B；企业语料实测曝出国产小模型历法换算暗坑；Rust Browser MCP 揭露动态工具包在桌面端反烧 24 轮调用的踩坑复盘。"
+  },
+  {
+    "date": "2026-12-28",
+    "weekday": "星期一",
     "edition": "morning",
     "path": "2026-12-28/morning.html",
     "summary": "Google AI Studio 拟向外部编程 Agent 开放免费部署；2026 编程 Agent 逃逸复盘揭示宿主机信任链漏洞；Mistral Vibe 仅改 Harness 拉高 11 分；T3 Code 跨 Harness 编排、pi roam 语音与跨端 Computer Use、6 MB Tauri UI 编辑器、1Password MCP 零调用踩坑及自主 Agent 编造预算翻车实录。"
