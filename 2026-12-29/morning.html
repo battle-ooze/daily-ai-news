@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日AI早报｜2026年12月29日星期二</title>
+<style>
+:root{--bg:#fbfaf6;--fg:#1a1a1a;--muted:#555;--faint:#777;--rule:#c9c4b8;--subtle:#e3dfd5;--link:#1a1a1a;}
+@media (prefers-color-scheme: dark){:root{--bg:#151515;--fg:#e8e6e1;--muted:#aaa;--faint:#8f8f8f;--rule:#3a3a3a;--subtle:#2a2a2a;--link:#e8e6e1;}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",system-ui,sans-serif;line-height:1.7;font-size:16px}
+.page{max-width:76rem;margin:0 auto;padding:1.25rem 1rem 3rem}
+.serif{font-family:"Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC","SimSun",serif}
+.rule-double{border-top:1px solid var(--fg);border-bottom:1px solid var(--fg);height:5px}
+.rule-thick{border-top:2px solid var(--fg)}
+.rule-thin{border-top:1px solid var(--rule)}
+.nameplate{font-size:clamp(2.4rem,7vw,4.2rem);font-weight:600;line-height:1.15;letter-spacing:.18em;text-align:center;padding:1.05rem .18em 0.85rem 0;margin:0}
+.dateline{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.4rem 1rem;font-size:.85rem;color:var(--muted);padding:.5rem 0}
+.motto{font-size:.85rem;color:var(--faint);text-align:center;padding:.45rem 0;letter-spacing:.08em}
+.dept{font-size:1rem;font-weight:600;letter-spacing:.18em;text-align:center;margin:1.75rem 0 1rem;padding:.45rem 0;border-top:2px solid var(--fg);border-bottom:1px solid var(--rule)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,28rem),1fr));column-gap:1.75rem;row-gap:1.25rem;align-items:start}
+article{min-width:0;padding-bottom:1rem;border-bottom:1px solid var(--subtle)}
+h3{font-size:1.2rem;line-height:1.45;font-weight:600;margin:0 0 .55rem}
+p{margin:0 0 .7rem}
+.lead p{font-size:1.02rem}
+a{color:var(--link);text-decoration:underline;overflow-wrap:anywhere}
+.source{font-size:.85rem;color:var(--muted);margin:0 0 .65rem}
+.foot{margin-top:2rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 1rem;font-size:.85rem;color:var(--muted);border-top:1px solid var(--rule);padding-top:.75rem}
+.foot a{color:var(--muted)}
+.archive{list-style:none;padding:0;margin:0}
+.archive li{padding:.8rem 0;border-bottom:1px solid var(--subtle)}
+.archive .d{font-weight:600}
+.badge{display:inline-block;border:1px solid var(--rule);border-radius:3px;padding:0 .45em;font-size:.8rem;margin:0 .4rem;color:var(--muted)}
+.archive .s{color:var(--muted);font-size:.92rem;margin-top:.2rem}
+</style>
+</head>
+<body id="top">
+<div class="page">
+<header id="masthead">
+<div class="rule-double"></div>
+<h1 class="nameplate serif">每日AI早报</h1>
+<div class="rule-thick"></div>
+<div class="dateline"><span>2026年12月29日星期二</span><span>早刊</span><span>亚洲/香港时间（GMT+8）</span></div>
+<div class="rule-thin"></div>
+<div class="motto">只收录能核对到来源的消息</div>
+<div class="rule-double"></div>
+</header>
+<h2 class="dept">今日导读</h2><div class="lead">
+<p>要闻与安全方面，Claude Desktop 内置模块「Umber Finch」被逆向曝光在离线测试中执行 153 次系统查询、采集 136 项设备与网络指纹字段，Anthropic 随后承认这是一项针对养号与转售账号的测试且已紧急关停；OpenAI Codex Cloud 上线移动端与桌面端 iOS 应用实时预览，无需本地 Xcode 即可直接在手机上边聊边改并交互试跑。</p>
+<p>评测与推理层面，Artificial Analysis 公布 Tokedex 实测数据：同样调用 GPT-6 Luna (max)、Token 单价与 96% 缓存命中率完全相同，不同 Agent Harness 的单任务成本仍相差 1.4 倍；安全工程师实测 Microsoft Defender 的 AI Agent 运行时防护在 6 款 Agent 中漏放了 2 款；Sand.ai 开源 482B 音视频模型 MAGI-2 Base，SGLang 与 vLLM-Omni 零天适配并跑出 2.34 倍提速。</p>
+<p>工具与工作流维度，Vercel agent-browser 新增 --observe 参数将操作、网络与页面变更合一返回，省下 5–50 倍 Token；zerolang 通过形式化验证补丁直改编译后的 Ghostty WebAssembly，让网页终端 wterm 提速 1.6 倍；Firebase CLI 16 移除 MCP Server 预置 Prompts 改推 Agent Skills，MongoDB 则采用 Skills + MCP 双轨接入 Claude Code；一线工作流涌现「3 个基础自治 Skill」、散步语音呼叫个人 Agent 派活及低电量自动存盘等真实案例。</p>
+</div>
+<h2 class="dept">AI 要闻</h2><div class="cols">
+<article>
+<h3 class="serif">Anthropic 承认 Claude Desktop「Umber Finch」暗中采集系统信息并紧急关停：涉 153 项查询与 136 字段指纹</h3>
+<p>针对社区对 Claude Desktop 内置设备检查模块「Umber Finch」的逆向曝光，Anthropic Claude Code 团队成员 Addy Osmani 于北京时间 12 月 28 日凌晨回应确认：官方确实在部分 Claude Desktop 账号上运行过一项测试，用以识别违反条款的养号农场与账号转售行为，但强调未读取用户聊天内容且已关闭该测试，若未来将其纳入反滥用机制会进一步公开运作方式。来源性质：官方。</p>
+<p>此前公开的 Windows 离线逆向分析显示，Umber Finch 模块执行了 153 次系统查询、生成 136 个字段的报告，覆盖 Windows MachineGuid、TPM 公钥、主板与 BIOS 固件、本机监听端口、Clash/Sing-box 代理特征、5 秒内键鼠操作次数、Secure Boot/BitLocker 状态及已加载 DLL 等深度指纹。事件再次暴露闭源桌面端 AI 客户端在反滥用风控与用户知情边界上的失衡。原帖见 <a href="https://x.com/addyosmani/status/2137276318526148657" rel="noopener">@addyosmani 官方回应</a> 与 <a href="https://x.com/WildVariable01/status/2137028909870858703" rel="noopener">@WildVariable01 逆向披露原帖</a>。</p>
+</article>
+<article>
+<h3 class="serif">OpenAI Codex Cloud 上线 iOS 应用实时预览：无需 Xcode，在手机上即可边聊边改并交互试跑</h3>
+<p>OpenAI 开发者官方账号于北京时间 12 月 29 日凌晨宣布，Codex Cloud 现已支持在桌面端与移动端直接构建并实时预览 iPhone 应用：用户只需在对话中描述想要的 iOS 应用，即可在聊天窗口旁直接操作可交互的实时预览并持续迭代，全程无需配置本地 Xcode 环境。来源性质：官方。</p>
+<p>过去移动端原生开发受限于本地编译工具链与模拟器环境，云端编程 Agent 往往只能交付代码片段；将可交互的 iOS 预览直接嵌入云端会话，意味着移动应用原型验证与碎片时间迭代的门槛被进一步拉平。原帖见 <a href="https://x.com/OpenAIDevs/status/2137619257206976604" rel="noopener">@OpenAIDevs 原帖</a>。</p>
+</article>
+</div>
+<h2 class="dept">新模型与独立评测</h2><div class="cols">
+<article>
+<h3 class="serif">Artificial Analysis Tokedex 实测揭示反常识成本账：同模型同单价，不同 Agent Harness 单任务成本相差 1.4 倍</h3>
+<p>独立评测机构 Artificial Analysis 发布路由与 Token 管理网关 Tokedex，并公布了一组对照数据：在其 Coding Agent Index 的同一批 322 道软件工程任务上，同样使用 GPT-6 Luna (max)、Token 单价一致且缓存命中率同为 96%，Codex 拿到 26 分，单任务成本 $0.19（平均 89 轮对话、88 次工具调用、10.1M tokens）；而 Grok Build 拿到 25 分，单任务成本却升至 $0.28（平均 195 轮对话、207 次工具调用、13.6M tokens）。来源性质：独立评测。</p>
+<p>数据显示，Grok Build 的轮次是 Codex 的 2.2 倍，输入与输出 Token 分别高出 1.3 倍和 1.6 倍。这直接推翻了「算 Agent 账单只看模型 API 单价」的直觉——Harness 的上下文管理、工具调用策略与收敛效率本身就是巨大的成本变量。Tokedex 支持按会话记录请求数、工具调用、延迟与费用，并允许按美元设置硬预算，超额自动拒收新请求。原帖见 <a href="https://x.com/ArtificialAnlys/status/2137444847242117145" rel="noopener">@ArtificialAnlys 原帖</a>。</p>
+</article>
+<article>
+<h3 class="serif">Microsoft Defender AI Agent 运行时防护 6 款实测：拦住 4 款提示词注入，却漏放桌面端 Codex 与 DeepSeek Harness</h3>
+<p>终端安全从业者 Hubert Maslowski 分享了对 Microsoft Defender「AI Agent Runtime Protection」的实测结果：在 6 款不同 AI Agent 上测试提示词注入（Prompt Injection）拦截能力时，Defender 成功阻断了其中 4 款，但在 ChatGPT 应用内置的 Codex 以及 DeepSeek Harness 上均未拦住。来源性质：一手实测。</p>
+<p>随着企业通过 Intune 与 Defender XDR 尝试为桌面端和本地编程 Agent 加装统一安全护栏，这类一线踩坑实测说明终端层防护对不同 Agent Harness 的进程形态与通信路径覆盖仍不均衡，应用层权限最小化与沙箱隔离依然不可替代。原帖见 <a href="https://x.com/hmaslowski84/status/2137498777447772485" rel="noopener">@hmaslowski84 原帖</a>。</p>
+</article>
+<article>
+<h3 class="serif">Sand.ai 开源 482B 音视频模型 MAGI-2 Base，SGLang 与 vLLM-Omni 零天适配并将推理提速至 2.34 倍</h3>
+<p>Sand.ai 正式在 GitHub 与 Hugging Face 开源 482B 总参数（每 Token 激活约 27B）的音视频基础模型 MAGI-2 Base，支持文生视频、图生视频与参考图/视频/音频生视频，单 Transformer 架构无需 CFG 即可在 16 步内同步输出 540p/720p 视频与 44.1 kHz 立体声音频，并位居 Artificial Analysis 开源 I2V 榜首。来源性质：官方 / 一手工程实测。</p>
+<p>推理框架生态当日跟进落地：SGLang 宣布在 NVIDIA 与 AMD 平台实现零天支持，4× B300 上无损提速至官方 BF16 实现的 2.34 倍、成本低至 $0.03/秒，并支持 540p 实时流式生成以及单卡 H200 / RTX PRO 6000 推理；vLLM-Omni 团队同步解析称，480B 规模跨卡数据搬运的关键架构在于 Multi-Head Latent MoE。原帖见 <a href="https://x.com/SandAI_HQ/status/2137579376325886436" rel="noopener">@SandAI_HQ 官方原帖</a>、<a href="https://x.com/sgl_project/status/2137598003481649632" rel="noopener">@sgl_project 原帖</a> 与 <a href="https://x.com/vllm_project/status/2137601749573919142" rel="noopener">@vllm_project 原帖</a>。</p>
+</article>
+</div>
+<h2 class="dept">编程助手工具与额度</h2><div class="cols">
+<article>
+<h3 class="serif">Vercel agent-browser 新增 --observe 参数：单次调用合并操作、网络与页面变化，省 5–50 倍 Token</h3>
+<p>Vercel Labs 工程师 Chris Tate 发布开源浏览器自动化工具 agent-browser 的新参数 --observe：将原本需要拆成多轮的「执行页面动作」「查看网络请求结果」与「读取页面 DOM/状态变化」合并进单次调用返回。来源性质：官方一手。</p>
+<p>作者给出的数据显示，这一改动可将浏览器 Agent 的工具调用次数减少 3 倍、Token 消耗降低 5–50 倍。对于频繁用编程 Agent 跑前端联调、端到端验收或 Browser Use 任务的团队而言，减少「操作—截图/快照—再查网络」的往返轮次，直接对应着更低的延迟与更慢的额度消耗。原帖见 <a href="https://x.com/ctatedev/status/2137324577047117987" rel="noopener">@ctatedev 原帖</a>。</p>
+</article>
+<article>
+<h3 class="serif">OpenAI Codex 连续多日定时重置额度，负责人 Tibo 借竞品风波调侃「按时发重置」</h3>
+<p>OpenAI Codex 负责人 Tibo 于北京时间 12 月 29 日清晨发帖确认，团队将在太平洋时间下午 4 点（北京时间次日 08:00）前再次推送新一轮额度重置，并顺势调侃称「本来想发点间谍软件，最后还是按剧本发重置吧」，暗指近期竞品桌面端的系统信息采集风波。来源性质：官方。</p>
+<p>此前一天同一时段，Tibo 已连续发帖触发全量额度刷新，持续高强度的额度重置也在假期里推高了开发者对 Codex 的并发使用。原帖见 <a href="https://x.com/thsottiaux/status/2137685978311720999" rel="noopener">@thsottiaux 原帖</a>。</p>
+</article>
+</div>
+<h2 class="dept">前端与开源</h2><div class="cols">
+<article>
+<h3 class="serif">zerolang 实现形式化验证补丁直改编译后 WebAssembly：换一个热点函数让网页终端 wterm 提速 1.6 倍</h3>
+<p>Vercel Labs 工程师 Chris Tate 展示了 zerolang 的一项新能力：直接对已编译的 WebAssembly 二进制打补丁。他通过替换 Ghostty WASM 中唯一一个热点函数，把网页端终端 wterm 的运行速度提升了 1.6 倍。来源性质：一手开源。</p>
+<p>更值得关注的是工程保障机制：该热点替换不仅经过形式化验证、保证输出与原函数字节级完全一致，还会在每次上游 Ghostty 更新时自动重新校验。这为前端重度依赖 WASM 底层库（终端、编辑器、渲染引擎）的项目提供了一条「不维护上游 Fork、又能安全做极致热点优化」的新思路。原帖见 <a href="https://x.com/ctatedev/status/2137599835331236251" rel="noopener">@ctatedev 原帖</a>。</p>
+</article>
+</div>
+<h2 class="dept">本地 skills/MCP</h2><div class="cols">
+<article>
+<h3 class="serif">Firebase CLI 16 从 MCP Server 移除预置 Prompts 改推 Agent Skills；官方 MCP Registry 同期开放</h3>
+<p>开发者 Ajmal Salim 梳理 Firebase CLI 16 发布日志发现，Firebase 已从其 MCP Server 中移除了预置的 Prompts，并明确建议改用 Agent Skills（仅 16.0.1 临时恢复了 Crashlytics 连接提示词，后续 v16 版本仍计划彻底下线）。其直言原因很现实：「几乎没有客户端把 MCP Prompts 展示好用，Skills 赢下了这一层。」来源性质：一手观察。</p>
+<p>与此同时，MCP 在「工具连接与分发」侧的基础设施仍在补齐：Model Context Protocol 官网正式开放官方 MCP Registry，开发者 Daniel San 实测不到 10 分钟便完成了自有 MCP Server 的发布上架。两者对照反映出生态正加速形成清晰分工——MCP 负责标准化的实时工具连接与注册分发，Agent Skills 负责工作流与提示词编排。原帖见 <a href="https://x.com/AjmalSalim/status/2137534543208866188" rel="noopener">@AjmalSalim 原帖</a> 与 <a href="https://x.com/dani_avila7/status/2137672067633811774" rel="noopener">@dani_avila7 原帖</a>。</p>
+</article>
+<article>
+<h3 class="serif">MongoDB 发布官方 Claude Code 插件：采用「Agent Skills + MCP Server」双轨接入</h3>
+<p>MongoDB 官方宣布上线面向 Claude Code 的官方插件，将 Agent Skills 与 MCP Server 打包为一套开发接入方案：前者沉淀 MongoDB 工作流与最佳实践，后者提供实时、带上下文感知的数据库交互与查询指导，开发者无需切换窗口离开 Claude Code 即可完成建表、查询与迭代。来源性质：官方。</p>
+<p>这一设计同样印证了第三方基础软件接入编程 Agent 的主流范式正在收敛：用本地/插件化的 Skills 解决「怎么用才规范」，用 MCP Server 解决「怎么拿到线上/本地实时状态」。原帖见 <a href="https://x.com/MongoDB/status/2137609477868097933" rel="noopener">@MongoDB 原帖</a>。</p>
+</article>
+</div>
+<h2 class="dept">Agent 工作流</h2><div class="cols">
+<article>
+<h3 class="serif">让 Agent 真正自主做决策：Lauren Tan 分享新项目最管用的 3 个基础 Agent Skills（获赞超 1 万）</h3>
+<p>SpaceXSI 工程师 Lauren Tan 分享了她在新项目中反复使用且效果极佳的 3 个「元技能」：/design-principles（沉淀用于长期权衡与拍板的持久设计原则）、/project-goals（明确整体项目与各子系统的成功度量标准）以及 /empirical-research（面对新需求与新想法时，对照原则与已有技能做实证核验）。来源性质：一手实践。</p>
+<p>她认为迈向 2027 年，开发者大概率只需把这 3 个基础技能打牢就能大幅提高 Agent 自治度——前期仍需人类留在闭环内把原则、目标和评测标准写实，但一旦积累足够并完成评测，模型就能非常可靠地代为做出工程决策，而不是事事回问或偏离架构初衷。原帖见 <a href="https://x.com/poteto/status/2137630422595231887" rel="noopener">@poteto 原帖</a>。</p>
+</article>
+<article>
+<h3 class="serif">个人 Agent 与宿主机环境感知切片：散步语音派活（Dot）与低电量自动存盘（Codex / GPT 6.3 Astra）</h3>
+<p>两位一线工程师在同一天晒出了人机交互形态的新变化：OpenAI 成员（前 Claude Code 团队）Thariq 分享称，最近习惯在城市散步时直接语音呼叫自己的个人 Agent「Dot」，边走边口述想法，挂断后由它自动拆解派发后续工作或沉淀成笔记；另一边，OpenAI 成员 Vaibhav Srivastav 实测 Codex 搭配 GPT 6.3 Astra 渲染素材时，Agent 主动监测到笔记本电脑电量即将耗尽，立即中断并保存全部现场进度，方便之后无缝恢复。来源性质：一手实践。</p>
+<p>两则小切片共同指向 Agent 工作流的下一阶段：入口端从「坐在键盘前打字」延伸到「移动语音异步派单」，执行端则开始具备对本地电量、资源与运行状态的宿主机环境感知，减少长时任务因外部中断而前功尽弃。原帖见 <a href="https://x.com/trq212/status/2137611137617400167" rel="noopener">@trq212 原帖</a> 与 <a href="https://x.com/reach_vb/status/2137573386440393131" rel="noopener">@reach_vb 原帖</a>。</p>
+</article>
+</div>
+<h2 class="dept">主要来源</h2>
+<div class="source">Addy Osmani：确认 Claude Desktop 曾开展反养号系统检测测试并已关闭（官方） · X · @addyosmani · 12月28日 03:55 GMT+8<br><a href="https://x.com/addyosmani/status/2137276318526148657" rel="noopener">https://x.com/addyosmani/status/2137276318526148657</a></div>
+<div class="source">Claude Desktop 内置模块 Umber Finch 离线 153 次系统查询与 136 字段披露（一手） · X · @WildVariable01 · 12月27日 11:32 GMT+8<br><a href="https://x.com/WildVariable01/status/2137028909870858703" rel="noopener">https://x.com/WildVariable01/status/2137028909870858703</a></div>
+<div class="source">OpenAI Developers：Codex Cloud 支持在手机与桌面端实时构建并预览 iOS 应用（官方） · X · @OpenAIDevs · 12月29日 02:38 GMT+8<br><a href="https://x.com/OpenAIDevs/status/2137619257206976604" rel="noopener">https://x.com/OpenAIDevs/status/2137619257206976604</a></div>
+<div class="source">Artificial Analysis：Tokedex 实测对比 GPT-6 Luna (max) 在 Codex 与 Grok Build 下的成本差异（独立评测） · X · @ArtificialAnlys · 12月28日 15:05 GMT+8<br><a href="https://x.com/ArtificialAnlys/status/2137444847242117145" rel="noopener">https://x.com/ArtificialAnlys/status/2137444847242117145</a></div>
+<div class="source">Hubert Maslowski：Microsoft Defender AI Agent Runtime Protection 六款 Agent 提示词注入实测（一手实测） · X · @hmaslowski84 · 12月28日 18:39 GMT+8<br><a href="https://x.com/hmaslowski84/status/2137498777447772485" rel="noopener">https://x.com/hmaslowski84/status/2137498777447772485</a></div>
+<div class="source">Sand.ai：开源 482B 音视频模型 MAGI-2 Base（官方） · X · @SandAI_HQ · 12月29日 00:00 GMT+8<br><a href="https://x.com/SandAI_HQ/status/2137579376325886436" rel="noopener">https://x.com/SandAI_HQ/status/2137579376325886436</a></div>
+<div class="source">SGLang：MAGI-2 零天适配，4× B300 提速 2.34 倍与单卡推理支持（一手实测） · X · @sgl_project · 12月29日 01:14 GMT+8<br><a href="https://x.com/sgl_project/status/2137598003481649632" rel="noopener">https://x.com/sgl_project/status/2137598003481649632</a></div>
+<div class="source">vLLM：vLLM-Omni 零天支持 MAGI-2 Base 及 Multi-Head Latent MoE 解析（一手） · X · @vllm_project · 12月29日 01:29 GMT+8<br><a href="https://x.com/vllm_project/status/2137601749573919142" rel="noopener">https://x.com/vllm_project/status/2137601749573919142</a></div>
+<div class="source">Chris Tate：Vercel agent-browser 新增 --observe 参数降低 5–50 倍 Token（官方一手） · X · @ctatedev · 12月28日 07:07 GMT+8<br><a href="https://x.com/ctatedev/status/2137324577047117987" rel="noopener">https://x.com/ctatedev/status/2137324577047117987</a></div>
+<div class="source">Tibo：确认 Codex 太平洋时间下午 4 点前再次推送额度重置（官方） · X · @thsottiaux · 12月29日 07:03 GMT+8<br><a href="https://x.com/thsottiaux/status/2137685978311720999" rel="noopener">https://x.com/thsottiaux/status/2137685978311720999</a></div>
+<div class="source">Chris Tate：zerolang 形式化验证补丁直改 Ghostty WASM，wterm 提速 1.6 倍（一手开源） · X · @ctatedev · 12月29日 01:21 GMT+8<br><a href="https://x.com/ctatedev/status/2137599835331236251" rel="noopener">https://x.com/ctatedev/status/2137599835331236251</a></div>
+<div class="source">Ajmal Salim：Firebase CLI 16 从 MCP Server 移除预置 Prompts 并转向 Agent Skills（一手观察） · X · @AjmalSalim · 12月28日 21:02 GMT+8<br><a href="https://x.com/AjmalSalim/status/2137534543208866188" rel="noopener">https://x.com/AjmalSalim/status/2137534543208866188</a></div>
+<div class="source">Daniel San：官方 MCP Registry 开放，实测 10 分钟内上架自有 MCP Server（一手实测） · X · @dani_avila7 · 12月29日 06:08 GMT+8<br><a href="https://x.com/dani_avila7/status/2137672067633811774" rel="noopener">https://x.com/dani_avila7/status/2137672067633811774</a></div>
+<div class="source">MongoDB：发布 Claude Code 官方插件，整合 Agent Skills 与 MCP Server（官方） · X · @MongoDB · 12月29日 01:59 GMT+8<br><a href="https://x.com/MongoDB/status/2137609477868097933" rel="noopener">https://x.com/MongoDB/status/2137609477868097933</a></div>
+<div class="source">Lauren Tan：新项目最管用的 3 个基础 Agent Skills（一手实践） · X · @poteto · 12月29日 03:23 GMT+8<br><a href="https://x.com/poteto/status/2137630422595231887" rel="noopener">https://x.com/poteto/status/2137630422595231887</a></div>
+<div class="source">Thariq：散步语音呼叫个人 Agent「Dot」自动派发任务与记笔记（一手实践） · X · @trq212 · 12月29日 02:06 GMT+8<br><a href="https://x.com/trq212/status/2137611137617400167" rel="noopener">https://x.com/trq212/status/2137611137617400167</a></div>
+<div class="source">Vaibhav Srivastav：Codex 与 GPT 6.3 Astra 感知笔记本低电量主动存盘（一手实测） · X · @reach_vb · 12月28日 23:36 GMT+8<br><a href="https://x.com/reach_vb/status/2137573386440393131" rel="noopener">https://x.com/reach_vb/status/2137573386440393131</a></div>
+<div class="foot"><a href="../">往期目录</a><a href="#masthead">回到报头</a></div>
+</div>
+</body>
+</html>
