@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日AI晚报｜2026年12月28日星期一</title>
+<style>
+:root{--bg:#fbfaf6;--fg:#1a1a1a;--muted:#555;--faint:#777;--rule:#c9c4b8;--subtle:#e3dfd5;--link:#1a1a1a;}
+@media (prefers-color-scheme: dark){:root{--bg:#151515;--fg:#e8e6e1;--muted:#aaa;--faint:#8f8f8f;--rule:#3a3a3a;--subtle:#2a2a2a;--link:#e8e6e1;}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",system-ui,sans-serif;line-height:1.7;font-size:16px}
+.page{max-width:76rem;margin:0 auto;padding:1.25rem 1rem 3rem}
+.serif{font-family:"Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC","SimSun",serif}
+.rule-double{border-top:1px solid var(--fg);border-bottom:1px solid var(--fg);height:5px}
+.rule-thick{border-top:2px solid var(--fg)}
+.rule-thin{border-top:1px solid var(--rule)}
+.nameplate{font-size:clamp(2.4rem,7vw,4.2rem);font-weight:600;line-height:1.15;letter-spacing:.18em;text-align:center;padding:1.05rem .18em 0.85rem 0;margin:0}
+.dateline{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.4rem 1rem;font-size:.85rem;color:var(--muted);padding:.5rem 0}
+.motto{font-size:.85rem;color:var(--faint);text-align:center;padding:.45rem 0;letter-spacing:.08em}
+.dept{font-size:1rem;font-weight:600;letter-spacing:.18em;text-align:center;margin:1.75rem 0 1rem;padding:.45rem 0;border-top:2px solid var(--fg);border-bottom:1px solid var(--rule)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,28rem),1fr));column-gap:1.75rem;row-gap:1.25rem;align-items:start}
+article{min-width:0;padding-bottom:1rem;border-bottom:1px solid var(--subtle)}
+h3{font-size:1.2rem;line-height:1.45;font-weight:600;margin:0 0 .55rem}
+p{margin:0 0 .7rem}
+.lead p{font-size:1.02rem}
+a{color:var(--link);text-decoration:underline;overflow-wrap:anywhere}
+.source{font-size:.85rem;color:var(--muted);margin:0 0 .65rem}
+.foot{margin-top:2rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 1rem;font-size:.85rem;color:var(--muted);border-top:1px solid var(--rule);padding-top:.75rem}
+.foot a{color:var(--muted)}
+.archive{list-style:none;padding:0;margin:0}
+.archive li{padding:.8rem 0;border-bottom:1px solid var(--subtle)}
+.archive .d{font-weight:600}
+.badge{display:inline-block;border:1px solid var(--rule);border-radius:3px;padding:0 .45em;font-size:.8rem;margin:0 .4rem;color:var(--muted)}
+.archive .s{color:var(--muted);font-size:.92rem;margin-top:.2rem}
+</style>
+</head>
+<body id="top">
+<div class="page">
+<header id="masthead">
+<div class="rule-double"></div>
+<h1 class="nameplate serif">每日AI晚报</h1>
+<div class="rule-thick"></div>
+<div class="dateline"><span>2026年12月28日星期一</span><span>晚刊</span><span>亚洲/香港时间（GMT+8）</span></div>
+<div class="rule-thin"></div>
+<div class="motto">只收录能核对到来源的消息</div>
+<div class="rule-double"></div>
+</header>
+<h2 class="dept">今日导读</h2><div class="lead">
+<p>要闻与模型评测方面，MiniMax Code 负责人公布从「原子 Session」走向云端 Always-on Universal Agent 与大规模 Swarm 的三步路线；2026 年开放权重模型许可协议盘点显示，智谱、月之暗面、阶跃星辰与 Mistral 等均新增了针对 MaaS 服务商的限制条款，而 DeepSeek 等仍坚持完全开源。模型与实测维度，商汤在魔搭开源 4B 多模态定位与决策模型 SenseNova-Decision-4B（Apache 2.0，256K 上下文，单次前向输出坐标与视频时间戳）；独立企业文档实测则发现 Mistral 5 Flash 与 DeepSeek V4.1 Flash 在扫描件与合同纠错上表现领先，而 GLM 5.4 与 Ling 3.3 在合同中出现了伊斯兰历与公历年份颠倒的隐蔽业务错误。</p>
+<p>工具额度、MCP 与 Agent 工作流方面，一线实测显示 GPT 6.3 Astra 持久模式连跑 12 小时即吃掉 Pro 20x 30% 周限额且成品仍不可直接交付；针对近期热议的 Google Antigravity 免费部署，官方文档与 12 月 21 日新条款核对揭示了仅限付费个人号、老 GCP 账单户无缘免绑卡、异常流量可无预警删项目三大硬坑。工程复盘同样干货密集：Rust Browser MCP 作者实测发现，在已支持懒加载的桌面端宿主上叠加动态 MCP 工具包反而多烧 24 轮调用；MiniMax Code 开发者整理半年上万条对话总结出 9 条跨代有效的经典工程原理（含独立窗口交叉验证与定期对 AGENTS.md 做消融实验）；另有开发者通过把本地编译测试墙钟压到 20–30 秒，让多并行 Agent 自然错开，省下数万元硬件升级费。</p>
+</div>
+<h2 class="dept">AI 要闻</h2><div class="cols">
+<article>
+<h3 class="serif">MiniMax Code 公布三步演进路线：先打透原子 Session，再走向云端 Always-on 与大规模 Swarm</h3>
+<p>MiniMax Code 负责人 RonnyHe（@Ronny_MiniMax）于 12 月 28 日发布年底长文复盘，用「能力（Chatbot → Coding Agent → Universal Agent）」与「在场形态（On-demand → Always-on）」二维坐标系梳理了 2026 年 Agent 产品格局，指出行业目前才刚摸到右上角门槛，而 MiniMax Code 明确不走「先做全天候聊天入口、再补执行力」的路径，而是分三步推进。来源性质：官方。</p>
+<p>三步计划分别为：第一步先把单次「原子 Session」的交付可靠性打透，以边界清晰、可验证的写代码场景锤炼工具调用、权限控制与结果校验，再通过挂载不同领域上下文与插件扩展至科研、金融、数据分析与多模态工作台，并严格隔离权限边界；第二步从 Local-first 迈向 Cloud-based 与 Always-on，支持桌面开启深度任务、移动端接续同一上下文，且仅在需要人工拍板的节点克制触达；第三步在云端协调成千上万个 Swarm 并行探索、交叉验证并收敛为确定性交付。原帖见 <a href="https://x.com/Ronny_MiniMax/status/2137391406998274337" rel="noopener">@Ronny_MiniMax 原帖</a>。</p>
+</article>
+<article>
+<h3 class="serif">2026「开放权重」模型许可协议分化：智谱、月之暗面、阶跃星辰等收紧 MaaS 限制，DeepSeek 坚持完全开源</h3>
+<p>开发者 Zhu Liang（@paradite_）梳理了 2026 年各家大厂「开放权重（open-weight）」模型的底层许可协议变化，指出同样挂着开放权重标签，各家的商用边界已明显分化。来源性质：一手。</p>
+<p>盘点显示，Mistral、Zai（智谱）、Moonshot（月之暗面）与 StepFun（阶跃星辰）在 2026 年的许可协议中均新增了限制条款，要求特定主体——尤其是对外提供模型即服务（MaaS）的公司——额外申请审批或审查；腾讯、MiniMax、Meta 与阿里则在过去一年采取按模型差异化授权的策略，并对部分模型放宽了限制；而 NVIDIA、DeepSeek 与 Thinking Machine 等团队仍坚持完全开源许可。对计划自托管或二次封装国产开放权重模型的工程团队而言，选型时必须逐一核对具体版本 LICENSE，不能再默认「开放权重即无限制商用」。原帖见 <a href="https://x.com/paradite_/status/2137177158619726176" rel="noopener">@paradite_ 原帖</a>。</p>
+</article>
+</div>
+<h2 class="dept">新模型与独立评测</h2><div class="cols">
+<article>
+<h3 class="serif">商汤开源 4B 多模态定位与决策模型 SenseNova-Decision-4B：256K 上下文，单次前向输出坐标与视频时间戳</h3>
+<p>魔搭社区（@ModelScope2022）于 12 月 28 日发布商汤开源的 4B 多模态模型 SenseNova-Decision-4B，其 BF16 权重与推理代码均采用 Apache 2.0 协议开放，支持最高 256K token 上下文，主打图像目标定位与长视频事件时间戳定位。来源性质：官方。</p>
+<p>官方公布的实测数据显示，该模型在 Decision Index v0.4.1 Vision Public 榜单 4B 规模档位排名第一，11 项视觉基准平均分达 79.02，超过了 27B 参数量的 Perplexity Decider（76.74）。工程设计上，它支持在单次前向推理中直接输出边界框坐标、视频起止时间戳或最多 255 个候选项的概率分布，无需生成冗长文本推理过程，适合嵌入桌面界面理解、视觉审核与多模态 Agent 决策路由环节。原帖见 <a href="https://x.com/ModelScope2022/status/2137424241511518633" rel="noopener">@ModelScope2022 原帖</a>。</p>
+</article>
+<article>
+<h3 class="serif">真实企业合同本地实测：Mistral 5 Flash 与 DeepSeek V4.1 Flash 领跑，GLM 5.4 与 Ling 3.3 踩中历法换算暗坑</h3>
+<p>评测者 @bandarbkhalid 在本地 NVIDIA DGX Spark 集群上用真实企业文档语料（合同、扫描件、公函及跨合同法律与财务纠错题）实测了 6 款国内外轻量模型，结果由 Claude 主评并公布了各模型的量化配置与细项得分。来源性质：一手。</p>
+<p>在典型扫描件误读率上，Mistral 5 Flash（1.1%）与 DeepSeek V4.1 Flash 1214（1.2%）表现最稳，其后依次为 Ling 3.3 Flash（1.9%）、Qwen 3.8 Flash Next（2.5%）、Mistral 5 Nano（2.6%）与 GLM 5.4（9.3%）；进入多份关联合同与财务模型纠错环节后，Mistral 5 Flash 拿到法律 94%、财务 100%，领先 DeepSeek（92%、89%）与 Ling（87%、74%）。值得警惕的是一个常规榜单难以暴露的真实踩坑：GLM 5.4 与 Ling 3.3 在解析合同时将伊斯兰历（Hijri）与公历年份搞反——在长周期商业合同中，这类日期错位会直接造成真金白银损失。原帖见 <a href="https://x.com/bandarbkhalid/status/2137107167341629900" rel="noopener">@bandarbkhalid 原帖</a>。</p>
+</article>
+</div>
+<h2 class="dept">编程助手工具与额度</h2><div class="cols">
+<article>
+<h3 class="serif">长时自主任务额度实测：GPT 6.3 Astra 持久模式连跑 12 小时吃掉 Pro 20x 30% 周限额，产出仍不可直接交付</h3>
+<p>国内独立开发者 Baye（@waylybaye）12 月 28 日分享了一笔直观的长时自主任务账单：开启持久模式让 GPT 6.3 Astra 从头为游戏建模并制作动画，模型连续运转 12 小时后，一口气消耗了 Pro 20x 订阅 30% 的周限额。来源性质：一手。</p>
+<p>作者反馈，相比上一代 6 Astra，GPT 6.3 Astra 的生成质量确实进步明显，但最终产物依然无法直接拿来使用。这一实测为团队使用长时自主模式敲响了成本提醒：在开放式创作或缺乏确定性自动化验收的环节里，让 Agent 无人值守连跑十余小时很容易烧掉可观额度却拿不到可交付成果，仍需拆解小步验证与预算止损线。原帖见 <a href="https://x.com/waylybaye/status/2137461733740679479" rel="noopener">@waylybaye 原帖</a>。</p>
+</article>
+<article>
+<h3 class="serif">Google Antigravity 一键部署全栈应用的 3 个条款硬坑：仅限付费个人号、老 GCP 户无缘免绑卡、可无预警删项目</h3>
+<p>针对近期热议的「Google Antigravity 免绑卡一键部署 10 个全栈应用（打包 Cloud Run、Firestore、Google 登录与域名）」，中文开发者 @I_tell_you____ 逐条核对了官方文档与 12 月 21 日更新的附加条款，拆出 3 个极少被提及的落地限制。来源性质：一手。</p>
+<p>具体包括：第一，并非全员免费，文档限定仅个人 Gmail 账号且必须订阅 Google AI Pro（19.99 美元/月）或 Ultra 才具备资格，免费版、Plus、企业及学校账号均无法使用；第二，免绑卡 Starter Tier 要求账号从未开通过付费 Google Cloud 账单，且这 10 个免费名额与 Google AI Studio 共享，并非单独另给；第三，12 月 21 日更新的条款规定一旦触发异常流量、安全上限或滥用规则，官方有权不提前通知直接删除项目，且后期绑卡升级后 Firestore 每日额度也不会自动放开、需单独申请调整。结论非常明确：适合 10 分钟搭 MVP 与内部原型，切勿直接承载核心生产业务。原帖见 <a href="https://x.com/I_tell_you____/status/2137145166708474235" rel="noopener">@I_tell_you____ 原帖</a>。</p>
+</article>
+</div>
+<h2 class="dept">本地 skills/MCP</h2><div class="cols">
+<article>
+<h3 class="serif">Browser Use + MCP 踩坑复盘：桌面端已懒加载 Schema 时叠加动态工具包，4 次会话反多烧 24 轮调用</h3>
+<p>开发者 @wasabi1029 在连续跑完 5 次真实浏览器自动化会话（后台多语种回复、PyPI 2FA 调试、双表单预填与加密私信页面爬坡）后，让自己的 Coding Agent 直接评估其自研 MIT 开源 Rust Browser MCP（sessfork + 零布局 Moli）与 Playwright MCP、Chrome DevTools MCP、Vercel agent-browser 及 browser-use/Stagehand 的取舍，结果挖出一个极具反直觉价值的「省 Token 优化反噬」案例。来源性质：一手。</p>
+<p>作者原本为 CLI 预加载场景设计了 --packs=core --dynamic-packs 以节省约 80% 初始工具 Schema Token，但在本就支持懒加载 MCP Schema 的桌面端宿主上叠加动态包后彻底翻车：4 次会话额外烧掉 24 轮 browser_load_pack 包装调用，还把 browser_scout 与 browser_batch 藏出视野，迫使 Agent 并发发起 5 次 browser_navigate 代替 1 次 scout；切回静态 --packs=all 后 24 轮浪费瞬间清零。实测同时给出几组硬参考：sessfork-mcp 仅占 2–16 MB 内存（对比空闲 Node MCP 进程 47–62 MB）；chrome-headless-shell 在加密私信页直接吃 HTTP 403，属于既不轻量也不抗风控的中间层；而在 Coding Agent 的浏览器工具内部再嵌套 LLM 循环（如 browser-use/Stagehand）会造成双重 Token 计费并牺牲确定性。作者当晚合入 4 项 P0 修复，并通过 sessfork --prune 将 state.json 从 9.36 MiB 压至 3.76 MiB 且零认证 Cookie 丢失。原帖见 <a href="https://x.com/wasabi1029/status/2137213164161044943" rel="noopener">@wasabi1029 原帖</a>。</p>
+</article>
+</div>
+<h2 class="dept">Agent 工作流</h2><div class="cols">
+<article>
+<h3 class="serif">日开十几个 Agent 的半年上万条对话复盘：细碎 Prompt 围栏随模型升级作废，跨代管用的是 9 条经典原理</h3>
+<p>MiniMax Code 开发者 ShiJie Xie（@Shijie_MiniMax）于 12 月 28 日复盘了近半年同时开十余个 Agent 干活积累的上万条对话记录，核心体感十分犀利：模型每升一代，费劲写的几十行细碎 Prompt 围栏就会作废一批，既占上下文又容易在边界情况把模型捆死；反倒是直接用第一性原理、费曼学习法、奥卡姆剃刀、金字塔原理、二八法则、最小可行原则、交叉验证、消融实验与复利效应这 9 条经典原理，几个字就能唤出模型预训练学过的整套方法论，换多少代模型都管用。来源性质：一手。</p>
+<p>其中三条工程落地做法尤为值得团队直接照搬：一是「交叉验证」——写代码和验收必须分窗口，交给未参与实现的独立 Agent 评审并明确要求「不要看他的结论，完全独立分析」，防止 Agent 自己放宽标准甚至改测试过关；二是「消融实验」——AGENTS.md 与 Skill 越写越长时不要问模型哪条有用，而是定期逐条删除旧规则重跑，效果不变就直接删，强调几遍仍管不住的说明靠文字无效，直接改成脚本或 Hook 硬拦截；三是「二八法则 + 复利手册」——只对合主干、删数据、对外发消息等不可逆操作要求人工拍板，其余可回滚事项放手按推荐执行，同一纠正说过两次就写入复利手册跨模型复用。原帖见 <a href="https://x.com/Shijie_MiniMax/status/2137481852168368361" rel="noopener">@Shijie_MiniMax 原帖</a>。</p>
+</article>
+<article>
+<h3 class="serif">并行多 Agent 提速实战：把本地编译测试墙钟压到 20–30 秒，多 Agent 自动错开、省下几万块买顶配机</h3>
+<p>开发者 Baye（@waylybaye）分享了一条多 Agent 并行开发场景下的实操心得：此前以为本地编译速度已优化到头、想继续提速只能花几万元升级 M5 Ultra，但看到价格后选择回头继续抠工程细节——通过精简模拟器及逐项优化构建环节，最终把本地编译加测试的墙钟耗时压到了 20–30 秒。来源性质：一手。</p>
+<p>耗时跨过这一阈值后体感出现质变：多个并行运行的 Agent 在触发编译和测试时几乎可以完全错开，不再互相排队抢资源阻塞，直接省下数万元硬件升级支出。在多 Agent 成为常态的研发流程里，把单次构建与验证反馈环压短，往往比单纯堆高算力更能直接撬动并行吞吐。原帖见 <a href="https://x.com/waylybaye/status/2137452389171098053" rel="noopener">@waylybaye 原帖</a>。</p>
+</article>
+</div>
+<h2 class="dept">主要来源</h2>
+<div class="source">MiniMax Code 负责人复盘 Always-on Universal Agent 三步演进路线（官方一手） · X · @Ronny_MiniMax · 12月28日 11:33 GMT+8<br><a href="https://x.com/Ronny_MiniMax/status/2137391406998274337" rel="noopener">https://x.com/Ronny_MiniMax/status/2137391406998274337</a></div>
+<div class="source">2026 开放权重模型许可协议分化盘点（作者一手） · X · @paradite_ · 12月27日 21:21 GMT+8<br><a href="https://x.com/paradite_/status/2137177158619726176" rel="noopener">https://x.com/paradite_/status/2137177158619726176</a></div>
+<div class="source">魔搭发布商汤开源 SenseNova-Decision-4B 多模态模型（官方一手） · X · @ModelScope2022 · 12月28日 13:43 GMT+8<br><a href="https://x.com/ModelScope2022/status/2137424241511518633" rel="noopener">https://x.com/ModelScope2022/status/2137424241511518633</a></div>
+<div class="source">真实企业合同与扫描件本地多模型实测（作者一手） · X · @bandarbkhalid · 12月27日 16:43 GMT+8<br><a href="https://x.com/bandarbkhalid/status/2137107167341629900" rel="noopener">https://x.com/bandarbkhalid/status/2137107167341629900</a></div>
+<div class="source">GPT 6.3 Astra 持久模式 12 小时额度消耗实测（作者一手） · X · @waylybaye · 12月28日 16:12 GMT+8<br><a href="https://x.com/waylybaye/status/2137461733740679479" rel="noopener">https://x.com/waylybaye/status/2137461733740679479</a></div>
+<div class="source">Google Antigravity 一键部署全栈应用官方文档与条款核对（作者一手） · X · @I_tell_you____ · 12月27日 19:14 GMT+8<br><a href="https://x.com/I_tell_you____/status/2137145166708474235" rel="noopener">https://x.com/I_tell_you____/status/2137145166708474235</a></div>
+<div class="source">Rust Browser MCP 真实会话踩坑与动态包反噬复盘（作者一手） · X · @wasabi1029 · 12月27日 23:45 GMT+8<br><a href="https://x.com/wasabi1029/status/2137213164161044943" rel="noopener">https://x.com/wasabi1029/status/2137213164161044943</a></div>
+<div class="source">MiniMax Code 开发者半年上万条 Agent 对话复盘：9 条跨代经典原理（作者一手） · X · @Shijie_MiniMax · 12月28日 17:32 GMT+8<br><a href="https://x.com/Shijie_MiniMax/status/2137481852168368361" rel="noopener">https://x.com/Shijie_MiniMax/status/2137481852168368361</a></div>
+<div class="source">本地编译测试压到 20–30 秒让多并行 Agent 错开实测（作者一手） · X · @waylybaye · 12月28日 15:35 GMT+8<br><a href="https://x.com/waylybaye/status/2137452389171098053" rel="noopener">https://x.com/waylybaye/status/2137452389171098053</a></div>
+<div class="foot"><a href="../">往期目录</a><a href="#masthead">回到报头</a></div>
+</div>
+</body>
+</html>
