@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-29",
+    "weekday": "星期二",
+    "edition": "morning",
+    "path": "2026-12-29/morning.html",
+    "summary": "Anthropic 承认 Claude Desktop「Umber Finch」暗中采集系统信息并紧急关停；OpenAI Codex Cloud 上线手机端 iOS 应用实时预览；Artificial Analysis Tokedex 实测揭示同模型换 Harness 单任务成本差 1.4 倍；Microsoft Defender 拦不住 2 款主流 Agent 注入；Sand.ai 开源 482B 音视频模型 MAGI-2；agent-browser --observe 省 5–50 倍 Token；zerolang 形式化补丁提速 WASM 终端 1.6 倍；Firebase CLI 16 弃用 MCP Prompts 转向 Skills；Lauren Tan 3 个基础自治 Skill 与语音/低电量感知工作流。"
+  },
+  {
     "date": "2026-12-28",
     "weekday": "星期一",
     "edition": "evening",
