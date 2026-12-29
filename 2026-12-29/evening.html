@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日AI晚报｜2026年12月29日星期二</title>
+<style>
+:root{--bg:#fbfaf6;--fg:#1a1a1a;--muted:#555;--faint:#777;--rule:#c9c4b8;--subtle:#e3dfd5;--link:#1a1a1a;}
+@media (prefers-color-scheme: dark){:root{--bg:#151515;--fg:#e8e6e1;--muted:#aaa;--faint:#8f8f8f;--rule:#3a3a3a;--subtle:#2a2a2a;--link:#e8e6e1;}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",system-ui,sans-serif;line-height:1.7;font-size:16px}
+.page{max-width:76rem;margin:0 auto;padding:1.25rem 1rem 3rem}
+.serif{font-family:"Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC","SimSun",serif}
+.rule-double{border-top:1px solid var(--fg);border-bottom:1px solid var(--fg);height:5px}
+.rule-thick{border-top:2px solid var(--fg)}
+.rule-thin{border-top:1px solid var(--rule)}
+.nameplate{font-size:clamp(2.4rem,7vw,4.2rem);font-weight:600;line-height:1.15;letter-spacing:.18em;text-align:center;padding:1.05rem .18em 0.85rem 0;margin:0}
+.dateline{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.4rem 1rem;font-size:.85rem;color:var(--muted);padding:.5rem 0}
+.motto{font-size:.85rem;color:var(--faint);text-align:center;padding:.45rem 0;letter-spacing:.08em}
+.dept{font-size:1rem;font-weight:600;letter-spacing:.18em;text-align:center;margin:1.75rem 0 1rem;padding:.45rem 0;border-top:2px solid var(--fg);border-bottom:1px solid var(--rule)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,28rem),1fr));column-gap:1.75rem;row-gap:1.25rem;align-items:start}
+article{min-width:0;padding-bottom:1rem;border-bottom:1px solid var(--subtle)}
+h3{font-size:1.2rem;line-height:1.45;font-weight:600;margin:0 0 .55rem}
+p{margin:0 0 .7rem}
+.lead p{font-size:1.02rem}
+a{color:var(--link);text-decoration:underline;overflow-wrap:anywhere}
+.source{font-size:.85rem;color:var(--muted);margin:0 0 .65rem}
+.foot{margin-top:2rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 1rem;font-size:.85rem;color:var(--muted);border-top:1px solid var(--rule);padding-top:.75rem}
+.foot a{color:var(--muted)}
+.archive{list-style:none;padding:0;margin:0}
+.archive li{padding:.8rem 0;border-bottom:1px solid var(--subtle)}
+.archive .d{font-weight:600}
+.badge{display:inline-block;border:1px solid var(--rule);border-radius:3px;padding:0 .45em;font-size:.8rem;margin:0 .4rem;color:var(--muted)}
+.archive .s{color:var(--muted);font-size:.92rem;margin-top:.2rem}
+</style>
+</head>
+<body id="top">
+<div class="page">
+<header id="masthead">
+<div class="rule-double"></div>
+<h1 class="nameplate serif">每日AI晚报</h1>
+<div class="rule-thick"></div>
+<div class="dateline"><span>2026年12月29日星期二</span><span>晚刊</span><span>亚洲/香港时间（GMT+8）</span></div>
+<div class="rule-thin"></div>
+<div class="motto">只收录能核对到来源的消息</div>
+<div class="rule-double"></div>
+</header>
+<h2 class="dept">今日导读</h2><div class="lead">
+<p>要闻与基础设施方面，月之暗面正式在 Kimi API 上线 Kimi K3.2 Flash，提供 1M 上下文与原生图像/视频输入，缓存输入低至 $0.006/MTok；阶跃星辰推出面向数小时长时任务的桌面端工作区 Step Code Desktop，底层由 stepcode Harness 驱动并支持多子 Agent 并行改文件；摩尔线程在北京 MUSA 开发者大会发布 96GB 显存显卡 MTT S180 及支持 Windows 与 WSL 的 MUSA 6，但全程未公布售价与上市时间。</p>
+<p>模型架构与端侧落地层面，腾讯混元发布 Hypa，验证了直接复用 Claude Code、Codex 等 Coding Agent Harness 并仅封装 5 个极简机器人工具的路径，将 RoboDojo-Sim 与 RoboTwin 2.0 成功率从 34.0% 提至 64.7%、未知机器人任务翻倍至 46%；面壁智能展示了基于 MiniCPM-o 5.5 的掌上接待员 DeskGreeter，已在 737 款商品的智能家居展厅跑通实时视觉对话与拍照上新。</p>
+<p>工具拆解与一线工作流维度，开发者实测拆解 Codex Cloud 移动端 iOS 预览并非云端 macOS Runner，而是 x86 平台将 SwiftUI 编译为 Wasm；另有开发者复盘睡前给 Codex 派活却因 Computer Use 授权弹窗卡死一整夜的翻车教训；前端与本地化方向，不足 100MB 的 NeuTTS 与 Rust+Wasm 模型 Pokka Mini 已整合进开源阅读器 Sip；工作流侧则有 macOS 多 Worktree 装 sccache 将编译从 10 分钟压至 4 秒以内、3D 服装仿真跳过传统软件边界，以及一年期 AI 代码动效替代 AE 手搓的完整生产复盘。</p>
+</div>
+<h2 class="dept">AI 要闻</h2><div class="cols">
+<article>
+<h3 class="serif">月之暗面正式上线 Kimi K3.2 Flash API：1M 上下文、原生图视频输入，缓存输入低至 $0.006/MTok</h3>
+<p>月之暗面（@Kimi_Moonshot）于 12 月 29 日凌晨宣布 Kimi K3.2 Flash 正式登陆 Kimi API，定位快速且高性价比的编码、推理与智能体工作流场景，支持 1M Token 上下文窗口与原生图像、视频输入。来源性质：官方。</p>
+<p>公布的 API 价格为输入 $0.30/MTok、缓存输入 $0.006/MTok、输出 $1.20/MTok。其中缓存命中价格仅为常规输入的五十分之一，直指长上下文多轮 Agent 循环中反复读取代码库与历史对话的成本瓶颈，适合作为高并发子 Agent 或高频检索推理的底层执行模型。原帖见 <a href="https://x.com/Kimi_Moonshot/status/2137580165806903682" rel="noopener">@Kimi_Moonshot 原帖</a>。</p>
+</article>
+<article>
+<h3 class="serif">阶跃星辰发布桌面端长时开发工作区 Step Code Desktop：由 stepcode Harness 驱动，支持子 Agent 并行改文件</h3>
+<p>阶跃星辰（@StepFun_ai）推出桌面端开发工作区 Step Code Desktop，深度集成 Step 系列模型，主打持续运行数小时的复杂长时程开发任务；官方在回复中进一步确认，其桌面工作区底层由 stepcode Harness 驱动。来源性质：官方。</p>
+<p>产品机制上，Step Code Desktop 在主工作区持续维护长程上下文，同时调度多个子智能体（sub-agents）跨文件并行实施修改，并内置单条命令直接发布静态站点的能力；发布当日官方也在桌面端开放了限量免订阅的免费额度领取。原帖见 <a href="https://x.com/StepFun_ai/status/2137562420566806965" rel="noopener">@StepFun_ai 原帖</a> 与 <a href="https://x.com/StepFun_ai/status/2137570002790432837" rel="noopener">Harness 架构回复</a>。</p>
+</article>
+<article>
+<h3 class="serif">摩尔线程发布 96GB 显存显卡 MTT S180 与 MUSA 6：支持 Windows 与 WSL，但定价与上市时间悬而未决</h3>
+<p>摩尔线程于 12 月 29 日北京 MUSA 开发者大会正式发布全功能显卡 MTT S180，单卡显存达到 96GB（为 RTX 5090 的 3 倍）、显存带宽 920GB/s，现场展示三槽三风扇实物并演示了《黑神话：悟空》与《赛博朋克 2077》运行效果；同步发布的软件套件 MUSA 6 首次打通 Windows 与 WSL，缓解了以往国产卡接入本地推理框架必须切 Linux 折腾驱动的痛点。来源性质：一手。</p>
+<p>开发者 @lxfater 在现场参数梳理后算了一笔现实成本账：发布会全程未公布售价与上市时间，而买独立显卡还需自配主板、CPU 与电源。如果单卡卖到 3 万元以上，整机成本将直逼 46,999 元起步、标配 96GB 统一内存与 1.2TB/s 带宽且开箱即用的 Mac Studio M5 Ultra；只有将单卡定价压到 2 万元出头甚至更低，96GB 大显存叠加 Windows/WSL 兼容与 3A 游戏能力，对本地大模型玩家才具备实质吸引力。原帖见 <a href="https://x.com/lxfater/status/2137839697464324377" rel="noopener">@lxfater 原帖</a>。</p>
+</article>
+</div>
+<h2 class="dept">新模型与独立评测</h2><div class="cols">
+<article>
+<h3 class="serif">腾讯混元发布 Hypa：直接复用 Coding Agent Harness 与 5 个极简工具，机器人任务成功率从 34.0% 跃升至 64.7%</h3>
+<p>腾讯混元（@TencentHunyuan）公布物理世界智能体研究 Hypa（Hunyuan Physical Agent），提出一项反常识的工程路径：不单独训练一套与数字世界割裂的机器人智能，而是直接固定 Claude Code、Codex 等现有 Coding Agent Harness，仅将机器人的观测、状态与动作封装为 5 个极简工具接口，并让 Coding Agent 规模化构建仿真环境。来源性质：官方。</p>
+<p>实测数据显示，这一路径在 RoboDojo-Sim 与 RoboTwin 2.0 基准上将任务成功率从 34.0% 提升至 64.7%，在训练未见过的陌生机器人平台上也将成功率从 23% 翻倍至 46%。这一结果印证了 Coding Agent 与 Computer-Use Agent 已沉淀的推理、规划与长程工具调用脚手架，可以通过极薄的工具抽象直接向物理世界泛化。原帖见 <a href="https://x.com/TencentHunyuan/status/2137539261385826754" rel="noopener">@TencentHunyuan 原帖</a>。</p>
+</article>
+<article>
+<h3 class="serif">面壁智能 MiniCPM-o 5.5 端侧实战案例 DeskGreeter：掌上硬件在 737 款商品展厅落地实时视觉接待</h3>
+<p>面壁智能（@OpenBMB）展示了开发者 yangzhanyu1994 基于 MiniCPM-o 5.5 打造的掌上 AI 接待员 DeskGreeter，并在收录 737 款商品的智能家居展厅完成实测。来源性质：官方。</p>
+<p>系统采用分层降延迟设计：顾客在柜台驻足时由本地检测器唤醒，先播放缓存的 VoxCPM2 问候语，再由 MiniCPM-o 5.5 接管实时音视频对话。当顾客手持传感器离镜头过远时，设备会主动要求拿近；匹配成功后在 2.4 寸屏幕上展示对应商品实拍图供人工核对并播报价格，支持上下文连续追问。店主上新商品时，只需拍照并口述价格与库存，后端调用 MiniCPM-V 4.7 35B-A3B 提取可区分的视觉细节入库，跑通了小微实体店的低门槛多模态闭环。原帖见 <a href="https://x.com/OpenBMB/status/2137585029064868174" rel="noopener">@OpenBMB 原帖</a>。</p>
+</article>
+</div>
+<h2 class="dept">编程助手工具与额度</h2><div class="cols">
+<article>
+<h3 class="serif">拆解 Codex Cloud 移动端 iOS 预览底层机制：并非云端 macOS Runner，而是 x86 平台将 SwiftUI 编译为 Wasm</h3>
+<p>针对 OpenAI Codex Cloud 新上线的「无需 Xcode、在手机上实时预览 iOS 应用」功能，开发者 @waylybaye 实测拆解后指出，其底层并非外界期待的云端 macOS Runner，而是在 x86 服务器上把 SwiftUI 代码编译为 WebAssembly（Wasm）进行交互式预览。来源性质：一手。</p>
+<p>这一技术实现解释了为何云端能在非苹果硬件上低成本秒开 iOS 界面预览，但同时也划定了明确的能力边界：它更适合快速验证 SwiftUI 布局与基础交互原型，涉及完整原生 iOS 框架、真机硬件能力或最终打包上架时，仍离不开真实 macOS/Xcode 构建链路。原帖见 <a href="https://x.com/waylybaye/status/2137798518010241491" rel="noopener">@waylybaye 原帖</a>。</p>
+</article>
+<article>
+<h3 class="serif">过夜无人值守 Agent 翻车实录：额度刚重置，Codex 因一条 Computer Use 权限确认卡死一整夜</h3>
+<p>在 AntiGravity 与 Codex 额度重置后，开发者 @op7418 睡前给 Codex 布置了过夜开发任务，次日醒来却发现任务一行未跑——原因是执行中途弹出了一条 Computer Use 权限授权确认，无人点击导致整个会话彻夜挂起。来源性质：一手。</p>
+<p>这起典型的实战踩坑暴露了桌面端与 Computer Use Agent 在长时无人值守工作流中的关键短板：即便模型与额度足够支撑通宵执行，只要中途触发交互式权限弹窗且缺乏事前白名单预授权、超时降级或移动端异步推送审批机制，「睡前派活、醒来验收」就极易空转。原帖见 <a href="https://x.com/op7418/status/2137734497718428013" rel="noopener">@op7418 原帖</a>。</p>
+</article>
+</div>
+<h2 class="dept">前端与开源</h2><div class="cols">
+<article>
+<h3 class="serif">本地超轻量 TTS 模型实用化实测：不足 100MB 的 NeuTTS 与 Rust+Wasm 模型 Pokka Mini 落地开源阅读器 Sip</h3>
+<p>开发者 @vista8 实测并整合了两款超轻量本地语音合成（TTS）模型到其开源阅读器 Sip 中，印证端侧小模型正快速走向「够小、够快、直接可用」。来源性质：一手。</p>
+<p>其中离线模型 NeuTTS 体积不到 100MB，实测生成速度约为 M5 基准的 10 倍，音质可用（需在 Hugging Face 登录同意授权后获取权重）；另一款 Pokka Mini 采用 Rust 编写并支持编译为 WebAssembly（Wasm），天然适配浏览器与跨平台客户端。作者坦言两者音质目前仍不及豆包等云端商业模型，但已足以零 API 费用满足长文朗读需求，为前端与桌面应用内置离线语音能力提供了可行方案。原帖见 <a href="https://x.com/vista8/status/2137736564067451099" rel="noopener">@vista8 原帖</a> 与 <a href="https://x.com/vista8/status/2137571187857469549" rel="noopener">NeuTTS 实测原帖</a>。</p>
+</article>
+</div>
+<h2 class="dept">Agent 工作流</h2><div class="cols">
+<article>
+<h3 class="serif">Mac 多 Worktree 并行编码提速与模型体感对比：装上 sccache 后编译从 10 分钟压到 4 秒以内</h3>
+<p>在多 Agent 配合 Git Worktree 并行开发的日常实践中，每个独立目录重复触发全量编译往往成为最耗时的瓶颈。开发者 @vista8 在 macOS 环境下引入编译缓存工具 sccache 后实测，Worktree 代码编译耗时直接从 10 分钟降至不到 4 秒，大幅压缩了并行验证循环的等待时间。来源性质：一手。</p>
+<p>同帖中他也分享了近期主力编码模型的真实体感：实际写代码时仍倾向使用 Gemini Neon 或 Opus 5.6，而 Astra 6.3 节奏偏拖沓且经常理解错需求，更让人头疼的是其在 follow-up 提示词里又显示自己其实明白原意。对高频并行跑 Agent 的团队而言，把基础设施的编译缓存打通，与按任务选对响应干脆的模型同等重要。原帖见 <a href="https://x.com/vista8/status/2137819027703730199" rel="noopener">@vista8 原帖</a>。</p>
+</article>
+<article>
+<h3 class="serif">跳过 Computer Use 操控传统软件：从 3D 服装纱线仿真看「上层软件边界消融」与物理制造瓶颈</h3>
+<p>开发者 @turingou 结合近期 3D 物理仿真进展提出一线观察：服装仿真等垂直领域已不再局限于用 Computer Use 去模拟人类操作传统专业软件，而是开始绕过上层软件界面，直接下沉到底层引擎从纱线级物理规律生成布料仿真。来源性质：一手。</p>
+<p>他同时指出了现实中的硬约束：在仿真与真实制造之间，由于 AI 短期内还无法接管大型自动化横机与核心裁缝部门，大量人工重复环节短期难以替代。正因为下游制造瓶颈暂时打不通，上游大量设计需求反而加速绕过传统 GUI 软件、直连底层编解码引擎——这也提示做 Agent 产品时，除了用 Computer Use 适配旧界面，更值得思考哪些场景会直接消解上层软件边界。原帖见 <a href="https://x.com/turingou/status/2137819372349718557" rel="noopener">@turingou 原帖</a>。</p>
+</article>
+<article>
+<h3 class="serif">一年期 AI 短视频生产工作流复盘：用 AI 代码动效替代 AE 手搓，把 1.5 分钟产能拉到 4–5 分钟并明确人机分工</h3>
+<p>内容创作者兼开发者 @Khazix0918 发布长文，完整复盘了团队折腾一年的 AI 辅助短视频生产流水线。最直观的效率变化是：一年前制作一条 1 分半的视频，一天做完已是极限；如今同类型 4–5 分钟视频有时一天就能极限完工。核心提速点并非全面换用 AI 生视频，而是把过去在 AE 里耗时最长的手搓动效，绝大部分改由 AI 直接写代码生成，甚至做产品教程时连录屏环节都省掉了。来源性质：一手。</p>
+<p>在人机分工上，团队沉淀出清晰的四类画面边界：观点表达与情绪过渡坚持真人口播；涉及产品真实外观、结构与使用表现的事实佐证一律实拍；烘托氛围的空镜与概念小故事交给 AI 视频模型；技术原理、产品操作演示与数据可视化则全部走代码动效。此外，尽管粗剪完全可以交给 AI，团队仍坚持人工粗剪一遍，借此重新校对整篇脚本的情绪起伏、留白与删减节奏。原帖见 <a href="https://x.com/Khazix0918/status/2137783884465201645" rel="noopener">@Khazix0918 长文原帖</a>。</p>
+</article>
+</div>
+<h2 class="dept">主要来源</h2>
+<div class="source">Kimi K3.2 Flash 正式上线 Kimi API（1M 上下文与定价公布，官方） · X · @Kimi_Moonshot · 12月29日 00:03 GMT+8<br><a href="https://x.com/Kimi_Moonshot/status/2137580165806903682" rel="noopener">https://x.com/Kimi_Moonshot/status/2137580165806903682</a></div>
+<div class="source">阶跃星辰发布长时开发桌面工作区 Step Code Desktop（官方） · X · @StepFun_ai · 12月28日 22:52 GMT+8<br><a href="https://x.com/StepFun_ai/status/2137562420566806965" rel="noopener">https://x.com/StepFun_ai/status/2137562420566806965</a></div>
+<div class="source">阶跃星辰确认 stepcode 为桌面工作区底层 Harness（官方） · X · @StepFun_ai · 12月28日 23:22 GMT+8<br><a href="https://x.com/StepFun_ai/status/2137570002790432837" rel="noopener">https://x.com/StepFun_ai/status/2137570002790432837</a></div>
+<div class="source">摩尔线程 MTT S180 96GB 显卡与 MUSA 6 发布参数及本地算力成本对比（一手） · X · @lxfater · 12月29日 17:14 GMT+8<br><a href="https://x.com/lxfater/status/2137839697464324377" rel="noopener">https://x.com/lxfater/status/2137839697464324377</a></div>
+<div class="source">腾讯混元发布 Hypa：复用 Coding Agent Harness 拓展物理世界智能体（官方） · X · @TencentHunyuan · 12月28日 21:20 GMT+8<br><a href="https://x.com/TencentHunyuan/status/2137539261385826754" rel="noopener">https://x.com/TencentHunyuan/status/2137539261385826754</a></div>
+<div class="source">面壁智能 MiniCPM-o 5.5 端侧掌上接待员 DeskGreeter 展厅实战（官方） · X · @OpenBMB · 12月29日 00:22 GMT+8<br><a href="https://x.com/OpenBMB/status/2137585029064868174" rel="noopener">https://x.com/OpenBMB/status/2137585029064868174</a></div>
+<div class="source">Codex Cloud iOS 实时预览底层机制拆解：x86 将 SwiftUI 编译为 Wasm（一手） · X · @waylybaye · 12月29日 14:30 GMT+8<br><a href="https://x.com/waylybaye/status/2137798518010241491" rel="noopener">https://x.com/waylybaye/status/2137798518010241491</a></div>
+<div class="source">Codex 过夜任务因 Computer Use 授权弹窗挂起一整夜复盘（一手） · X · @op7418 · 12月29日 10:16 GMT+8<br><a href="https://x.com/op7418/status/2137734497718428013" rel="noopener">https://x.com/op7418/status/2137734497718428013</a></div>
+<div class="source">本地超轻量 TTS 模型 NeuTTS 与 Rust+Wasm 模型 Pokka Mini 整合进开源阅读器 Sip（一手） · X · @vista8 · 12月29日 10:24 GMT+8<br><a href="https://x.com/vista8/status/2137736564067451099" rel="noopener">https://x.com/vista8/status/2137736564067451099</a></div>
+<div class="source">Mac 多 Worktree 开发引入 sccache 编译从 10 分钟降至 4 秒内与模型实测体感（一手） · X · @vista8 · 12月29日 15:52 GMT+8<br><a href="https://x.com/vista8/status/2137819027703730199" rel="noopener">https://x.com/vista8/status/2137819027703730199</a></div>
+<div class="source">从 3D 服装纱线仿真看跳过 Computer Use 与软件边界消融（一手） · X · @turingou · 12月29日 15:53 GMT+8<br><a href="https://x.com/turingou/status/2137819372349718557" rel="noopener">https://x.com/turingou/status/2137819372349718557</a></div>
+<div class="source">一年期 AI+短视频全套生产工作流复盘长文（一手） · X · @Khazix0918 · 12月29日 13:32 GMT+8<br><a href="https://x.com/Khazix0918/status/2137783884465201645" rel="noopener">https://x.com/Khazix0918/status/2137783884465201645</a></div>
+<div class="foot"><a href="../">往期目录</a><a href="#masthead">回到报头</a></div>
+</div>
+</body>
+</html>
