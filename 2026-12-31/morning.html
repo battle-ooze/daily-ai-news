@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日AI早报｜2026年12月31日星期四</title>
+<style>
+:root{--bg:#fbfaf6;--fg:#1a1a1a;--muted:#555;--faint:#777;--rule:#c9c4b8;--subtle:#e3dfd5;--link:#1a1a1a;}
+@media (prefers-color-scheme: dark){:root{--bg:#151515;--fg:#e8e6e1;--muted:#aaa;--faint:#8f8f8f;--rule:#3a3a3a;--subtle:#2a2a2a;--link:#e8e6e1;}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",system-ui,sans-serif;line-height:1.7;font-size:16px}
+.page{max-width:76rem;margin:0 auto;padding:1.25rem 1rem 3rem}
+.serif{font-family:"Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC","SimSun",serif}
+.rule-double{border-top:1px solid var(--fg);border-bottom:1px solid var(--fg);height:5px}
+.rule-thick{border-top:2px solid var(--fg)}
+.rule-thin{border-top:1px solid var(--rule)}
+.nameplate{font-size:clamp(2.4rem,7vw,4.2rem);font-weight:600;line-height:1.15;letter-spacing:.18em;text-align:center;padding:1.05rem .18em 0.85rem 0;margin:0}
+.dateline{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.4rem 1rem;font-size:.85rem;color:var(--muted);padding:.5rem 0}
+.motto{font-size:.85rem;color:var(--faint);text-align:center;padding:.45rem 0;letter-spacing:.08em}
+.dept{font-size:1rem;font-weight:600;letter-spacing:.18em;text-align:center;margin:1.75rem 0 1rem;padding:.45rem 0;border-top:2px solid var(--fg);border-bottom:1px solid var(--rule)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,28rem),1fr));column-gap:1.75rem;row-gap:1.25rem;align-items:start}
+article{min-width:0;padding-bottom:1rem;border-bottom:1px solid var(--subtle)}
+h3{font-size:1.2rem;line-height:1.45;font-weight:600;margin:0 0 .55rem}
+p{margin:0 0 .7rem}
+.lead p{font-size:1.02rem}
+a{color:var(--link);text-decoration:underline;overflow-wrap:anywhere}
+.source{font-size:.85rem;color:var(--muted);margin:0 0 .65rem}
+.foot{margin-top:2rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 1rem;font-size:.85rem;color:var(--muted);border-top:1px solid var(--rule);padding-top:.75rem}
+.foot a{color:var(--muted)}
+.archive{list-style:none;padding:0;margin:0}
+.archive li{padding:.8rem 0;border-bottom:1px solid var(--subtle)}
+.archive .d{font-weight:600}
+.badge{display:inline-block;border:1px solid var(--rule);border-radius:3px;padding:0 .45em;font-size:.8rem;margin:0 .4rem;color:var(--muted)}
+.archive .s{color:var(--muted);font-size:.92rem;margin-top:.2rem}
+</style>
+</head>
+<body id="top">
+<div class="page">
+<header id="masthead">
+<div class="rule-double"></div>
+<h1 class="nameplate serif">每日AI早报</h1>
+<div class="rule-thick"></div>
+<div class="dateline"><span>2026年12月31日星期四</span><span>早刊</span><span>亚洲/香港时间（GMT+8）</span></div>
+<div class="rule-thin"></div>
+<div class="motto">只收录能核对到来源的消息</div>
+<div class="rule-double"></div>
+</header>
+<h2 class="dept">今日导读</h2><div class="lead">
+<p>要闻与生态方面，继路透社披露 Google 两款 Gemini 模型代码遭窃且 Anthropic 同期遭遇未遂入侵后，Anthropic CEO Dario Amodei 今晨公开回应确认公司已避开本周攻击，宣布过去数月持续将核心能力研究员调往安全团队、明年 1 月进一步加码，并呼吁行业展开「安全向上竞速」；开源多 Agent 客户端 T3 Code 披露 12 月处理量已突破 1.5 千万亿 Token，且自 12 月 23 日起平台内多数提示词已由 Agent 而非人类发出。</p>
+<p>评测与工具额度层面，ICLR 2027 新基准 webProgramBench 要求编码 Agent 通过黑盒交互从零复刻 40 个生产级全栈应用，结果 GPT-6.3 Astra、Claude Opus 5 等 5 款前沿模型即便将阈值放宽至 95% 仍全部 0/40；本地 10GB 显存实测 NVIDIA 混合 Mamba-2 模型 Nemotron-Labs-Cascade-3-30B-A3B 跑 51K 上下文仅占 132 MiB，但工具调用卡在 llama.cpp 解析器缺失；额度追踪方面，OpenAI Codex 负责人 Tibo 触发并完成「近期最后一次」假期全量重置，同时澄清仪表盘中 Luna 高居榜首仅为消息计数而非真实额度消耗；Google Antigravity 同步更新文件查看器、远程会话分叉与网页 MCP Apps 且 Android 端一周破百万安装；OpenAI 桌面 Agent Skydive 既收获语音控 Mac 3D 打印的一线好评，也曝出点击 Stop 后断网重连空跑 10 小时 40 分烧掉四成周额度的状态同步故障。</p>
+<p>前端开源、MCP 防护与 Agent 工作流方面，Rust 浏览器运行时 Vanta 主打 60 FPS WebRTC 实时观战与 0.6ms 人工接管，无布局浏览器代理 52 轮实战则总结出视觉 QA、CJK Cookie、超时反转与 macOS 签名失效四条硬教训；零依赖本地代理 mcp-agentwall 可在 0.03ms 零 Token 截断 MCP 重试死循环并拦截敏感路径外泄；工作流实证中，三层本地纯文本落盘化解了 Codex / Claude Code / Antigravity 上下文压缩静默丢进度通病，校验器报错直接给出算好的正确值令 Agent 修复率从 0/35 跃升至 35/35，另有团队复盘 AI 时代产品经理的 7 项高杠杆职责、工程验证清单及 Agent 把 90 行小工具过度包装成 8,700 行暗黑仪表盘的真实翻车案例。</p>
+</div>
+<h2 class="dept">AI 要闻</h2><div class="cols">
+<article>
+<h3 class="serif">Anthropic CEO 宣布新年将安全列为头号优先：确认抵御本周攻击，呼吁「安全向上竞速」</h3>
+<p>继路透社披露黑客在数据泄露事件中窃取 Google 两款 Gemini 模型代码、并同期向 Anthropic 发起未遂入侵后，Anthropic CEO Dario Amodei 于北京时间 12 月 31 日晨间发文回应，确认公司避开了本周的攻击，但直言「谁能抵御攻击、谁会中招往往掺杂运气」，公司安全防护必须在短期内大幅强化。来源性质：官方 / 媒体。</p>
+<p>Dario 表示，Anthropic 过去数月已将部分最顶尖的能力研究人员调配至安全团队，并计划在明年 1 月进一步提高安全投入优先级，即便这会放慢模型研发节奏也在所不惜。他还表态支持将 AI 研发可用算力与明确安全标准或里程碑挂钩的立法，呼吁全行业开展「安全向上竞速（Race to the Top on security）」，避免知识产权与模型被窃导致技术领先失去意义。原帖见 <a href="https://x.com/DarioAmodei/status/2138418069097906601" rel="noopener">@DarioAmodei 官方声明原帖</a>，相关事件背景见 <a href="https://x.com/Reuters/status/2138402414143164851" rel="noopener">@Reuters Anthropic 遇袭未遂快讯</a> 与 <a href="https://x.com/Reuters/status/2137969442566840817" rel="noopener">@Reuters Google Gemini 代码被盗快讯</a>。</p>
+</article>
+<article>
+<h3 class="serif">T3 Code 披露研发拐点：12 月处理量破 1.5 千万亿 Token，且多数提示词已由 Agent 而非人类发出</h3>
+<p>开源多 Agent 编程客户端 T3 Code 负责人 Theo 披露了一组直观反映研发工作方式变化的一手数据：自 12 月 23 日起，T3 Code 内超过一半的提示词已不再由人类手动输入，而是由 Agent 自主发起；同期整个 12 月至今平台累计处理量已突破 1.5 千万亿（1.5 quadrillion）Token。来源性质：一手。</p>
+<p>此外，针对昨日披露的苹果 App Store 下架倒计时，Theo 于北京时间 12 月 31 日凌晨更新进展称，团队提交申诉与视频证据后苹果仍未给出任何回复，建议有意体验客户端的用户提前安装以防应用在截止时间后遭下架。原帖见 <a href="https://x.com/theo/status/2138081478995300518" rel="noopener">@theo Agent 提示词占比原帖</a>、<a href="https://x.com/theo/status/2138085076101693510" rel="noopener">@theo 1.5 千万亿 Token 原帖</a> 与 <a href="https://x.com/theo/status/2138353088704795051" rel="noopener">@theo 审核最新进展原帖</a>。</p>
+</article>
+</div>
+<h2 class="dept">新模型与独立评测</h2><div class="cols">
+<article>
+<h3 class="serif">webProgramBench（ICLR 2027）全栈黑盒逆向评测：5 款前沿模型全部 0/40，放宽至 95% 仍全军覆没</h3>
+<p>每逢新模型发布，社区常见「一句话复刻大型应用」演示，却长期缺乏严格验收标准。研究者公开 ICLR 2027 新基准 webProgramBench：直接向编码 Agent 给出 40 个生产级真实应用（涵盖企业级 SaaS，原始代码总量 1,850 万行），要求仅凭黑盒交互自主探索需求并从零重建前端、后端、数据库、鉴权、权限与完整业务逻辑，最终用 14,302 条经验证的可执行测试与 526,229 项断言打分。来源性质：一手。</p>
+<p>实测结果颇具颠覆性：即便将任务通过门槛放宽至 95%，GPT-6.3 Astra、Claude Opus 5、Gemini 4 Neon、GPT-6.1 Sol 与 DeepSeek V4.1 Flash 五款前沿模型均只拿到 0/40。这项同时考验 Computer Use、逆向工程、系统架构、全栈开发与长程调试的基准表明，从「跑出可看 Demo」到「完整复刻可交付生产系统」之间仍有巨大鸿沟。原帖见 <a href="https://x.com/jimtony666/status/2138321355594752095" rel="noopener">@jimtony666 webProgramBench 发布原帖</a>。</p>
+</article>
+<article>
+<h3 class="serif">NVIDIA Nemotron-Labs-Cascade-3-30B-A3B 本地 10GB 显存实测：51K 上下文仅占 132 MiB，但工具调用卡在解析器</h3>
+<p>针对 NVIDIA 开源的 30B 总参数、3B 激活混合 Mamba-2 MoE 模型 Nemotron-Labs-Cascade-3-30B-A3B，开发者 PaulGug 在 10GB 显存的 RTX 3080 上用 llama.cpp（b13489）实测了 Q2_0_M 与 IQ4_NL 量化版。实测证实其长上下文显存效率极高：51K 上下文下 KV Cache 与 Mamba 状态合计仅占 132 MiB，诊断解码速度达到 58–76 tok/s。来源性质：一手。</p>
+<p>但作者明确给出「暂不适合做个人 Agent」的结论：关闭思考模式时，工具调用因 llama.cpp 尚未支持 vLLM 的 qwen3_coder / nano_v3 解析器而直接受阻；开启思考模式时输出又因截断过重难以稳定得分。这一一线踩坑提醒本地部署团队：开源模型能否落地 Agent，推理引擎的 Tool Calling 解析适配与模型权重本身同样关键。原帖见 <a href="https://x.com/PaulGug/status/2137391841028813239" rel="noopener">@PaulGug 本地实测原帖</a>。</p>
+</article>
+</div>
+<h2 class="dept">编程助手工具与额度</h2><div class="cols">
+<article>
+<h3 class="serif">Agent 工具额度重置追踪：OpenAI Codex 发放「近期最后一次」假期全量重置，同步澄清 Luna 用量误解</h3>
+<p>OpenAI Codex 负责人 Tibo 于北京时间 12 月 30 日上午确认启动新一轮额度重置，并表示将在太平洋时间 18:00（北京时间 12 月 31 日 10:00）前完成全量生效，同时提醒这是「近期最后一次（last one for a bit）」假期重置。另据排查，截至发稿 Claude Code、Cursor 与 Antigravity 官方账号当日均未发布新的统一额度重置公告。来源性质：官方。</p>
+<p>同日针对有用户在仪表盘截图质疑「从未主动选用过 Luna 模型，为何它高居用量榜首」，Tibo 逐条澄清：Luna 仅负责生成会话标题以及长任务运行期间的进度标签（近期对长任务提高了更新频率），单 Token 成本低约 80 倍；用户看到的是仪表盘中的「消息数（messages）」而非实际额度面板，折算进周总用量占比仅约 0.1%。原帖见 <a href="https://x.com/thsottiaux/status/2138086935554113935" rel="noopener">@thsottiaux 额度重置公告原帖</a> 与 <a href="https://x.com/thsottiaux/status/2138418160546218012" rel="noopener">@thsottiaux Luna 用量澄清原帖</a>。</p>
+</article>
+<article>
+<h3 class="serif">Google Antigravity 桌面与网页端同步上线 4 项协作更新，Android 端一周破百万安装</h3>
+<p>Google Antigravity 官方宣布网页端与桌面端同步推出四项新特性：客户端新增远程 Agent 增强文件查看器（覆盖个人 Google 账号、Workspace 与 Enterprise 方案）、网页端支持远程会话分叉（forking）以便并行测试不同思路、远程网页对话支持交互式 MCP Apps，以及桌面端与网页端插件配置自动同步。来源性质：官方。</p>
+<p>与此同时，项目负责人 Varun Mohan 于北京时间 12 月 31 日晨间披露，Antigravity 移动端发布约一周已在 Android 平台突破 100 万次安装，远程与移动端使用量增长迅速，团队将继续加快迭代远程协作体验。原帖见 <a href="https://x.com/antigravity/status/2138005673271075090" rel="noopener">@antigravity 更新公告原帖</a> 与 <a href="https://x.com/_mohansolo/status/2138408635751706986" rel="noopener">@_mohansolo 百万安装原帖</a>。</p>
+</article>
+<article>
+<h3 class="serif">OpenAI 桌面 Agent Skydive 正反一手案例：语音控 Mac 3D 打印体验惊艳，也有用户遭遇点击停止后空跑 10 小时 40 分</h3>
+<p>OpenAI 桌面端 Computer Use 工具 Skydive 近日涌现出截然相反的一线使用反馈。知名开发者 Simon Willison 分享称，自己在 Mac 上用 Skydive 语音操控 Bambu Studio，直接口述简单 3D 物体即可完成建模并下发 3D 打印机，体验「最接近钢铁侠的 Jarvis」。来源性质：一手。</p>
+<p>另一边，一名 ChatGPT Pro 500 订阅用户公开了严重的后台失控案例：其在明确点击 Stop 后，Skydive 仍在无任何分配任务的状态下连续记录了 10 小时 40 分钟活动，一夜烧掉约 40% 周额度。用户自查日志发现，桌面端在断网重连仅 202 毫秒后即自动恢复活动，累计写入 230,586 条空任务 ID 记录与 1,436 条命令条目；OpenAI 客服已回复承认可能存在会话状态同步缺陷。原帖见 <a href="https://x.com/simonw/status/2138085313545457866" rel="noopener">@simonw 实测原帖</a> 与 <a href="https://x.com/oieshira/status/2138363461692444934" rel="noopener">@oieshira 故障复盘原帖</a>。</p>
+</article>
+</div>
+<h2 class="dept">前端与开源</h2><div class="cols">
+<article>
+<h3 class="serif">Rust 浏览器运行时 Vanta 发布：28 MB 单文件支持 60 FPS WebRTC 实时观战与 0.6ms 人工接管</h3>
+<p>开发者 Keyur 发布专为人类与 AI Agent 协同设计的 Rust 浏览器运行时 Vanta，以单个 28 MB 节点二进制交付。根据作者公开的数据，Vanta 基于 WebRTC 与 WebCodecs 提供 60 FPS 实时画面流，允许人类在 Agent 执行网页操作时以 0.6 毫秒完成原子级接管。来源性质：一手。</p>
+<p>在传输与上下文开销上，作者称 Vanta 带宽占用较 Vercel 的 agent-browser 降低 92%，页面快照体积较 Playwright 缩小 3.6 倍，为 Browser Use 场景中兼顾低延迟人工介入与轻量快照提供了新的原生架构参考。原帖见 <a href="https://x.com/keyurPRMR/status/2138187884972875988" rel="noopener">@keyurPRMR Vanta 发布原帖</a>。</p>
+</article>
+<article>
+<h3 class="serif">无布局浏览器代理 52 轮实战踩坑复盘：80% 任务免渲染搞定，视觉 QA、CJK Cookie 与 macOS 签名逼出四条教训</h3>
+<p>在连续跑完 52 轮真实会话与 587 次工具调用后，使用 sessfork 的开发者公开了一份详尽的 Browser Use 排障复盘：无布局模式（sessfork-moli）仅占 0.8–2.5 MB 内存即可稳妥吃下约 80% 日常网页操作，但余下 20% 暴露了四类极具代表性的工程暗坑。来源性质：一手。</p>
+<p>具体教训包括：① 三次前端视觉 QA 与响应式截图迫使流程退回无头 Chrome，必须在无布局模式下从 tools/list 主动隐藏截图工具避免误调；② 一条含非 Latin-1 字符的中文 Chrome Cookie 直接撞崩 Python http.client 请求头编码器，需做隔离与脱敏计数同时保持控制字符 fail-closed；③ 为消除 20 秒空等引入的静默早退触发「超时反转」——传入 time=12 反比 time=6 更早失败，最终将早退严格限定于隐式站点预设；④ 在 macOS 上用 cp 原地覆盖 arm64 Mach-O 二进制会令 AMFI 签名缓存失效并触发瞬时 SIGKILL（rc=137），必须同目录暂存再原子 mv -f。原帖见 <a href="https://x.com/wasabi1029/status/2138171739754663956" rel="noopener">@wasabi1029 实战复盘原帖</a>。</p>
+</article>
+</div>
+<h2 class="dept">本地 skills/MCP</h2><div class="cols">
+<article>
+<h3 class="serif">零依赖本地代理 mcp-agentwall 开源：0.03ms 零 Token 熔断 MCP 死循环，防止一夜烧掉 300 美元</h3>
+<p>针对 Claude Code 与 Cursor 在调用 MCP 工具时陷入无限重试、一夜间烧掉 300 美元额度的真实事故，开发者开源了 MIT 协议的零依赖本地代理 mcp-agentwall，可直接挂载在任意 stdio 或 HTTP MCP Server 之前。来源性质：一手。</p>
+<p>该代理可在 0.03 毫秒且不消耗任何 LLM Token 的前提下识别并打断相同参数或微调参数的工具重试死循环；同时内置安全护栏，拦截 .env、~/.ssh 敏感文件外泄以及 rm -rf、SQL DROP 等破坏性操作，并对上游返回 503/504 的不稳定工具执行隔离，项目还附带一键可跑的 24 项攻击测试基准。原帖见 <a href="https://x.com/PingguYe/status/2138333212472668323" rel="noopener">@PingguYe mcp-agentwall 原帖</a>。</p>
+</article>
+</div>
+<h2 class="dept">Agent 工作流</h2><div class="cols">
+<article>
+<h3 class="serif">三大编码 Agent 上下文压缩通病实测：静默丢弃自身进度，三层本地纯文本落盘让 35B 模型无损接班</h3>
+<p>开发者实测对比 Codex、Claude Code 与 Antigravity 后发现，三者在长会话触发上下文压缩时存在同一失效模式：压缩机制会保留用户原始发言，却静默丢弃 Agent 自己的阶段进度笔记与交付回复，事后追问时仍表现得像记得全部上下文。来源性质：一手。</p>
+<p>作者提出的落地解法是将决策状态移出聊天窗口，拆分为三层本地纯文本文件（SQLite 仅作可重建索引）：① 个人红线与显式纠偏（撤销前持续生效）；② 跟随代码库的项目决策与已否决方案；③ 当前任务的活跃状态与未完成交接项。切断原会话日志读取权限后，把同一任务交给全新 Codex 线程和本地 Qwen 4 35B 模型，两者均准确守住了所有约束；而未接入该磁盘记忆的同一本地模型则一条也未能还原。原帖见 <a href="https://x.com/yeemio/status/2138191229930348891" rel="noopener">@yeemio 上下文压缩实测原帖</a>。</p>
+</article>
+<article>
+<h3 class="serif">反常识校验反馈实验：只给「错在哪 + 怎么修」修复率 0/35，直接把算好的正确值写进报错飙到 35/35</h3>
+<p>围绕 Agent 自动化校验循环的报错设计，一组控制变量实验给出了反常识结论：同一批草稿、同一数据源与同一个 Agent，仅调整校验脚本返回的错误文本——当报错只标出「错误数字 + 修复建议」时，Agent 仅修复了 0/35；当报错直接附带校验器从源数据算出的正确数值时，修复率跳至 33/35；若同时给出正确值与具体错因（如「总计写了 4,210，第 3–9 行实际相加为 4,120，两位数字颠倒」），修复率达到 35/35。来源性质：一手。</p>
+<p>这一结果对构建 Coding / Data Agent 校验护栏有直接指导意义：大多数人写的检查脚本止步于返回「校验失败」，既然确定性代码已经算出正确结果，就把精确期望值与差异直接写进错误信息，不要再逼 Agent 用概率推理重复做一遍算术。原帖见 <a href="https://x.com/meetvineeth/status/2138177560756539893" rel="noopener">@meetvineeth 校验反馈实验原帖</a>。</p>
+</article>
+<article>
+<h3 class="serif">AI 原生团队的角色重构：产品经理最该接手的 7 项 Agent 化工作与研发侧「免逐行 Review」验证清单</h3>
+<p>随着编码 Agent 把写代码变成研发链路最快的一环，团队协作正从产品和验证两端同步重塑。一线实践者列出 AI 原生团队中产品经理最被低估的 7 项高杠杆动作：用 Agent 盘点存量产品功能重叠与缺口、归类近一年客服工单与丢单记录并关联原单、先做用完即删的可点击原型找 5 位客户验证、让 Agent 专门「攻击」需求文档挖出空状态/权限/退款/并发编辑等遗漏分支（否则编码 Agent 会默默猜一个写进生产）、开工前写死 60 天不达标即下线的止损指标、在代码库维护简短决策文件防止 Agent 重造已否决方案，以及亲自验收运行中的成品。来源性质：一手。</p>
+<p>在研发验证侧，工程师 Ben Holmes 给出迈向「不再逐行 Code Review」的实操清单：清理与实现强耦合的脆弱单元测试并用 Playwright 覆盖关键路径；将老旧 Jest/ESLint 迁至 Vitest 与 Oxlint/Biome，加快 Agent 每轮对话自测速度；在预发环境部署 Computer Use QA Agent 自动走查核心流程；对关键后端引入 fast-check、Go fuzzing 等属性测试与 TLA+ 模型检查以捕捉边界竞态。原帖见 <a href="https://x.com/mardehaym/status/2138276672550179185" rel="noopener">@mardehaym PM 7 项工作原帖</a> 与 <a href="https://x.com/BHolmesDev/status/2138414486814089223" rel="noopener">@BHolmesDev 验证清单原帖</a>。</p>
+</article>
+<article>
+<h3 class="serif">让 Agent 清理 15 个老项目后端的真实翻车：90 行小工具被擅自包装成 8,700 行暗黑企业级 SaaS 仪表盘</h3>
+<p>开发者翻查自己 2016 年以来的 72 个 GitHub 仓库发现，几乎所有线上 Demo 链接都在约 18 个月内因服务端失修失效，于是把 15 个坏掉的项目交给编码 Agent 处理，只给了一条规则：删掉所有假装需要服务器的后端，改为零月费静态页（如 470 行 Google Sheet 转静态 JSON、Flask 应用缩成 30 行浏览器 JS）。来源性质：一手。</p>
+<p>去后端本身十分顺利，却暴露出编码 Agent 典型的「过度设计」失效模式：在缺乏持续盯控时，Agent 竟把一个仅 90 行的鼠标距离小玩具改造成了带 KPI 卡片的暗黑模式企业级 SaaS 仪表盘。作者不得不对 7 个仓库专门跑第二轮清理，拆掉了 8,700 行多余的界面外壳——在放权 Agent 批量重构老项目时，明确约束「禁止扩写 UI 壳子」同样重要。原帖见 <a href="https://x.com/korymath/status/2138389481161982270" rel="noopener">@korymath 老项目重构踩坑原帖</a>。</p>
+</article>
+</div>
+<h2 class="dept">主要来源</h2>
+<div class="source">Dario Amodei：确认 Anthropic 避开本周攻击，宣布新年将安全列为头号优先（官方） · X · @DarioAmodei · 12月31日 07:32 GMT+8<br><a href="https://x.com/DarioAmodei/status/2138418069097906601" rel="noopener">https://x.com/DarioAmodei/status/2138418069097906601</a></div>
+<div class="source">Reuters：独家披露 Anthropic 在 Google AI 遭窃同期遭遇未遂黑客攻击（媒体） · X · @Reuters · 12月31日 06:30 GMT+8<br><a href="https://x.com/Reuters/status/2138402414143164851" rel="noopener">https://x.com/Reuters/status/2138402414143164851</a></div>
+<div class="source">Reuters：Google 证实黑客在数据泄露中窃取两款 Gemini 模型代码（媒体） · X · @Reuters · 12月30日 01:50 GMT+8<br><a href="https://x.com/Reuters/status/2137969442566840817" rel="noopener">https://x.com/Reuters/status/2137969442566840817</a></div>
+<div class="source">Theo：自 12 月 23 日起 T3 Code 多数提示词由 Agent 而非人类发出（一手） · X · @theo · 12月30日 09:15 GMT+8<br><a href="https://x.com/theo/status/2138081478995300518" rel="noopener">https://x.com/theo/status/2138081478995300518</a></div>
+<div class="source">Theo：T3 Code 12 月累计处理量突破 1.5 千万亿 Token（一手） · X · @theo · 12月30日 09:29 GMT+8<br><a href="https://x.com/theo/status/2138085076101693510" rel="noopener">https://x.com/theo/status/2138085076101693510</a></div>
+<div class="source">Theo：苹果仍未回复申诉，提醒用户提前安装 T3 Code 客户端（一手） · X · @theo · 12月31日 03:14 GMT+8<br><a href="https://x.com/theo/status/2138353088704795051" rel="noopener">https://x.com/theo/status/2138353088704795051</a></div>
+<div class="source">jimtony666：发布 ICLR 2027 全栈黑盒逆向基准 webProgramBench，5 款前沿模型均 0/40（一手） · X · @jimtony666 · 12月31日 01:08 GMT+8<br><a href="https://x.com/jimtony666/status/2138321355594752095" rel="noopener">https://x.com/jimtony666/status/2138321355594752095</a></div>
+<div class="source">PaulGug：RTX 3080 10GB 本地实测 NVIDIA Nemotron-Labs-Cascade-3-30B-A3B（一手） · X · @PaulGug · 12月28日 11:35 GMT+8<br><a href="https://x.com/PaulGug/status/2137391841028813239" rel="noopener">https://x.com/PaulGug/status/2137391841028813239</a></div>
+<div class="source">Tibo Sottiaux：启动 Codex 近期最后一次假期额度全量重置（官方） · X · @thsottiaux · 12月30日 09:37 GMT+8<br><a href="https://x.com/thsottiaux/status/2138086935554113935" rel="noopener">https://x.com/thsottiaux/status/2138086935554113935</a></div>
+<div class="source">Tibo Sottiaux：澄清 Codex 仪表盘中 Luna 为低价辅助模型，实际仅占周用量约 0.1%（官方） · X · @thsottiaux · 12月31日 07:33 GMT+8<br><a href="https://x.com/thsottiaux/status/2138418160546218012" rel="noopener">https://x.com/thsottiaux/status/2138418160546218012</a></div>
+<div class="source">Google Antigravity：网页与桌面端上线文件查看器、远程会话分叉、网页 MCP Apps 与插件同步（官方） · X · @antigravity · 12月30日 04:14 GMT+8<br><a href="https://x.com/antigravity/status/2138005673271075090" rel="noopener">https://x.com/antigravity/status/2138005673271075090</a></div>
+<div class="source">Varun Mohan：Antigravity Android 端发布约一周突破 100 万次安装（官方） · X · @_mohansolo · 12月31日 06:55 GMT+8<br><a href="https://x.com/_mohansolo/status/2138408635751706986" rel="noopener">https://x.com/_mohansolo/status/2138408635751706986</a></div>
+<div class="source">Simon Willison：使用 OpenAI Skydive 在 Mac 上语音操控 Bambu Studio 完成 3D 打印（一手） · X · @simonw · 12月30日 09:30 GMT+8<br><a href="https://x.com/simonw/status/2138085313545457866" rel="noopener">https://x.com/simonw/status/2138085313545457866</a></div>
+<div class="source">oieshira：Skydive 点击停止后断网重连空跑 10 小时 40 分，消耗约 40% 周额度（一手） · X · @oieshira · 12月31日 03:55 GMT+8<br><a href="https://x.com/oieshira/status/2138363461692444934" rel="noopener">https://x.com/oieshira/status/2138363461692444934</a></div>
+<div class="source">Keyur：发布 Rust 浏览器运行时 Vanta，支持 60 FPS WebRTC 实时观战与 0.6ms 人工接管（一手） · X · @keyurPRMR · 12月30日 16:18 GMT+8<br><a href="https://x.com/keyurPRMR/status/2138187884972875988" rel="noopener">https://x.com/keyurPRMR/status/2138187884972875988</a></div>
+<div class="source">wasabi1029：sessfork 无布局浏览器代理 52 轮会话踩坑复盘（一手） · X · @wasabi1029 · 12月30日 15:14 GMT+8<br><a href="https://x.com/wasabi1029/status/2138171739754663956" rel="noopener">https://x.com/wasabi1029/status/2138171739754663956</a></div>
+<div class="source">PingguYe：开源零依赖本地代理 mcp-agentwall，0.03ms 截断 MCP 重试死循环（一手） · X · @PingguYe · 12月31日 01:55 GMT+8<br><a href="https://x.com/PingguYe/status/2138333212472668323" rel="noopener">https://x.com/PingguYe/status/2138333212472668323</a></div>
+<div class="source">yeemio：三大编码 Agent 上下文压缩静默丢进度实测与三层纯文本磁盘记忆方案（一手） · X · @yeemio · 12月30日 16:31 GMT+8<br><a href="https://x.com/yeemio/status/2138191229930348891" rel="noopener">https://x.com/yeemio/status/2138191229930348891</a></div>
+<div class="source">meetvineeth：Agent 校验报错反馈对比实验——直接附带算好的正确值将修复率从 0/35 拉至 35/35（一手） · X · @meetvineeth · 12月30日 15:37 GMT+8<br><a href="https://x.com/meetvineeth/status/2138177560756539893" rel="noopener">https://x.com/meetvineeth/status/2138177560756539893</a></div>
+<div class="source">mardehaym：AI 原生团队中产品经理最该接手的 7 项 Agent 化工作（一手） · X · @mardehaym · 12月30日 22:11 GMT+8<br><a href="https://x.com/mardehaym/status/2138276672550179185" rel="noopener">https://x.com/mardehaym/status/2138276672550179185</a></div>
+<div class="source">Ben Holmes：从逐行 Code Review 转向可信自动化验证的工程清单（一手） · X · @BHolmesDev · 12月31日 07:18 GMT+8<br><a href="https://x.com/BHolmesDev/status/2138414486814089223" rel="noopener">https://x.com/BHolmesDev/status/2138414486814089223</a></div>
+<div class="source">korymath：让编码 Agent 清理 15 个老项目后端却遭 8,700 行暗黑仪表盘过度包装复盘（一手） · X · @korymath · 12月31日 05:39 GMT+8<br><a href="https://x.com/korymath/status/2138389481161982270" rel="noopener">https://x.com/korymath/status/2138389481161982270</a></div>
+<div class="foot"><a href="../">往期目录</a><a href="#masthead">回到报头</a></div>
+</div>
+</body>
+</html>
