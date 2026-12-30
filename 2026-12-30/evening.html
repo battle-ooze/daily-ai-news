@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日AI晚报｜2026年12月30日星期三</title>
+<style>
+:root{--bg:#fbfaf6;--fg:#1a1a1a;--muted:#555;--faint:#777;--rule:#c9c4b8;--subtle:#e3dfd5;--link:#1a1a1a;}
+@media (prefers-color-scheme: dark){:root{--bg:#151515;--fg:#e8e6e1;--muted:#aaa;--faint:#8f8f8f;--rule:#3a3a3a;--subtle:#2a2a2a;--link:#e8e6e1;}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",system-ui,sans-serif;line-height:1.7;font-size:16px}
+.page{max-width:76rem;margin:0 auto;padding:1.25rem 1rem 3rem}
+.serif{font-family:"Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC","SimSun",serif}
+.rule-double{border-top:1px solid var(--fg);border-bottom:1px solid var(--fg);height:5px}
+.rule-thick{border-top:2px solid var(--fg)}
+.rule-thin{border-top:1px solid var(--rule)}
+.nameplate{font-size:clamp(2.4rem,7vw,4.2rem);font-weight:600;line-height:1.15;letter-spacing:.18em;text-align:center;padding:1.05rem .18em 0.85rem 0;margin:0}
+.dateline{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.4rem 1rem;font-size:.85rem;color:var(--muted);padding:.5rem 0}
+.motto{font-size:.85rem;color:var(--faint);text-align:center;padding:.45rem 0;letter-spacing:.08em}
+.dept{font-size:1rem;font-weight:600;letter-spacing:.18em;text-align:center;margin:1.75rem 0 1rem;padding:.45rem 0;border-top:2px solid var(--fg);border-bottom:1px solid var(--rule)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,28rem),1fr));column-gap:1.75rem;row-gap:1.25rem;align-items:start}
+article{min-width:0;padding-bottom:1rem;border-bottom:1px solid var(--subtle)}
+h3{font-size:1.2rem;line-height:1.45;font-weight:600;margin:0 0 .55rem}
+p{margin:0 0 .7rem}
+.lead p{font-size:1.02rem}
+a{color:var(--link);text-decoration:underline;overflow-wrap:anywhere}
+.source{font-size:.85rem;color:var(--muted);margin:0 0 .65rem}
+.foot{margin-top:2rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 1rem;font-size:.85rem;color:var(--muted);border-top:1px solid var(--rule);padding-top:.75rem}
+.foot a{color:var(--muted)}
+.archive{list-style:none;padding:0;margin:0}
+.archive li{padding:.8rem 0;border-bottom:1px solid var(--subtle)}
+.archive .d{font-weight:600}
+.badge{display:inline-block;border:1px solid var(--rule);border-radius:3px;padding:0 .45em;font-size:.8rem;margin:0 .4rem;color:var(--muted)}
+.archive .s{color:var(--muted);font-size:.92rem;margin-top:.2rem}
+</style>
+</head>
+<body id="top">
+<div class="page">
+<header id="masthead">
+<div class="rule-double"></div>
+<h1 class="nameplate serif">每日AI晚报</h1>
+<div class="rule-thick"></div>
+<div class="dateline"><span>2026年12月30日星期三</span><span>晚刊</span><span>亚洲/香港时间（GMT+8）</span></div>
+<div class="rule-thin"></div>
+<div class="motto">只收录能核对到来源的消息</div>
+<div class="rule-double"></div>
+</header>
+<h2 class="dept">今日导读</h2><div class="lead">
+<p>国内模型与开源生态方面，阿里通义今日发布图像生成与编辑模型 Qwen-Image-3.5，支持百轮编辑像素一致、10 张参考图融合与原生 RGBA 透明通道，首登 Image Edit Arena 即拿下 1481 分（单次编辑中位成本 $0.01），助阿里升至综合实验室第 2；OpenBMB 正式开源 35B-A3B 全双工音视频智能体模型 MiniCPM-o 5.5，LES 2.0 将显存占用压降 82%（42.4 GiB 降至 7.58 GiB）、P95 决策延迟由 2.28s 降至 0.88s，SGLang-Omni 与 vLLM-Omni 同步完成 Day-0 适配。</p>
+<p>独立评测与底层推理维度，Kimi K3.2 Flash 在 Agent Arena Index 取得 1224 分且单任务中位成本仅 $0.31，Arena 指出其权重开源后将位居开源阵营第 1；Unsloth 发布 Dynamic v3.5 动态量化 Qwen4 35B GGUF，16GB 内存即可本地运行并登顶 Terminal Bench 4.1 与 DeepSWE；SGLang 拆解编程 Agent 长上下文显存浪费，指出 Beam 1.0 滑动窗口层仅用 9% KV 显存却被默认预留 79%，启用 Unified Memory 后 4 张 B300 可承载 4.7 倍的 75K-token 并发请求。</p>
+<p>工具踩坑与 Agent 工作流层面，一线开发者拆包实测多 Agent 桌面工具两条底层路线，揭示全局 Hook 方案往 3 份本机配置写入 29 类常驻钩子并拦截原生终端，而协议直连路线可做到零入侵；OpenCode 2.7.0 修复子 Agent 后台任务未完即提前汇报的问题；《羌塘无人区》开发者复盘 39 组自动化测试全过却在红米自带浏览器卡死的真机暗坑；Manus 公开多模型单维度评测体系，Mem0 发布《2026 AI 记忆现状报告》总结文件系统、纯文本检索与后台「做梦」整理成为行业标配。</p>
+</div>
+<h2 class="dept">AI 要闻</h2><div class="cols">
+<article>
+<h3 class="serif">阿里通义发布 Qwen-Image-3.5：支持百轮编辑像素一致与原生 RGBA 透明通道，首登 Image Edit Arena 1481 分</h3>
+<p>阿里通义千问团队（@Alibaba_Qwen）于 12 月 30 日发布新一代图像生成与编辑模型 Qwen-Image-3.5，覆盖文生图、图生图与多轮交互编辑。核心升级包括：连续 100 轮以上编辑仍保持像素级一致性、单次最多融合 10 张参考图并支持精准指代修改、直接输出四通道原生 RGBA 透明图（可直接进海报与游戏引擎），以及多语言原生文本渲染。API 定价为输入 $0.008/张（1K/2K 同价），输出 1K $0.012/张、2K $0.024/张。来源性质：官方。</p>
+<p>第三方评测平台 Arena（@arena）同日公布榜单成绩：Qwen-Image-3.5 在 Image Edit Arena 首秀拿下 1481 分，并列模型第 3、单次编辑中位成本 $0.01，较前代 Qwen-Image-2.1（1363 分、第 26 名）大涨 118 分；在 Multi Image Edit 榜单以 1476 分居第 4，并推动阿里通义在综合实验室排名跃升至第 2。细分维度中，动漫奇幻居第 2（+126 分）、文字渲染与人像均居第 3（分别 +167 与 +113 分），但 Agentic 细分仅列第 10（+77 分），显示复杂智能体链路中的图像调用仍有提升空间。来源性质：独立评测。原帖见 <a href="https://x.com/Alibaba_Qwen/status/2138184689110405281" rel="noopener">@Alibaba_Qwen 发布原帖</a> 与 <a href="https://x.com/arena/status/2138185083374764109" rel="noopener">@arena 独立评测</a>。</p>
+</article>
+<article>
+<h3 class="serif">OpenBMB 正式开源全双工智能体模型 MiniCPM-o 5.5，SGLang-Omni 与 vLLM-Omni 同步 Day-0 适配</h3>
+<p>OpenBMB（@OpenBMB）正式开源 35B-A3B MoE 全模态智能体模型 MiniCPM-o 5.5，主打从「全双工对话」迈向「全双工行动」：模型可在持续音视频流交互中同步听、看、说，并在不打断对话的前提下进行思考与工具调用。架构上引入 LES 2.0，将显存占用从 42.4 GiB 压降至 7.58 GiB（降幅 82%），P95 帧级决策延迟从 2.28 秒缩至 0.88 秒；同时提供 DuFlex 机制，允许开发者细粒度控制模型追踪目标、行动时机与结果交付方式。来源性质：官方。</p>
+<p>两大开源推理框架在模型开源半小时内同步上线 Day-0 适配：SGLang（@sgl_project）通过 SGLang-Omni 支持文本/图像/音频对话、语音输出、带工具调用的全双工会话，并在聊天模式下为思考器（thinker）接入 DFlash 投机解码；vLLM（@vllm_project）同步通过 vLLM 与 vLLM-Omni 完成适配并演示了实时视觉指令操作与 2048 自主决策。来源性质：官方合作。原帖见 <a href="https://x.com/OpenBMB/status/2137930266375340216" rel="noopener">@OpenBMB 开源原帖</a>、<a href="https://x.com/sgl_project/status/2137931453153546619" rel="noopener">@sgl_project 适配原帖</a> 与 <a href="https://x.com/vllm_project/status/2137936882143211929" rel="noopener">@vllm_project 适配原帖</a>。</p>
+</article>
+</div>
+<h2 class="dept">新模型与独立评测</h2><div class="cols">
+<article>
+<h3 class="serif">Kimi K3.2 Flash 登陆 Agent Arena Index：1224 分、单任务中位成本 $0.31，权重开源后将居开源第一</h3>
+<p>评测平台 Arena（@arena）公布月之暗面 Kimi K3.2 Flash 在 Agent Arena Index 的独立实测结果：该模型取得 1224 分，单任务中位成本仅 $0.31，直接站上性能与成本的帕累托前沿。来源性质：独立评测。</p>
+<p>Arena 在评测结论中明确指出，一旦月之暗面正式释放 Kimi K3.2 Flash 模型权重，1224 分将使其成为 Agent Arena Index 排名第 1 的开放权重模型；官方同时放出了该模型从零构建 3D 珊瑚礁的实操录屏，并与 13 个月前发布的 Kimi K2 Thinking 等五代历史模型作了横向对照。原帖见 <a href="https://x.com/arena/status/2137980595330601281" rel="noopener">@arena 原帖</a>。</p>
+</article>
+<article>
+<h3 class="serif">Unsloth 发布 Dynamic v3.5 动态量化 Qwen4 35B GGUF：16GB 内存本地可跑，登顶 Terminal Bench 4.1 与 DeepSWE</h3>
+<p>开源微调与量化团队 Unsloth（@UnslothAI）发布新一代动态量化方案 Unsloth Dynamic v3.5，并同步放出 Qwen4 35B 系列 GGUF 权重。官方披露，该量化版本可在 16GB 内存的普通消费级设备上本地运行。来源性质：一手实测。</p>
+<p>基准评测方面，Unsloth 称其 Qwen4 35B GGUF 在 Terminal Bench 4.1 与 DeepSWE 等编码与终端智能体基准上登顶同类量化榜单，且在推理模式下的思考链长度（Thinking length）最接近未量化满血模型，缓解了传统低比特量化常出现的推理截断或提前收束问题。原帖见 <a href="https://x.com/UnslothAI/status/2137572385423606208" rel="noopener">@UnslothAI 原帖</a>。</p>
+</article>
+<article>
+<h3 class="serif">SGLang Unified Memory 拆解编程 Agent 显存浪费：滑动窗口层仅用 9% KV 显存却预留 79%，统一池并发翻 4.7 倍</h3>
+<p>SGLang（@sgl_project）联合 Reflection AI（@reflection_ai）披露了长上下文编程 Agent 推理的 KV Cache 显存实测：在 Reflection AI 的 Beam 1.0 编程 Agent 真实负载下，模型的滑动窗口注意力层（sliding-window layers）实际仅消耗 9% 的 KV 显存，但传统默认静态切分却为其预留了高达 79% 的显存空间，造成严重浪费。来源性质：官方合作。</p>
+<p>通过启用 SGLang Unified Memory 让全局注意力层与滑动窗口层共享同一显存池，同样 4 张 B300 GPU 可容纳的 75K-token 长上下文请求数直接提升至原来的 4.7 倍。结合 Reflection AI 同日公布的开放 FP8 与 NVFP4 权重数据，1M 上下文服务门槛已从 8 卡降至 4 卡 B300，保留约 99% 的 BF16 基准质量，单卡吞吐在 100 tok/s/user 档位提升 4.2 倍、50 tok/s/user 档位提升 6.0 倍。原帖见 <a href="https://x.com/sgl_project/status/2137961954685903220" rel="noopener">@sgl_project 原帖</a> 与 <a href="https://x.com/reflection_ai/status/2137595364379427284" rel="noopener">@reflection_ai 原帖</a>。</p>
+</article>
+</div>
+<h2 class="dept">编程助手工具与额度</h2><div class="cols">
+<article>
+<h3 class="serif">多 Agent 桌面工具底层路线实测对比：全局 Hook 写入 29 类常驻钩子，协议直连可做到零配置入侵</h3>
+<p>开发者 @FiniYang 针对同时使用 Claude Code、Codex 与 Gemini 的多 Agent 桌面工具做了拆包与运行期实测，对比了当下最常见的两条底层接入路线。第一种是以 Orca 为代表的「全局 Hook 路线」：会向本机 3 份配置文件写入共 29 类常驻钩子（Claude 16 项、Codex 9 项、Gemini 4 项），虽然便于重度定制拦截，但即便关闭桌面端、仅在原生终端运行 Codex，请求仍会被从 SessionStart 一路拦到 Stop，多端混用与退出清理负担极重。来源性质：一手实测。</p>
+<p>第二种是以 Mira（v0.0.928）为代表的「协议直连路线」：检查同样 3 份全局配置，相关 Hook 项均为 0。通过拆解其 server-main.cjs 并用 pgrep 抓取运行期子进程参数发现，其接入 Claude Code 走官方 stream-json、接入 Codex 走官方 codex app-server JSON-RPC、其余兼容端走 ACP 协议，不依赖终端屏幕刮字；临时切换额度或挂载 MCP 插件仅通过行内 --settings、--mcp-config 与 --plugin-dir 注入当前子进程，进程退出即失效，且会话全量以明文 JSONL 落盘本地。作者同时提醒边界：底层直连并不承诺免除各家官方风控，多 Agent 并行跑长任务前仍需设好每日额度上限。原帖见 <a href="https://x.com/FiniYang/status/2138207758394499223" rel="noopener">@FiniYang 原帖</a>。</p>
+</article>
+<article>
+<h3 class="serif">OpenCode 2.7.0 修复多 Agent「提前交差」痛点：子 Agent 强制等待后台任务完成，上下文压缩保留运行中子任务</h3>
+<p>开源终端编码工具 OpenCode 发布 2.7.0 版本，直击多 Agent 并行开发中的状态同步顽疾。iOS 开发者 @DmitryGrinko 反馈，此前用 Agent 跑 iOS 应用端到端（E2E）测试时，子 Agent 经常在后台测试尚未结束前就提前返回汇报；升级 OpenCode 2.7 后，子 Agent 会等待自身发起的后台作业彻底完成后再向主 Agent 汇报结果。来源性质：一手实测。</p>
+<p>中文开发者 @Vector_8822 进一步指出，2.7.0 的另一项关键改动是上下文压缩（context compaction）期间会保留正在运行的子 Agent 与任务状态，避免长会话触发压缩后把仍在后台干活的子任务「弄丢」。正如其总结：多 Agent 开发真正难的不是同时拉起十个 Agent，而是准确追踪这十个 Agent 到底有没有把活干完。原帖见 <a href="https://x.com/DmitryGrinko/status/2137967290847281638" rel="noopener">@DmitryGrinko 原帖</a> 与 <a href="https://x.com/Vector_8822/status/2138134445723165079" rel="noopener">@Vector_8822 原帖</a>。</p>
+</article>
+</div>
+<h2 class="dept">前端与开源</h2><div class="cols">
+<article>
+<h3 class="serif">魔搭社区披露流式视频开源 LoRA GWM-Elysium-v1：基于 MiniMax-H3 Ref2VA，支持生成中途实时改光影</h3>
+<p>魔搭社区（@ModelScope2022）介绍由 SII-OpenGWM 开源的流式视频控制 LoRA 模型 GWM-Elysium-v1，基于 MiniMax-H3 Ref2VA 底座，允许创作者在视频流式生成中途直接下达导演指令（例如镜头中途开灯），而无需推倒重算片头画面。来源性质：官方。</p>
+<p>技术参数上，单一渲染器即可覆盖实时视频编辑与空间渲染等 7 类任务，每 4 步去噪输出 17 帧视频块，同步输出 24 fps 画面与 32 kHz 立体声音频；适配器权重体积 16.6 GB，需配合基础权重与推理代码运行，832×480 参考批次在单张 H200 上约占 97 GiB 显存。许可方面，推理代码采用 Apache 2.0，LoRA 适配器遵循 MiniMax H3 社区许可协议。原帖见 <a href="https://x.com/ModelScope2022/status/2138213510194888928" rel="noopener">@ModelScope2022 原帖</a>。</p>
+</article>
+<article>
+<h3 class="serif">Vibe Coding 真机踩坑复盘：39 组自动化测试与双 CDN 全过，红米自带浏览器却卡死在 10%</h3>
+<p>浏览器 3D 游戏《羌塘无人区》开发者 @BlockInsight214 分享了一次颇具代表性的线上排障复盘：同一套代码、同一 Wi-Fi 下，iPhone、华为平板与红米手机微信内置浏览器全部运行正常，唯独红米手机自带浏览器卡在加载 10%。更反常识的是，同一部红米手机同一个浏览器，访问正式主页打不开，但在网址末尾加上 ?debug=1 甚至 ?debug=0 就能立刻正常加载，且服务端返回的 HTML 逐字节比对与文件哈希完全一致。来源性质：一手复盘。</p>
+<p>此前项目已通过 39 组自动化分流测试与线上双 CDN 验收，却仍被真实终端环境击穿。作者由此反思 Vibe Coding 的盲区：AI 可以在极短时间内写出数万行代码、搭建 20 公里 3D 开放世界，但无法替代不同手机、浏览器内核、CDN 节点与缓存策略交织出的真实测试矩阵；代码生成越便宜，系统测试、质量保障与一线工程排障反而越值钱。原帖见 <a href="https://x.com/BlockInsight214/status/2137896919360024667" rel="noopener">@BlockInsight214 原帖</a>。</p>
+</article>
+</div>
+<h2 class="dept">Agent 工作流</h2><div class="cols">
+<article>
+<h3 class="serif">Manus 公开内部多模型评测体系：公开榜单与 LLM 综合打分均失效，靠单维度拆分抓出「中间笔记过度压缩」暗坑</h3>
+<p>Manus 官方（@ManusAI）公开其多模型按任务路由的内部评测方法论，指出没有单一模型能在所有环节胜出：公开榜单多测单轮问答或固定答案题，无法反映多轮工作流、指令遵循与「打开即用」的成品交付质量；而让 LLM 给研究报告、PPT、电子表格或网页直接打 1–10 综合分同样不可靠，宽泛总分会掩盖具体短板，既无法指导路由选型也无法定位系统缺陷。来源性质：官方。</p>
+<p>为此 Manus 将每类交付物拆分为相互独立的单一评测维度（如深度研究拆成信息密度、可读性、准确性、来源质量与深度 5 项），由 Agent-as-a-Judge 每次只回答一个窄问题，并与脱敏聚合后的线上生产反馈对齐校准。该方法直接暴露出传统评测看不见的工程暗坑：一次对比中，某模型跑了更多搜索、写了更长正文，信息密度得分却偏低——排查执行日志后发现瓶颈根本不在搜索，而在模型写中间研究笔记时把来源过度压缩成简短摘要、丢掉了原始数据细节。原帖见 <a href="https://x.com/ManusAI/status/2137928338861961449" rel="noopener">@ManusAI 原帖</a>。</p>
+</article>
+<article>
+<h3 class="serif">Mem0《2026 AI 记忆现状报告》：文件系统成默认格式，纯文本搜索频胜向量检索，后台「做梦」整理成标配</h3>
+<p>Mem0（@mem0ai）发布《2026 AI 记忆现状报告》，系统复盘了 2026 年各大实验室与 Agent 团队在跨会话记忆上的架构收敛与失败教训。报告指出，文件系统已成为 Agent 记忆的事实默认格式：Cursor、Vercel、Claude Code、Codex、Copilot、Grok Build 与 Devin 均将记忆存为文件，会话启动时仅加载轻量索引（如 Claude Code 限制索引在 200 行或 25KB 内），其余按需检索；Vercel 将内部销售总结 Agent 的自定义工具替换为文件系统与 Bash 后，单次调用成本从约 $1.00 降至 $0.25 且输出更优。来源性质：一手研究。</p>
+<p>在检索与维护层面，2026 年多项实测显示，在中小规模集合与强模型条件下，纯文本搜索经常击败向量检索（但集合膨胀后精度和速度会下降，跨文档问答仍需维护型 Wiki）；同时，Anthropic、OpenAI、GitHub、Devin、xAI 与 OpenClaw 均上线了独立的后台记忆整理流程（常称「dreaming」），用于合并重复项、替换过时事实与提炼规律。报告警示，过去一年绝大多数记忆事故并非源于检索不到，而是源于「写进了什么」——错误笔记被后续反复信任、多 Agent 互相覆写文件、偏好被误用到无关场景，以及外部恶意植入记忆投毒。原帖见 <a href="https://x.com/mem0ai/status/2137961820891787773" rel="noopener">@mem0ai 原帖</a>。</p>
+</article>
+<article>
+<h3 class="serif">面向 2027 软件工程的多 Agent 编排架构：递归委派、横向协作、闭环验收与独立凭据预算隔离</h3>
+<p>开发者关系负责人 Nader Dabit（@dabit3）在 X 发布面向 2027 年软件工程的高杠杆多 Agent 编排架构清单（获超 1,100 赞与 1,600 收藏），核心跳出「单人盯单一终端」模式，转向分层与网状结合的自治体系：顶层与中层 Agent 均具备主动性与递归委派能力，按结果而非单步指令负责长周期工作，同时保留多入口触达（移动端、语音、桌面端、Slack、API）与按需弹性算力（自动匹配对应 OS、GPU 与 VM）。来源性质：一手。</p>
+<p>该架构中多项工程原则直指当前团队落地痛点：一是「独立委派身份（Delegated identity）」，为不同 Agent 分配作用域受限的凭据、预算与权限，而非共享同一把高危密钥；二是「模型分级配对」，前沿大模型做主控、高性价比模型做副手，管理层与执行层分层选型；三是「闭环自检（Closed-loop verification）」，Agent 上报人类前先在浏览器与模拟器自测、审 PR 并盯紧 CI；四是「横向协作（Lateral collaboration）」，允许同级 Agent 直接互读上下文与通信，而不是所有信息都绕行树状顶层，再叠加持续复利记忆与可选的团队共享会话。原帖见 <a href="https://x.com/dabit3/status/2137937637969125448" rel="noopener">@dabit3 原帖</a>。</p>
+</article>
+</div>
+<h2 class="dept">主要来源</h2>
+<div class="source">Alibaba Qwen：发布 Qwen-Image-3.5，支持百轮编辑一致、10 参考图融合与原生 RGBA 透明通道（官方） · X · @Alibaba_Qwen · 12月30日 16:05 CST<br><a href="https://x.com/Alibaba_Qwen/status/2138184689110405281" rel="noopener">https://x.com/Alibaba_Qwen/status/2138184689110405281</a></div>
+<div class="source">Arena：Qwen-Image-3.5 首登 Image Edit Arena 1481 分，助阿里升至综合第 2（独立评测） · X · @arena · 12月30日 16:07 CST<br><a href="https://x.com/arena/status/2138185083374764109" rel="noopener">https://x.com/arena/status/2138185083374764109</a></div>
+<div class="source">OpenBMB：正式开源 35B-A3B 全双工多模态智能体模型 MiniCPM-o 5.5（官方） · X · @OpenBMB · 12月29日 23:14 CST<br><a href="https://x.com/OpenBMB/status/2137930266375340216" rel="noopener">https://x.com/OpenBMB/status/2137930266375340216</a></div>
+<div class="source">SGLang：SGLang-Omni 实现 MiniCPM-o 5.5 Day-0 适配并支持 DFlash 投机解码（官方合作） · X · @sgl_project · 12月29日 23:19 CST<br><a href="https://x.com/sgl_project/status/2137931453153546619" rel="noopener">https://x.com/sgl_project/status/2137931453153546619</a></div>
+<div class="source">vLLM：vLLM 与 vLLM-Omni 完成 MiniCPM-o 5.5 Day-0 适配（官方合作） · X · @vllm_project · 12月29日 23:40 CST<br><a href="https://x.com/vllm_project/status/2137936882143211929" rel="noopener">https://x.com/vllm_project/status/2137936882143211929</a></div>
+<div class="source">Arena：Kimi K3.2 Flash 在 Agent Arena Index 取得 1224 分、单任务中位成本 $0.31（独立评测） · X · @arena · 12月30日 02:34 CST<br><a href="https://x.com/arena/status/2137980595330601281" rel="noopener">https://x.com/arena/status/2137980595330601281</a></div>
+<div class="source">Unsloth：发布 Dynamic v3.5 量化 Qwen4 35B GGUF，16GB 内存可跑并登顶多项编程基准（一手实测） · X · @UnslothAI · 12月28日 23:32 CST<br><a href="https://x.com/UnslothAI/status/2137572385423606208" rel="noopener">https://x.com/UnslothAI/status/2137572385423606208</a></div>
+<div class="source">SGLang：Unified Memory 解决编程 Agent 滑动窗口层 KV 显存预留浪费，4 卡 B300 并发翻 4.7 倍（官方合作） · X · @sgl_project · 12月30日 01:20 CST<br><a href="https://x.com/sgl_project/status/2137961954685903220" rel="noopener">https://x.com/sgl_project/status/2137961954685903220</a></div>
+<div class="source">Reflection AI：Beam 1.0 开放 FP8/NVFP4 权重将 1M 上下文推理门槛降至 4 卡 B300（官方） · X · @reflection_ai · 12月29日 01:03 CST<br><a href="https://x.com/reflection_ai/status/2137595364379427284" rel="noopener">https://x.com/reflection_ai/status/2137595364379427284</a></div>
+<div class="source">FiniYang：多 Agent 桌面工具全局 Hook（29 类钩子）与协议直连路线拆包实测对比（一手实测） · X · @FiniYang · 12月30日 17:37 CST<br><a href="https://x.com/FiniYang/status/2138207758394499223" rel="noopener">https://x.com/FiniYang/status/2138207758394499223</a></div>
+<div class="source">DmitryGrinko：实测 OpenCode 2.7 修复子 Agent 后台 iOS E2E 测试未完即汇报问题（一手实测） · X · @DmitryGrinko · 12月30日 01:41 CST<br><a href="https://x.com/DmitryGrinko/status/2137967290847281638" rel="noopener">https://x.com/DmitryGrinko/status/2137967290847281638</a></div>
+<div class="source">Vector_8822：拆解 OpenCode 2.7.0 子 Agent 后台等待与上下文压缩状态保留机制（一手） · X · @Vector_8822 · 12月30日 12:45 CST<br><a href="https://x.com/Vector_8822/status/2138134445723165079" rel="noopener">https://x.com/Vector_8822/status/2138134445723165079</a></div>
+<div class="source">ModelScope：介绍 SII-OpenGWM 基于 MiniMax-H3 Ref2VA 开源的流式视频 LoRA GWM-Elysium-v1（官方） · X · @ModelScope2022 · 12月30日 18:00 CST<br><a href="https://x.com/ModelScope2022/status/2138213510194888928" rel="noopener">https://x.com/ModelScope2022/status/2138213510194888928</a></div>
+<div class="source">BlockInsight214：《羌塘无人区》39 组测试全过却在红米自带浏览器卡死的真机复盘（一手复盘） · X · @BlockInsight214 · 12月29日 21:02 CST<br><a href="https://x.com/BlockInsight214/status/2137896919360024667" rel="noopener">https://x.com/BlockInsight214/status/2137896919360024667</a></div>
+<div class="source">Manus：公开内部多模型按任务评测体系与单维度 Agent-as-a-Judge 方法论（官方） · X · @ManusAI · 12月29日 23:06 CST<br><a href="https://x.com/ManusAI/status/2137928338861961449" rel="noopener">https://x.com/ManusAI/status/2137928338861961449</a></div>
+<div class="source">Mem0：发布《2026 AI 记忆现状报告》，总结文件系统、纯文本搜索与后台整理趋势（一手研究） · X · @mem0ai · 12月30日 01:19 CST<br><a href="https://x.com/mem0ai/status/2137961820891787773" rel="noopener">https://x.com/mem0ai/status/2137961820891787773</a></div>
+<div class="source">Nader Dabit：面向 2027 软件工程的高杠杆多 Agent 编排架构 15 条设计原则（一手） · X · @dabit3 · 12月29日 23:43 CST<br><a href="https://x.com/dabit3/status/2137937637969125448" rel="noopener">https://x.com/dabit3/status/2137937637969125448</a></div>
+<div class="foot"><a href="../">往期目录</a><a href="#masthead">回到报头</a></div>
+</div>
+</body>
+</html>
