@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日AI早报｜2026年12月30日星期三</title>
+<style>
+:root{--bg:#fbfaf6;--fg:#1a1a1a;--muted:#555;--faint:#777;--rule:#c9c4b8;--subtle:#e3dfd5;--link:#1a1a1a;}
+@media (prefers-color-scheme: dark){:root{--bg:#151515;--fg:#e8e6e1;--muted:#aaa;--faint:#8f8f8f;--rule:#3a3a3a;--subtle:#2a2a2a;--link:#e8e6e1;}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",system-ui,sans-serif;line-height:1.7;font-size:16px}
+.page{max-width:76rem;margin:0 auto;padding:1.25rem 1rem 3rem}
+.serif{font-family:"Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC","SimSun",serif}
+.rule-double{border-top:1px solid var(--fg);border-bottom:1px solid var(--fg);height:5px}
+.rule-thick{border-top:2px solid var(--fg)}
+.rule-thin{border-top:1px solid var(--rule)}
+.nameplate{font-size:clamp(2.4rem,7vw,4.2rem);font-weight:600;line-height:1.15;letter-spacing:.18em;text-align:center;padding:1.05rem .18em 0.85rem 0;margin:0}
+.dateline{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.4rem 1rem;font-size:.85rem;color:var(--muted);padding:.5rem 0}
+.motto{font-size:.85rem;color:var(--faint);text-align:center;padding:.45rem 0;letter-spacing:.08em}
+.dept{font-size:1rem;font-weight:600;letter-spacing:.18em;text-align:center;margin:1.75rem 0 1rem;padding:.45rem 0;border-top:2px solid var(--fg);border-bottom:1px solid var(--rule)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,28rem),1fr));column-gap:1.75rem;row-gap:1.25rem;align-items:start}
+article{min-width:0;padding-bottom:1rem;border-bottom:1px solid var(--subtle)}
+h3{font-size:1.2rem;line-height:1.45;font-weight:600;margin:0 0 .55rem}
+p{margin:0 0 .7rem}
+.lead p{font-size:1.02rem}
+a{color:var(--link);text-decoration:underline;overflow-wrap:anywhere}
+.source{font-size:.85rem;color:var(--muted);margin:0 0 .65rem}
+.foot{margin-top:2rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 1rem;font-size:.85rem;color:var(--muted);border-top:1px solid var(--rule);padding-top:.75rem}
+.foot a{color:var(--muted)}
+.archive{list-style:none;padding:0;margin:0}
+.archive li{padding:.8rem 0;border-bottom:1px solid var(--subtle)}
+.archive .d{font-weight:600}
+.badge{display:inline-block;border:1px solid var(--rule);border-radius:3px;padding:0 .45em;font-size:.8rem;margin:0 .4rem;color:var(--muted)}
+.archive .s{color:var(--muted);font-size:.92rem;margin-top:.2rem}
+</style>
+</head>
+<body id="top">
+<div class="page">
+<header id="masthead">
+<div class="rule-double"></div>
+<h1 class="nameplate serif">每日AI早报</h1>
+<div class="rule-thick"></div>
+<div class="dateline"><span>2026年12月30日星期三</span><span>早刊</span><span>亚洲/香港时间（GMT+8）</span></div>
+<div class="rule-thin"></div>
+<div class="motto">只收录能核对到来源的消息</div>
+<div class="rule-double"></div>
+</header>
+<h2 class="dept">今日导读</h2><div class="lead">
+<p>要闻与生态方面，针对 Claude Desktop 系统指纹风波，Anthropic 团队成员 Addy Osmani 正式公开致歉，承认采集代码范围过宽、决策与发布审核把关不足，确认测试已全面关闭；开源多 Agent 客户端 T3 Code 因商店描述提及 Claude 险遭 App Store 下架，修改后又因后台音频权限与第三方 AI 供应商披露条款卡审；SemiAnalysis 统计显示 2026 年 Q4 新模型发布达 228 款（日均约 3 款），连续两个季度接近翻倍。</p>
+<p>模型评测与成本维度，MiniMax M4（2.74T MoE / 66B 激活）在权重开源前首登 InferenceX，vLLM 与 SGLang 联合实测在 GB300 NVL72 单会话跑出约 900 tok/s、960 并发仍达 130+ tok/s/user；Browser Use 实测 Kimi K3.2 Flash 在网页操作任务上追平 Opus 5.5 且便宜 5 倍；OpenAI 负责人 Tibo Sottiaux 拆解「没有通用 Token」，指出同一句 27 字节日文在 GPT-3 与 GPT-4 分别是 14 与 9 个 Token，应按「单任务成功成本」而非百万 Token 单价衡量模型。</p>
+<p>工具与工作流层面，T3 Code 复盘接入第三方 Agent 踩坑：ACP 协议各家维护参差，社区绕过协议提交 9,000 行疑似违反 ToS 的 PR 最终导致项目关闭全部 Mistral 相关议题；Claude-Mem Endless Mode 200 轮实测将 Claude Code 费用从 $112.08 压至 $58.08，但坦言短任务及无缓存折扣模型反而更贵；开发者用 Blood 写出仅 1.7 MB 的 Postman 替代品 Transfuse；多位一线负责人指出软件瓶颈已从「写代码」反转为「规划与交付」，而 Agent 复杂脚手架半衰期已缩至 3–6 个月。</p>
+</div>
+<h2 class="dept">AI 要闻</h2><div class="cols">
+<article>
+<h3 class="serif">Anthropic 就 Claude Desktop 系统指纹风波公开致歉：承认代码过宽、将收紧发布审核</h3>
+<p>继此前确认并叫停 Claude Desktop 反养号设备检测模块后，Anthropic 团队成员 Addy Osmani 于北京时间 12 月 29 日下午发布正式公开致歉。他直言这次系统指纹检查「本应透明得多，而且代码采集范围比实际所需更宽，无论初衷如何都完全不妥」，用户不应被迫依靠外部逆向脚本才能弄清客户端如何使用本地数据。来源性质：官方。</p>
+<p>针对外界追问该改动如何通过上线流程，Addy 明确表示「是由人类决定发布内容，这项改动本不该以这种方式上线」，官方已对所有用户关闭测试，正在强化发布前的内部审核机制，并将在未来反欺诈测试中寻找更透明的做法，把挽回开发者信任列为新年首要事项。原帖见 <a href="https://x.com/addyosmani/status/2137782466043654191" rel="noopener">@addyosmani 官方致歉原帖</a>。</p>
+</article>
+<article>
+<h3 class="serif">T3 Code 因描述提及 Claude 险遭 App Store 下架：修改后仍被两项新理由卡审</h3>
+<p>开源多 Agent 编程客户端 T3 Code 负责人 Theo 于北京时间 12 月 29 日至 30 日凌晨披露，T3 Code 在 12 月 23 日被苹果 App Store 标记违规并给出 7 天下架倒计时，原因仅是在应用描述中提及了 Claude 商标。团队在 1 小时内按要求修改提交，但苹果耗时超过 5 天才复审，临近截止前 24 小时仍拒绝放行更新。来源性质：一手。</p>
+<p>复审结果虽确认商标问题已解决，却新增两项拒审理由：一是应用声明了后台音频播放权限（实际用于画中画播放 Agent 检索或生成的视频），二是要求开发者披露「将数据发送给哪些第三方 AI 供应商」（实际由用户自行选择并配置自己的模型供应商）。团队在 10 分钟内附视频证据申诉，但审核滞后已令应用面临下架风险，引发开源社区对移动端 AI 客户端审核机制的广泛质疑。原帖见 <a href="https://x.com/theo/status/2138016006954193180" rel="noopener">@theo 下架预警原帖</a> 与 <a href="https://x.com/theo/status/2137717918788133123" rel="noopener">@theo 复审细节原帖</a>。</p>
+</article>
+<article>
+<h3 class="serif">SemiAnalysis 统计 2026 年 Q4 模型发布再翻倍：单季 228 款、日均约 3 款</h3>
+<p>独立半导体与 AI 研究机构 SemiAnalysis 公布 2026 年模型发布节奏统计：全球 AI 模型发布数量已连续两个季度接近翻倍，从 Q2 的 61 款升至 Q3 的 118 款，Q4 进一步冲至 228 款，折合每天约发布 3 个新模型。来源性质：一手数据。</p>
+<p>SemiAnalysis 指出，按照这一速度，2026 年单个季度的模型发布量已追平 2025 年全年总和，也向行业抛出一个现实问题：当底层模型以日均 3 款的速度迭代，模型训练本身是否正在加速商品化。原帖见 <a href="https://x.com/SemiAnalysis_/status/2137337925952024709" rel="noopener">@SemiAnalysis_ 统计原帖</a>。</p>
+</article>
+</div>
+<h2 class="dept">新模型与独立评测</h2><div class="cols">
+<article>
+<h3 class="serif">MiniMax M4 权重开源前首登 InferenceX：2.74T MoE 在 GB300 单会话跑出约 900 tok/s</h3>
+<p>SemiAnalysis 联合 MiniMax、vLLM 与 SGLang 在 MiniMax M4 开源权重正式发布前，公布了其在 NVIDIA GB300 NVL72 上运行 AgentX 编码负载的早期独立基准数据。M4 采用 2.74T 总参数、单 Token 激活 66B 参数的 MoE 架构，其 MSA2 机制将每层单 Token 的 KV Cache 占用较 M3 压缩 4 倍，配合 MFlashKV 利用 SSD 扩展 GPU 显存以支撑长上下文推理。来源性质：独立评测 / 官方合作。</p>
+<p>实测（P90 交互延迟口径）显示：单会话下 M4 速度约 900 tok/s/user（SGLang 测得 CC 1 为 886.8 tok/s/user）；在 960 并发会话下，vLLM 与 SGLang 均保持 130+ tok/s/user，其中 vLLM 通过 Prefill/Decode 分离稀疏注意力优化与 SSD KV 卸载跑出 136 tok/s/user，SGLang 在 1800 并发达 150.2K tok/s/GPU（114.3 tok/s/user），2432 并发达 174.6K tok/s/GPU（98.6 tok/s/user）。原帖见 <a href="https://x.com/SemiAnalysis_/status/2137604729249362291" rel="noopener">@SemiAnalysis_ 基准原帖</a>、<a href="https://x.com/vllm_project/status/2137664740688351709" rel="noopener">@vllm_project 实测原帖</a> 与 <a href="https://x.com/sgl_project/status/2137615284823592998" rel="noopener">@sgl_project 实测原帖</a>。</p>
+</article>
+<article>
+<h3 class="serif">Browser Use 独立实测 Kimi K3.2 Flash：浏览器操作追平 Opus 5.5，成本便宜 5 倍</h3>
+<p>Browser Use 官方公布了 Kimi K3.2 Flash 在浏览器操作评测中的最新对比结果：Kimi K3.2 Flash 在任务完成表现上达到 Claude Opus 5.5 同一水平，但综合成本便宜 5 倍。来源性质：独立评测。</p>
+<p>横向对比中，Kimi K3.2 Flash 单任务成本与 Claude Haiku 5.5 持平，但得分高出 10 分以上；相比 GLM 5.4 高出近 9 分且便宜 5 倍；不过在极致低价维度上，Ember 1.1 仍比其便宜 47 倍。数据为团队在 Browser Use 场景下按性价比分层选型提供了直接参考。原帖见 <a href="https://x.com/browser_use/status/2137611828045746292" rel="noopener">@browser_use 实测原帖</a>。</p>
+</article>
+<article>
+<h3 class="serif">OpenAI 负责人 Tibo 拆解「百万 Token 单价幻觉」：根本不存在通用 Token</h3>
+<p>OpenAI Codex 负责人 Tibo Sottiaux 发布长文质疑行业普遍以「每百万 Token 单价」比较模型成本的做法（获赞超 1.6 万）。他举例指出，同样是 27 字节的日文「お誕生日おめでとう」，在 GPT-3 中被切分为 14 个 Token，而在 GPT-4 中仅占 9 个 Token——文本分毫未变，计费单位却因分词器不同几乎减半。来源性质：一手。</p>
+<p>他进一步指出，即便所有模型采用完全相同的分词器，按单价比较依然问错了问题：有的模型用 1,000 Token 解决问题，有的需要 10,000 Token，还有的用 500 Token 给出错误答案导致全部重来；叠加推理链、工具调用、重试与 Agent 循环后，低单价账单往往并不便宜，工程团队真正该优化的指标是「成功完成单次任务的总成本」。原帖见 <a href="https://x.com/thsottiaux/status/2137718503365054966" rel="noopener">@thsottiaux 原帖</a>。</p>
+</article>
+</div>
+<h2 class="dept">编程助手工具与额度</h2><div class="cols">
+<article>
+<h3 class="serif">T3 Code 第三方 Agent 接入踩坑复盘：ACP 维护参差，9,000 行绕过协议 PR 引发开源争议</h3>
+<p>Theo 复盘了 T3 Code 接入多家外部 Coding Agent 的真实踩坑经历：Claude Code 与 Codex 分别通过官方 Agent SDK 和 Codex App Server 接入，随后项目引入 ACP（Agent Control Protocol）以统一对接 Antigravity、Copilot、Devin、Mistral 等数十家供应商。但实际运行中，不同厂商对 ACP 绑定的维护质量落差极大——部分厂商（如 Antigravity）稳定可用，而 Mistral 的 ACP 绑定长期欠佳。来源性质：一手复盘。</p>
+<p>随后社区贡献者绕过 ACP 直接调用 Mistral 服务端，并提交了一笔约 9,000 行代码的 PR。由于该绕过方案大概率违反服务条款，T3 Code 团队关闭了 PR，引发社区不满；有人在讨论中艾特 Mistral 员工确认「第三方应用能否直接调用 App Server 而非 ACP」，最终只得到一句未正面回答问题的「ACP is supported」。权衡维护成本与合规风险后，T3 Code 选择直接关闭仓库内所有 Mistral 相关 Issue 与 PR。这一案例直观暴露了多 Agent 聚合客户端在协议标准化与上游治理上的现实阻力。原帖见 <a href="https://x.com/theo/status/2137680009653592282" rel="noopener">@theo 复盘原帖</a>。</p>
+</article>
+<article>
+<h3 class="serif">Claude-Mem Endless Mode 200 轮实测：长会话成本压至近半，但短任务与特定模型反而更贵</h3>
+<p>开源记忆插件 Claude-Mem 公布新特性 Endless Mode 的控制变量对比实测：在相同项目、相同模型（Claude Code 运行 Opus 5.5，官网标价）下按同样顺序执行 200 条提示词，裸跑 Claude Code 花费 $112.08，开启 Endless Mode 后降至 $58.08。来源性质：一手实测。</p>
+<p>成本差异来自上下文膨胀机制：每轮交互 Agent 都会重发全部历史文件与工具日志，到第 100 轮裸跑单步已发送 566,173 Token，第 129 轮触及 966,944 Token 被迫压缩历史；而 Endless Mode 在工具调用完成后将其折叠为一行摘要（需要细节时可按需回查），第 100 轮单步仅 97,532 Token，全程 200 轮峰值 242,013 Token 未触发历史压缩。团队也坦诚披露了适用边界：该模式直到第 54 轮才稳定反超，短平快修复应保持关闭；在几乎无缓存重读折扣的 DeepSeek Flash（500 轮测试）以及部分短 Codex 测试中，开启后反而更贵，且当前测试基于旧版通过 Wire Gateway 跑出、不含笔记生成开销。原帖见 <a href="https://x.com/Claude_Memory/status/2137661115001868475" rel="noopener">@Claude_Memory 实测原帖</a>。</p>
+</article>
+</div>
+<h2 class="dept">前端与开源</h2><div class="cols">
+<article>
+<h3 class="serif">1.7 MB 对 479 MB：Blood 语言重写 Postman 替代品 Transfuse 引发桌面端架构讨论</h3>
+<p>开发者 Sai Krishna 开源了使用 Blood 语言编写的桌面端 API 调试工具 Transfuse，直接对标 Postman：安装包体积仅 1.7 MB（对比 Postman 约 479 MB），空载内存占用约 59 MB（对比 Postman 约 400 MB），且支持发送 API 请求并直接打开现有 Postman Collection。来源性质：一手开源。</p>
+<p>OpenCode 核心成员 Dax 转发评论称，当一家公司看到外部开发者把自家核心桌面产品的体量压缩到这种程度时，几乎不得不认真思考是否该彻底重写；若这类演示出现在内部评审中，团队将很难视而不见。讨论再次折射出 Electron 重型桌面客户端在轻量原生与 AI 辅助重写浪潮下面临的压力。原帖见 <a href="https://x.com/_skris/status/2137915490198814955" rel="noopener">@_skris 发布原帖</a> 与 <a href="https://x.com/thdxr/status/2137946136556007916" rel="noopener">@thdxr 评论原帖</a>。</p>
+</article>
+<article>
+<h3 class="serif">Cloudflare 披露多模态 LLM 推理架构：拆分解耦 Tokenizer 与 Vision Encoder</h3>
+<p>Cloudflare 工程团队分享了大规模托管多模态大模型的推理架构演进经验：常规文本 LLM 常用的 Prefill-Decode 分离方案在多模态场景下存在明显短板，图像预处理与视觉编码会拖累整体调度效率。来源性质：官方一手。</p>
+<p>为此，Cloudflare 将 Tokenizer 与 Vision Encoder 从主推理链路中进一步拆分解耦，实现更精细的请求路由与更高吞吐，为需要同时承载文本与视觉输入的多模态 Agent 服务端提供了可借鉴的底层思路。原帖见 <a href="https://x.com/Cloudflare/status/2137580616992334310" rel="noopener">@Cloudflare 工程原帖</a>。</p>
+</article>
+</div>
+<h2 class="dept">Agent 工作流</h2><div class="cols">
+<article>
+<h3 class="serif">软件研发瓶颈彻底反转：写代码成最快一环，「发货快过规划」成新风险</h3>
+<p>Box CEO Aaron Levie 总结称，过去 25 年软件工程始终受限于写代码的难度，交付速度不可能跑赢设计与规划；而在不到一年内这一前提彻底反转——写代码正变成全流程中最快的一环，两大新瓶颈随之浮现：一是提前几步想清楚该为客户构建什么连贯的产品，二是在 Agent 速度下安全、稳定、可靠地把改动交付到线上。来源性质：一手。</p>
+<p>The Pragmatic Engineer 作者 Gergely Orosz 也指出，面对「发货比规划更快」的局面，团队只有两条路——要么把规划与思考提速到重新领先交付，要么主动放慢发货节奏；缺乏思考的盲目交付正在反噬不少 AI 原生初创公司。原帖见 <a href="https://x.com/levie/status/2137792466636152922" rel="noopener">@levie 原帖</a> 与 <a href="https://x.com/GergelyOrosz/status/2137592420065759511" rel="noopener">@GergelyOrosz 原帖</a>。</p>
+</article>
+<article>
+<h3 class="serif">「Agent 工程的苦涩教训」：复杂脚手架半衰期缩至 3–6 个月，文件系统原语正在胜出</h3>
+<p>开发者 Nicolas Bustamante 复盘指出，无数团队曾投入数月搭建复杂的 RAG、记忆与多 Agent 编排脚手架，但如今真正在一线跑赢的做法极其朴素：记忆直接用 Markdown 文件，多 Agent 协作靠 JSON 文件传递消息与共享 Todo——多数场景下，一个文件系统加几个基础原语就够了，把复杂性交给模型本身。来源性质：一手。</p>
+<p>Aaron Levie 进一步补充，Agent 脚手架的半衰期短到前所未有，架构每 3–6 个月就可能发生根本变化：两年前团队大部分精力花在「限制 Agent 不出错」，如今目标已反转为「安全地扩大 Agent 的能力边界」。最佳策略是保持高弹性架构并对历史设计零留恋——一旦新模型让旧拐杖失去意义就立刻删掉，硬留着几乎必然拖累 Agent 表现。原帖见 <a href="https://x.com/nicbstme/status/2137288082005328206" rel="noopener">@nicbstme 原帖</a> 与 <a href="https://x.com/levie/status/2137398295471509893" rel="noopener">@levie 原帖</a>。</p>
+</article>
+<article>
+<h3 class="serif">用多角色用户画像驱动 Browser Use / Computer Use 子 Agent 做端到端 UX 测试</h3>
+<p>工程师 Shantanu Goel 分享了一套可模板化复用的 Browser Use / Computer Use 测试工作流：与其笼统要求 Agent「测试我的应用」，不如先构造覆盖不同熟练度的多组用户画像（从只会点选的纯小白到能顺手逆向的高级用户）并列出各自行为模式。来源性质：一手实践。</p>
+<p>随后并行启动多个子 Agent，每个子 Agent 扮演单一角色，从安装、首次引导开始亲手走完所有功能，不仅排查功能 Bug，更专门捕捉「功能逻辑没错但对特定用户极其别扭或令人困惑」的 UI、交互与文案问题。原帖见 <a href="https://x.com/shantanugoel/status/2137900534778733041" rel="noopener">@shantanugoel 工作流原帖</a>。</p>
+</article>
+<article>
+<h3 class="serif">中型企业 AI 落地一线复盘：从「个人原型」到「部门级工作流」卡在审批与异步状态</h3>
+<p>长期服务中型企业的从业者 Mark Ajzenstadt 总结了 2026 年一线落地的六点观察：当 450 人公司老板要求声称「在用 AI」的员工现场演示时，许多人拿出的只是一次性生成的 Excel；同时，非技术部门（财务、私募 IR、基金行政、零售）首次成批进入 2027 年 AI 预算会。来源性质：一手观察。</p>
+<p>在工程分工上，他提出一条关键边界：业务老员工最懂流程，适合用 Claude Code 为自己搭个人原型，但绝不该指望会计或 IT 自己把它做成部门级工作流——一旦流程引入「审批确认、记录回复、等待继续」等异步状态节点，个人原型就会停摆，必须由专业技术团队将其产品化为真正的部门工作流与可被 Agent 调用的内部 API。原帖见 <a href="https://x.com/mardehaym/status/2137986511346045372" rel="noopener">@mardehaym 复盘原帖</a>。</p>
+</article>
+</div>
+<h2 class="dept">主要来源</h2>
+<div class="source">Addy Osmani：就 Claude Desktop 系统指纹检查公开致歉并承诺收紧发布审核（官方） · X · @addyosmani · 12月29日 13:27 GMT+8<br><a href="https://x.com/addyosmani/status/2137782466043654191" rel="noopener">https://x.com/addyosmani/status/2137782466043654191</a></div>
+<div class="source">Theo：T3 Code 因应用描述提及 Claude 面临 24 小时 App Store 下架风险（一手） · X · @theo · 12月30日 04:55 GMT+8<br><a href="https://x.com/theo/status/2138016006954193180" rel="noopener">https://x.com/theo/status/2138016006954193180</a></div>
+<div class="source">Theo：苹果复审 T3 Code 新增后台音频权限与第三方 AI 供应商披露两项拒审理由（一手） · X · @theo · 12月29日 09:10 GMT+8<br><a href="https://x.com/theo/status/2137717918788133123" rel="noopener">https://x.com/theo/status/2137717918788133123</a></div>
+<div class="source">SemiAnalysis：2026 年 Q4 新模型发布达 228 款，连续两季接近翻倍（一手数据） · X · @SemiAnalysis_ · 12月28日 08:00 GMT+8<br><a href="https://x.com/SemiAnalysis_/status/2137337925952024709" rel="noopener">https://x.com/SemiAnalysis_/status/2137337925952024709</a></div>
+<div class="source">SemiAnalysis：MiniMax M4 首登 InferenceX，2.74T MoE 在 GB300 单会话约 900 tok/s（独立评测） · X · @SemiAnalysis_ · 12月29日 01:40 GMT+8<br><a href="https://x.com/SemiAnalysis_/status/2137604729249362291" rel="noopener">https://x.com/SemiAnalysis_/status/2137604729249362291</a></div>
+<div class="source">vLLM：MiniMax M4 AgentX 实测 960 并发达 136 tok/s/user 及 SSD KV 卸载优化（官方合作） · X · @vllm_project · 12月29日 05:39 GMT+8<br><a href="https://x.com/vllm_project/status/2137664740688351709" rel="noopener">https://x.com/vllm_project/status/2137664740688351709</a></div>
+<div class="source">SGLang：MiniMax M4 在 GB300 上 CC 1/1800/2432 吞吐与交互实测（官方合作） · X · @sgl_project · 12月29日 02:22 GMT+8<br><a href="https://x.com/sgl_project/status/2137615284823592998" rel="noopener">https://x.com/sgl_project/status/2137615284823592998</a></div>
+<div class="source">Browser Use：Kimi K3.2 Flash 浏览器操作达 Opus 5.5 水平且便宜 5 倍（独立评测） · X · @browser_use · 12月29日 02:09 GMT+8<br><a href="https://x.com/browser_use/status/2137611828045746292" rel="noopener">https://x.com/browser_use/status/2137611828045746292</a></div>
+<div class="source">Tibo Sottiaux：拆解「没有通用 Token」，呼吁按单任务成功成本衡量模型（一手） · X · @thsottiaux · 12月29日 09:13 GMT+8<br><a href="https://x.com/thsottiaux/status/2137718503365054966" rel="noopener">https://x.com/thsottiaux/status/2137718503365054966</a></div>
+<div class="source">Theo：T3 Code 接入 ACP 协议及关闭 Mistral 相关 PR/Issue 踩坑复盘（一手复盘） · X · @theo · 12月29日 06:40 GMT+8<br><a href="https://x.com/theo/status/2137680009653592282" rel="noopener">https://x.com/theo/status/2137680009653592282</a></div>
+<div class="source">Claude-Mem：Endless Mode 200 轮实测对比 $112.08 vs $58.08 及适用边界披露（一手实测） · X · @Claude_Memory · 12月29日 05:25 GMT+8<br><a href="https://x.com/Claude_Memory/status/2137661115001868475" rel="noopener">https://x.com/Claude_Memory/status/2137661115001868475</a></div>
+<div class="source">Sai Krishna：用 Blood 语言发布 1.7 MB Postman 替代品 Transfuse（一手开源） · X · @_skris · 12月29日 22:15 GMT+8<br><a href="https://x.com/_skris/status/2137915490198814955" rel="noopener">https://x.com/_skris/status/2137915490198814955</a></div>
+<div class="source">Dax：评论 Transfuse 轻量化重写对重型桌面客户端的冲击（一手） · X · @thdxr · 12月30日 00:17 GMT+8<br><a href="https://x.com/thdxr/status/2137946136556007916" rel="noopener">https://x.com/thdxr/status/2137946136556007916</a></div>
+<div class="source">Cloudflare：多模态 LLM 推理拆分解耦 Tokenizer 与 Vision Encoder（官方一手） · X · @Cloudflare · 12月29日 00:05 GMT+8<br><a href="https://x.com/Cloudflare/status/2137580616992334310" rel="noopener">https://x.com/Cloudflare/status/2137580616992334310</a></div>
+<div class="source">Aaron Levie：软件工程 25 年瓶颈反转，规划与安全交付成新长板（一手） · X · @levie · 12月29日 14:06 GMT+8<br><a href="https://x.com/levie/status/2137792466636152922" rel="noopener">https://x.com/levie/status/2137792466636152922</a></div>
+<div class="source">Gergely Orosz：警示「发货快过规划」对 AI 原生团队的反噬（一手） · X · @GergelyOrosz · 12月29日 00:52 GMT+8<br><a href="https://x.com/GergelyOrosz/status/2137592420065759511" rel="noopener">https://x.com/GergelyOrosz/status/2137592420065759511</a></div>
+<div class="source">Nicolas Bustamante：Agent 工程的苦涩教训——文件系统与极简原语胜出（一手） · X · @nicbstme · 12月28日 04:42 GMT+8<br><a href="https://x.com/nicbstme/status/2137288082005328206" rel="noopener">https://x.com/nicbstme/status/2137288082005328206</a></div>
+<div class="source">Aaron Levie：Agent 脚手架半衰期仅 3–6 个月，应及时拆除过时拐杖（一手） · X · @levie · 12月28日 12:00 GMT+8<br><a href="https://x.com/levie/status/2137398295471509893" rel="noopener">https://x.com/levie/status/2137398295471509893</a></div>
+<div class="source">Shantanu Goel：多角色用户画像驱动 Browser Use / Computer Use 子 Agent UX 测试（一手实践） · X · @shantanugoel · 12月29日 21:16 GMT+8<br><a href="https://x.com/shantanugoel/status/2137900534778733041" rel="noopener">https://x.com/shantanugoel/status/2137900534778733041</a></div>
+<div class="source">Mark Ajzenstadt：中型企业 AI 落地六点一线复盘与部门工作流边界（一手观察） · X · @mardehaym · 12月30日 02:58 GMT+8<br><a href="https://x.com/mardehaym/status/2137986511346045372" rel="noopener">https://x.com/mardehaym/status/2137986511346045372</a></div>
+<div class="foot"><a href="../">往期目录</a><a href="#masthead">回到报头</a></div>
+</div>
+</body>
+</html>
