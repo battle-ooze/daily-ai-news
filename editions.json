@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-30",
+    "weekday": "星期三",
+    "edition": "morning",
+    "path": "2026-12-30/morning.html",
+    "summary": "Anthropic 就 Claude Desktop 系统指纹采集公开道歉并承诺收紧发布审核；T3 Code 因应用描述提及 Claude 险遭 App Store 下架；SemiAnalysis 统计 Q4 单季发布 228 款 AI 模型；MiniMax M4 首登 InferenceX 实测在 GB300 跑出约 900 tok/s；Browser Use 实测 Kimi K3.2 Flash 达 Opus 5.5 水平且便宜 5 倍；OpenAI Tibo 拆解「百万 Token 单价幻觉」；T3 Code 复盘 ACP 第三方接入踩坑；Claude-Mem Endless Mode 200 轮实测省近半费用并公开适用边界；Blood 语言重写 1.7 MB Postman 替代品 Transfuse；Cloudflare 解耦多模态 Tokenizer 与 Vision Encoder；软件瓶颈反转与「Agent 工程苦涩教训」。"
+  },
+  {
     "date": "2026-12-29",
     "weekday": "星期二",
     "edition": "evening",
