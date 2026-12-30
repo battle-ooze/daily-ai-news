@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-31",
+    "weekday": "星期四",
+    "edition": "morning",
+    "path": "2026-12-31/morning.html",
+    "summary": "Anthropic CEO Dario Amodei 宣布新年将安全列为头号优先并确认抵御本周攻击；T3 Code 披露 12 月处理量破 1.5 千万亿 Token 且多数提示词已由 Agent 发出；ICLR 2027 全栈黑盒逆向基准 webProgramBench 实测 5 款前沿模型全部 0/40；NVIDIA Nemotron-Labs-Cascade-3-30B-A3B 本地 10GB 显存实测 51K 上下文仅占 132 MiB 但工具调用卡在解析器；OpenAI Codex 发放「近期最后一次」假期全量重置并澄清 Luna 模型用量误解；Google Antigravity 桌面与网页端上线四项协作更新且 Android 端一周破百万安装；OpenAI 桌面 Agent Skydive 语音控 3D 打印体验惊艳但也曝出点击停止后空跑 10 小时 40 分烧掉四成周额度的故障；Rust 浏览器运行时 Vanta 与无布局代理 52 轮实战复盘；零依赖本地代理 mcp-agentwall 0.03ms 截断 MCP 死循环；编码 Agent 上下文压缩丢进度解法、校验器报错反常识对比实验、AI 原生团队 PM 与验证清单以及 Agent 过度设计踩坑复盘。"
+  },
+  {
     "date": "2026-12-30",
     "weekday": "星期三",
     "edition": "evening",
