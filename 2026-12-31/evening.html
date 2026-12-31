@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日AI晚报｜2026年12月31日星期四</title>
+<style>
+:root{--bg:#fbfaf6;--fg:#1a1a1a;--muted:#555;--faint:#777;--rule:#c9c4b8;--subtle:#e3dfd5;--link:#1a1a1a;}
+@media (prefers-color-scheme: dark){:root{--bg:#151515;--fg:#e8e6e1;--muted:#aaa;--faint:#8f8f8f;--rule:#3a3a3a;--subtle:#2a2a2a;--link:#e8e6e1;}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",system-ui,sans-serif;line-height:1.7;font-size:16px}
+.page{max-width:76rem;margin:0 auto;padding:1.25rem 1rem 3rem}
+.serif{font-family:"Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC","SimSun",serif}
+.rule-double{border-top:1px solid var(--fg);border-bottom:1px solid var(--fg);height:5px}
+.rule-thick{border-top:2px solid var(--fg)}
+.rule-thin{border-top:1px solid var(--rule)}
+.nameplate{font-size:clamp(2.4rem,7vw,4.2rem);font-weight:600;line-height:1.15;letter-spacing:.18em;text-align:center;padding:1.05rem .18em 0.85rem 0;margin:0}
+.dateline{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.4rem 1rem;font-size:.85rem;color:var(--muted);padding:.5rem 0}
+.motto{font-size:.85rem;color:var(--faint);text-align:center;padding:.45rem 0;letter-spacing:.08em}
+.dept{font-size:1rem;font-weight:600;letter-spacing:.18em;text-align:center;margin:1.75rem 0 1rem;padding:.45rem 0;border-top:2px solid var(--fg);border-bottom:1px solid var(--rule)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,28rem),1fr));column-gap:1.75rem;row-gap:1.25rem;align-items:start}
+article{min-width:0;padding-bottom:1rem;border-bottom:1px solid var(--subtle)}
+h3{font-size:1.2rem;line-height:1.45;font-weight:600;margin:0 0 .55rem}
+p{margin:0 0 .7rem}
+.lead p{font-size:1.02rem}
+a{color:var(--link);text-decoration:underline;overflow-wrap:anywhere}
+.source{font-size:.85rem;color:var(--muted);margin:0 0 .65rem}
+.foot{margin-top:2rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 1rem;font-size:.85rem;color:var(--muted);border-top:1px solid var(--rule);padding-top:.75rem}
+.foot a{color:var(--muted)}
+.archive{list-style:none;padding:0;margin:0}
+.archive li{padding:.8rem 0;border-bottom:1px solid var(--subtle)}
+.archive .d{font-weight:600}
+.badge{display:inline-block;border:1px solid var(--rule);border-radius:3px;padding:0 .45em;font-size:.8rem;margin:0 .4rem;color:var(--muted)}
+.archive .s{color:var(--muted);font-size:.92rem;margin-top:.2rem}
+</style>
+</head>
+<body id="top">
+<div class="page">
+<header id="masthead">
+<div class="rule-double"></div>
+<h1 class="nameplate serif">每日AI晚报</h1>
+<div class="rule-thick"></div>
+<div class="dateline"><span>2026年12月31日星期四</span><span>晚刊</span><span>亚洲/香港时间（GMT+8）</span></div>
+<div class="rule-thin"></div>
+<div class="motto">只收录能核对到来源的消息</div>
+<div class="rule-double"></div>
+</header>
+<h2 class="dept">今日导读</h2><div class="lead">
+<p>阿里通义发布 Qwen-Audio-4 系列语音模型（Live、ASR、TTS），主打原生全双工交互与智能体并行执行；Artificial Analysis 同日发布三项独立评测，ASR 以 1.58% 词错率登顶、英语 TTS 拿下双榜第一，但全双工 Live（alpha）首音延迟达 1.76 秒、输入音频成本升至 $2.34/小时，显示端到端语音智能体在延迟与成本上仍有明显权衡。</p>
+<p>桌面端 Computer Use 密集落地：模思智能推出基于 MOSS-Live 的 macOS 全双工桌面 Agent「Mossdive」内测，开源社区基于 MiniCPM-o 5.5 推出 Mac 桌面助手 OpenGenie，国内开发者分享轻量化 Windows 桌面 CUA「Commi」的快捷键优先、ACP 联动与双向 MCP 隔离方案；另有一手开发者核查 23 个热门操控仓库，确认 3.96 万星的 UI-TARS-desktop 已归档。</p>
+<p>安全与工具方面，开发者在已移除 Umber Finch 的 Claude Desktop 20.3155.2 上实测抓包，发现客户端仍向 s-cdn.anthropic.com 发送含 77 项非空参数的请求，并存在 Glistening Summit 代码；阶跃星辰 Step Code Desktop 面向长时程多子 Agent 开发提供截至 12 月 31 日的免订阅免费额度；Unsloth 开源跨平台本地多模态桌面工具 Creative Studio，支持 Qwen-Image 与 MiniMax-H3。</p>
+<p>Agent 工作流一线复盘聚焦记忆与技能质量：开发者指出群聊自嘲与复读机极易污染 LLM 自主写入的长期记忆；独立开发者复盘用 Opus 5.6 全面升级 Motion Skill 后动效过于炫技反伤 B-Roll 画面解释力；另有观察指出海外 Personal Agent 率先在 40–50 岁高事务焦虑群体中跑出付费规模，而国内高度成熟的移动生态反而抬高了迁移门槛。</p>
+</div>
+<h2 class="dept">AI 要闻</h2><div class="cols">
+<article>
+<h3 class="serif">阿里通义发布 Qwen-Audio-4 系列语音模型：全双工 Live、153 语种 ASR 与可控 TTS 同步上线</h3>
+<p>阿里通义千问团队（@Alibaba_Qwen）于 12 月 31 日发布 Qwen-Audio-4 系列语音模型，拆分为实时交互、语音识别与语音合成三条专用线：Qwen-Audio-4-Live 为原生全双工模型，支持边听边说以及对话与智能体任务并行执行；Qwen-Audio-4-ASR 支持 153 种语言的多模态上下文增强识别，内置实时说话人分离、视觉上下文融合与可控文本润色；Qwen-Audio-4-TTS 支持 138 种语言，可独立控制音色身份与说话风格。</p>
+<p>官方随后确认 Qwen-Audio-4-TTS 已面向全球开放调用。来源性质：官方。原帖见 <a href="https://x.com/Alibaba_Qwen/status/2138470285439598687" rel="noopener">@Alibaba_Qwen 发布原帖</a> 与 <a href="https://x.com/Alibaba_Qwen/status/2138474505819578682" rel="noopener">@Alibaba_Qwen 全球上线说明</a>。</p>
+</article>
+<article>
+<h3 class="serif">模思智能推出 macOS 全双工桌面 Agent「Mossdive」内测，Windows 版已在规划</h3>
+<p>模思智能（@MOSS_Global）发布桌面端 Computer Use 产品 Mossdive，将全双工语音交互系统 MOSS-Live 接入桌面操控，能够在同一时间查看屏幕画面、与用户实时语音对话并操作 Mac。官方释出多组 1 倍原速演示视频，目前已在 macOS 端 MosMos Beta 中开放内测，并在评论区回复确认 Windows 版本正在开发中。来源性质：官方。原帖见 <a href="https://x.com/MOSS_Global/status/2138114091411722628" rel="noopener">@MOSS_Global 发布原帖</a> 与 <a href="https://x.com/MOSS_Global/status/2138489578868850975" rel="noopener">@MOSS_Global 回复说明</a>。</p>
+</article>
+<article>
+<h3 class="serif">Claude Desktop 停用 Umber Finch 后再现两套指纹机制：开发者 Mac 实测抓包 Sift 与 Glistening Summit</h3>
+<p>在 Anthropic 宣布停用并移除 Claude Desktop 隐藏设备检测模块 Umber Finch 后，开发者 @gocacheme 在本机 Mac 上实测检查已更新的 Claude Desktop 20.3155.2 客户端，发现仍存在另外两套设备指纹系统：第三方反欺诈服务 Sift，以及疑似 Anthropic 自研的 Glistening Summit。</p>
+<p>@gocacheme 称，就在 Anthropic 声明测试结束（12 月 27 日）的次日（12 月 28 日），本机客户端仍向 s-cdn.anthropic.com 发送了包含 77 个非空查询参数的请求并收到 1×1 GIF 响应，其本地日志中最早一条同类请求可追溯至 5 月 2 日；同时其本机文件中也检索到了 Glistening Summit 代码（共用 Umber Finch 的设备校验端点，支持 WebGL 与 Canvas 指纹并含部分加密的 WebAssembly 采集器），但暂无法确认该模块是否仍在对外回传数据。来源性质：一手实测。原帖见 <a href="https://x.com/gocacheme/status/2138095993614954539" rel="noopener">@gocacheme 实测原帖</a>。</p>
+</article>
+</div>
+<h2 class="dept">新模型与独立评测</h2><div class="cols">
+<article>
+<h3 class="serif">Artificial Analysis 三项实测拆解 Qwen-Audio-4：ASR 与英语 TTS 登顶，全双工 Live 延迟与成本偏高</h3>
+<p>第三方独立评测机构 Artificial Analysis（@ArtificialAnlys）围绕 Qwen-Audio-4 三款模型公布实测数据。非流式语音转文字方面，Qwen-Audio-4-ASR 在 AA-WER Index 以 1.58% 词错率排名第 1，微弱领先 Seed ASR 2.5（1.59%），较前代 Qwen3 ASR Flash（3.94%）大幅下降；单价 $1.68/千分钟低于 Seed ASR 2.5（$2.00），但 38 倍实时转写速度慢于多数前十名高精度模型。</p>
+<p>语音合成方面，Qwen-Audio-4-TTS 在 Speech Arena 的 Provider Voice 与 Controlled Voice 英语双榜均列第 1（Controlled Voice 略高于 MOSS-TTS-2.0-Pro-Preview），普通话排名第 3，落后于 Seed TTS 3.0 与 MOSS-TTS-2.0-Pro-Preview。</p>
+<p>全双工语音交互方面，Qwen-Audio-4-Live（alpha）在 Speech to Speech Index 拿下 88.9 分位列第 5（高于 Qwen Audio 3.1 Realtime Flash 的 84.7 分），并在 τ-Voice 2.0 取得 89.6% 排名第 1，Speech Agent Arena 任务成功率达 93.9%（第 6，综合第 22）。但实测同时暴露工程取舍：输入音频小时成本由 $0.49 跳升至 $2.34，首音输出延迟（TTFA）为 1.76 秒，居前十名最慢。来源性质：独立评测。原帖见 <a href="https://x.com/ArtificialAnlys/status/2138504748340740273" rel="noopener">ASR 评测</a>、<a href="https://x.com/ArtificialAnlys/status/2138152552936124831" rel="noopener">TTS 评测</a> 与 <a href="https://x.com/ArtificialAnlys/status/2138558499407749511" rel="noopener">Live 评测</a>。</p>
+</article>
+<article>
+<h3 class="serif">Artificial Analysis 发布「智能度 vs 单任务耗时」前沿图：最快与最强模型耗时差距拉大至 55 倍</h3>
+<p>Artificial Analysis（@ArtificialAnlys）发布智能指数与单任务完成耗时的帕累托前沿对比图，显示前沿上的模型几乎全部为 12 月新发布的版本（Claude Opus/Sonnet 5.6、GPT-6.3 Astra、Gemini Helium），唯一保留在前沿上的 12 月前模型为 GPT-6 Luna。</p>
+<p>实测耗时跨度为 Agent 系统选型提供了直观约束：处于前沿最快端的 GPT-6 Luna（low effort）单任务平均仅需 29 秒，而智能度最高的 Claude Opus 5.6（max）单任务平均耗时达 27 分钟，两者时间成本相差超过 55 倍，意味着生产级工作流必须按任务复杂度分层路由而非盲目套用最高档推理。来源性质：独立评测。原帖见 <a href="https://x.com/ArtificialAnlys/status/2138440325429616781" rel="noopener">@ArtificialAnlys 评测原帖</a>。</p>
+</article>
+</div>
+<h2 class="dept">编程助手工具与额度</h2><div class="cols">
+<article>
+<h3 class="serif">阶跃星辰 Step Code Desktop 跨年免订阅送额度：面向长时程开发与多子 Agent 并行改文件</h3>
+<p>阶跃星辰（@StepFun_ai）宣布桌面端编程工作台 Step Code Desktop 的跨年免费额度活动持续至 12 月 31 日，无需订阅，打开桌面客户端即可领取使用。据官方介绍，Step Code Desktop 深度集成阶跃系列模型，主打可持续运行数小时的长时程复杂开发任务：主进程维持全局上下文，多个子 Agent 跨文件并行修改代码，并支持单条命令发布静态站点。来源性质：官方。原帖见 <a href="https://x.com/StepFun_ai/status/2138295316684415194" rel="noopener">@StepFun_ai 活动原帖</a> 与 <a href="https://x.com/StepFun_ai/status/2137562420566806965" rel="noopener">@StepFun_ai 产品介绍</a>。</p>
+</article>
+</div>
+<h2 class="dept">前端与开源</h2><div class="cols">
+<article>
+<h3 class="serif">基于 MiniCPM-o 5.5 的 Mac 开源桌面 Agent「OpenGenie」发布：端侧全双工监听与控屏并行</h3>
+<p>开发者 @BlackiTank 发布基于面壁智能 MiniCPM-o 5.5 构建的 Mac 开源桌面助手 OpenGenie，并放出 1 分钟实机演示，展示在监听语音指令的同时同步操作 macOS 桌面应用的能力。面壁智能开源社区 @OpenBMB 转发认可该实现，称其展示了 Apple Silicon 环境下原生全双工交互与工具调用结合的本地桌面 Agent 路径。来源性质：一手与官方点评。原帖见 <a href="https://x.com/BlackiTank/status/2138220690667180114" rel="noopener">@BlackiTank 发布原帖</a> 与 <a href="https://x.com/OpenBMB/status/2138228224937406860" rel="noopener">@OpenBMB 转发原帖</a>。</p>
+</article>
+<article>
+<h3 class="serif">Unsloth Creative Studio 开源发布：跨平台纯本地运行 Qwen-Image 与 MiniMax-H3</h3>
+<p>开源微调与推理优化团队 Unsloth（@UnslothAI）发布开源本地多模态创作桌面工具 Unsloth Creative Studio，支持 macOS、Windows 与 Linux，可在本地离线生成图像、音频与视频，内置 FLUX 3、Qwen-Image、MiniMax-H3、Kokoro 等主流模型，并通过自定义算子内核加速本地推理与训练。来源性质：官方。原帖见 <a href="https://x.com/UnslothAI/status/2138283930663149622" rel="noopener">@UnslothAI 发布原帖</a>。</p>
+</article>
+<article>
+<h3 class="serif">23 个热门 Computer Use 与手机操控开源仓库提交核查：3.96 万星 UI-TARS-desktop 已归档</h3>
+<p>中文开发者 @leaf_sanren 逐一核查了 23 个高星 Computer Use 与真机操控 GitHub 仓库的近期提交记录，点出两个容易踩坑的高星过时项目：3.96 万星的 UI-TARS-desktop 已于 2026 年 10 月 9 日正式归档（ARCHIVED）停止维护；1.03 万星的 self-operating-computer 虽有 12 月提交记录，但实为修改 README，最近一次代码更新停留在 2025 年 5 月。</p>
+<p>在仍保持高频维护的 9 个项目中，桌面端包括跨平台沙盒基建 cua、本地录屏索引工具 screenpipe、支持本地 Ollama 的 Agent-S，以及为每个 Agent 分配独立虚拟显示器、避免争抢主屏鼠键的 agent-screen；移动端包括 mobile-mcp、支持高危动作审批的 Pinky、iPhone 本机运行的 Poki、借 macOS 15+ iPhone 镜像实现手机零安装的 mirroir-mcp 及 Android 串流工具 skyphone。作者同时提示现实限制：镜像方案受 macOS 15+ 与苹果地区限制，本机安装方案首次仍需插线配 Apple ID。来源性质：一手核查。原帖见 <a href="https://x.com/leaf_sanren/status/2138277679723872693" rel="noopener">@leaf_sanren 核查原帖</a>。</p>
+</article>
+</div>
+<h2 class="dept">本地 skills/MCP</h2><div class="cols">
+<article>
+<h3 class="serif">Windows 桌面 CUA「Commi」架构分享：快捷键优先、ACP 联动本机编码 Agent 与双向 MCP 隔离</h3>
+<p>中文开发者 @du6liu 分享了自研 Windows 主力机桌面 CUA（Computer Use Agent）「Commi」的设计取舍与 1 分 20 秒演示。对照 SkyDive 依赖重模型与重音视频基础设施、以及部分开源复刻仍需独立高显存 GPU 服务器的痛点，Commi 选择轻量常驻、受控执行路线：能用系统快捷键完成的操作绝不盲点鼠标以减少误触；遇到歧义停下来追问，执行命令或改文件前先明示意图并支持按 Esc 随时急停；完成后做结果核验并全程留痕，高频多步流程可沉淀为脚本库复用。</p>
+<p>在生态接入上，Commi 采用两项关键设计：一是通过 ACP 伙伴机制连接本机已有的 Codex、DSH、OpenClaw 等智能体，桌面跑腿交由 Commi、复杂推理派发给后台搭档；二是支持双向 MCP，既可把受控的桌面操控能力按窗口、时限和单次审批粒度暴露给外部 Agent，也可反向调用本机 MCP 工具。该项目目前尚未正式开源，处于小范围试用交流阶段。来源性质：一手。原帖见 <a href="https://x.com/du6liu/status/2138457716695715931" rel="noopener">@du6liu 分享原帖</a>。</p>
+</article>
+</div>
+<h2 class="dept">Agent 工作流</h2><div class="cols">
+<article>
+<h3 class="serif">群聊机器人记忆插件踩坑：自嘲玩笑与群友复读如何污染 LLM 自主写入的长期记忆</h3>
+<p>开发者 @libinyaminAI 分享了开发 QQ 群机器人记忆插件时遇到的两类典型脏数据问题，指出多人社群场景与一对一 Personal Agent 的记忆提取逻辑存在本质差异。尽管同样交给大模型判断是否写入长期记忆，但群聊中高频出现两类干扰信号：一是群友自嘲或反话（例如调侃「考研考砸了准备二战」），若直接写入用户画像反而造成误判；二是群内常见的「复读机」行为，多位成员复制粘贴同一句话时，系统容易把同一条内容错误归档到每个人的个人记忆中。这类案例提醒团队在设计 Agent 记忆写入层时，需要把语境置信度与去重过滤前置于模型摘要之前。来源性质：一手。原帖见 <a href="https://x.com/libinyaminAI/status/2138240794301538432" rel="noopener">@libinyaminAI 复盘原帖</a>。</p>
+</article>
+<article>
+<h3 class="serif">Motion Skill 盲目用新模型升级动效翻车复盘：过度「酷炫」反伤 B-Roll 画面解释力</h3>
+<p>独立开发者 @yihui_indie 复盘了一次用新模型批量改造 Agent Skill 的反面教训：在 Opus 5.6 上线后，其顺手让新模型将视频工具里的 Motion Skill 动效全部重做升级，结果生成的动效虽然视觉上非常酷炫，但在实际 B-Roll 画面中反而喧宾夺主。作者随后回滚并删减了不适配的动效，总结称技能升级不能以「模型更强、输出更复杂」为目标，动效的核心职责应是合理服务并解释画面。来源性质：一手。原帖见 <a href="https://x.com/yihui_indie/status/2138534961426911350" rel="noopener">@yihui_indie 复盘原帖</a>。</p>
+</article>
+<article>
+<h3 class="serif">Personal Agent 用户画像反常识观察：40–50 岁事务型人群成海外主力，国内成熟移动生态反成迁移阻力</h3>
+<p>中文产品观察者 @MarkMoTHU 结合海外 Personal Agent 的用户结构数据提出反常识观点：真正率先为 Personal Agent 付费并贡献主要增量的并非年轻极客，而是 40–50 岁的中年群体。其援引数据称，Pickle 在韩国的用户增长中 40–50 岁群体贡献近半增量；Meta Muse 中 45 岁以上用户占比达 53.2%、25 岁以下仅占 8.6%，平均客单价约 183 美元且购物与产品研究占任务量的 25.4%。</p>
+<p>作者分析认为，这一人群日常面对家庭、账单、续费、报税与预约等跨应用且有硬性截止日期的琐碎事务，遗漏成本远高于年轻人，因此更愿意为「长期记忆 + 后台跟进 + 主动提醒 + 代执行」买单；而国内移动互联网超级 App 生态过于成熟顺滑，反而压低了日常事务的时间机会成本，导致国内通用 Personal Agent 难以在大众场景迅速破圈。来源性质：一手观察（文中行业占比数据为作者引用）。原帖见 <a href="https://x.com/MarkMoTHU/status/2138202300602814467" rel="noopener">@MarkMoTHU 观察原帖</a>。</p>
+</article>
+</div>
+<h2 class="dept">主要来源</h2>
+<div class="source">Alibaba Qwen：发布 Qwen-Audio-4 系列（Live / ASR / TTS）语音模型（官方） · X · @Alibaba_Qwen · 12月31日 11:00 CST<br><a href="https://x.com/Alibaba_Qwen/status/2138470285439598687" rel="noopener">https://x.com/Alibaba_Qwen/status/2138470285439598687</a></div>
+<div class="source">Alibaba Qwen：确认 Qwen-Audio-4-TTS 已全球开放（官方） · X · @Alibaba_Qwen · 12月31日 11:17 CST<br><a href="https://x.com/Alibaba_Qwen/status/2138474505819578682" rel="noopener">https://x.com/Alibaba_Qwen/status/2138474505819578682</a></div>
+<div class="source">Artificial Analysis：Qwen-Audio-4-ASR 以 1.58% WER 登顶 AA-WER Index（独立评测） · X · @ArtificialAnlys · 12月31日 13:17 CST<br><a href="https://x.com/ArtificialAnlys/status/2138504748340740273" rel="noopener">https://x.com/ArtificialAnlys/status/2138504748340740273</a></div>
+<div class="source">Artificial Analysis：Qwen-Audio-4-TTS 拿下英语 Speech Arena 双榜第 1、普通话第 3（独立评测） · X · @ArtificialAnlys · 12月30日 13:57 CST<br><a href="https://x.com/ArtificialAnlys/status/2138152552936124831" rel="noopener">https://x.com/ArtificialAnlys/status/2138152552936124831</a></div>
+<div class="source">Artificial Analysis：Qwen-Audio-4-Live（alpha）语音交互评测与延迟/成本拆解（独立评测） · X · @ArtificialAnlys · 12月31日 16:50 CST<br><a href="https://x.com/ArtificialAnlys/status/2138558499407749511" rel="noopener">https://x.com/ArtificialAnlys/status/2138558499407749511</a></div>
+<div class="source">Artificial Analysis：Intelligence vs Time per Task 前沿对比（独立评测） · X · @ArtificialAnlys · 12月31日 09:01 CST<br><a href="https://x.com/ArtificialAnlys/status/2138440325429616781" rel="noopener">https://x.com/ArtificialAnlys/status/2138440325429616781</a></div>
+<div class="source">MOSS Global：发布 macOS 全双工桌面 Agent「Mossdive」内测（官方） · X · @MOSS_Global · 12月30日 11:24 CST<br><a href="https://x.com/MOSS_Global/status/2138114091411722628" rel="noopener">https://x.com/MOSS_Global/status/2138114091411722628</a></div>
+<div class="source">MOSS Global：确认 Mossdive Windows 版本正在开发中（官方） · X · @MOSS_Global · 12月31日 12:17 CST<br><a href="https://x.com/MOSS_Global/status/2138489578868850975" rel="noopener">https://x.com/MOSS_Global/status/2138489578868850975</a></div>
+<div class="source">gocacheme：Mac 实测 Claude Desktop 20.3155.2 仍发 Sift 请求并含 Glistening Summit 代码（一手） · X · @gocacheme · 12月30日 10:13 CST<br><a href="https://x.com/gocacheme/status/2138095993614954539" rel="noopener">https://x.com/gocacheme/status/2138095993614954539</a></div>
+<div class="source">StepFun：Step Code Desktop 跨年免订阅免费额度持续至 12 月 31 日（官方） · X · @StepFun_ai · 12月30日 23:25 CST<br><a href="https://x.com/StepFun_ai/status/2138295316684415194" rel="noopener">https://x.com/StepFun_ai/status/2138295316684415194</a></div>
+<div class="source">StepFun：Step Code Desktop 长时程开发与多子 Agent 并行功能介绍（官方） · X · @StepFun_ai · 12月28日 22:52 CST<br><a href="https://x.com/StepFun_ai/status/2137562420566806965" rel="noopener">https://x.com/StepFun_ai/status/2137562420566806965</a></div>
+<div class="source">BlackiTank：基于 MiniCPM-o 5.5 开源 Mac 全双工桌面助手 OpenGenie（一手） · X · @BlackiTank · 12月30日 18:28 CST<br><a href="https://x.com/BlackiTank/status/2138220690667180114" rel="noopener">https://x.com/BlackiTank/status/2138220690667180114</a></div>
+<div class="source">OpenBMB：转发并肯定 OpenGenie 在 Apple Silicon 上的全双工与工具调用实践（官方） · X · @OpenBMB · 12月30日 18:58 CST<br><a href="https://x.com/OpenBMB/status/2138228224937406860" rel="noopener">https://x.com/OpenBMB/status/2138228224937406860</a></div>
+<div class="source">Unsloth AI：开源跨平台本地多模态工具 Unsloth Creative Studio（官方） · X · @UnslothAI · 12月30日 22:39 CST<br><a href="https://x.com/UnslothAI/status/2138283930663149622" rel="noopener">https://x.com/UnslothAI/status/2138283930663149622</a></div>
+<div class="source">leaf_sanren：23 个 Computer Use 与手机操控开源仓库近期提交核查与排雷（一手） · X · @leaf_sanren · 12月30日 22:15 CST<br><a href="https://x.com/leaf_sanren/status/2138277679723872693" rel="noopener">https://x.com/leaf_sanren/status/2138277679723872693</a></div>
+<div class="source">du6liu：Windows 桌面 CUA「Commi」架构取舍、ACP 联动与双向 MCP 隔离分享（一手） · X · @du6liu · 12月31日 10:10 CST<br><a href="https://x.com/du6liu/status/2138457716695715931" rel="noopener">https://x.com/du6liu/status/2138457716695715931</a></div>
+<div class="source">libinyaminAI：QQ 群机器人记忆插件开发中自嘲与复读机污染记忆复盘（一手） · X · @libinyaminAI · 12月30日 19:48 CST<br><a href="https://x.com/libinyaminAI/status/2138240794301538432" rel="noopener">https://x.com/libinyaminAI/status/2138240794301538432</a></div>
+<div class="source">yihui_indie：用 Opus 5.6 升级 Motion Skill 动效过度酷炫反伤 B-Roll 复盘（一手） · X · @yihui_indie · 12月31日 15:17 CST<br><a href="https://x.com/yihui_indie/status/2138534961426911350" rel="noopener">https://x.com/yihui_indie/status/2138534961426911350</a></div>
+<div class="source">MarkMoTHU：Personal Agent 海外中年事务型用户画像与国内落地阻力分析（一手观察） · X · @MarkMoTHU · 12月30日 17:15 CST<br><a href="https://x.com/MarkMoTHU/status/2138202300602814467" rel="noopener">https://x.com/MarkMoTHU/status/2138202300602814467</a></div>
+<div class="foot"><a href="../">往期目录</a><a href="#masthead">回到报头</a></div>
+</div>
+</body>
+</html>
