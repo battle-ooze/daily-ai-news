@@ -2,6 +2,13 @@
   {
     "date": "2027-01-01",
     "weekday": "星期五",
+    "edition": "evening",
+    "path": "2027-01-01/evening.html",
+    "summary": "MiniMax M4 2.74T 权重开源倒计时上线；魔搭发布开源多模态决策模型 Piccolo1.5；Kimi K2.5 与 MiniMax M4 技术报告训练曲线遭 Python 逐点复核现固定随机种子插值痕迹；OpenBMB 公布 1GB 内存端侧四模型桌面伴侣 PineaOps；@tison1096 提出面向 Intention Groups 的 AI Code Review 工作流。"
+  },
+  {
+    "date": "2027-01-01",
+    "weekday": "星期五",
     "edition": "morning",
     "path": "2027-01-01/morning.html",
     "summary": "SpaceX 发布 Grok 5 Beta，Artificial Analysis 实测综合 60 分且 AA-Briefcase 登顶；OpenAI Codex 曝关闭分析后仍上报 Git diff 漏洞并宣布北京时间今早 09:00 再放一轮额度重置；Anthropic 遭 Claude 桌面端隐私拟议集体诉讼；Pollen 开源 Agent Skills 版本锁与 SHA-256 校验，Addy Osmani 与多起一线复盘拆解校验闭环与并行防踩踏。"
