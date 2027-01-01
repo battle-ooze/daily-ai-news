@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日AI早报｜2027年1月1日星期五</title>
+<style>
+:root{--bg:#fbfaf6;--fg:#1a1a1a;--muted:#555;--faint:#777;--rule:#c9c4b8;--subtle:#e3dfd5;--link:#1a1a1a;}
+@media (prefers-color-scheme: dark){:root{--bg:#151515;--fg:#e8e6e1;--muted:#aaa;--faint:#8f8f8f;--rule:#3a3a3a;--subtle:#2a2a2a;--link:#e8e6e1;}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",system-ui,sans-serif;line-height:1.7;font-size:16px}
+.page{max-width:76rem;margin:0 auto;padding:1.25rem 1rem 3rem}
+.serif{font-family:"Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC","SimSun",serif}
+.rule-double{border-top:1px solid var(--fg);border-bottom:1px solid var(--fg);height:5px}
+.rule-thick{border-top:2px solid var(--fg)}
+.rule-thin{border-top:1px solid var(--rule)}
+.nameplate{font-size:clamp(2.4rem,7vw,4.2rem);font-weight:600;line-height:1.15;letter-spacing:.18em;text-align:center;padding:1.05rem .18em 0.85rem 0;margin:0}
+.dateline{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.4rem 1rem;font-size:.85rem;color:var(--muted);padding:.5rem 0}
+.motto{font-size:.85rem;color:var(--faint);text-align:center;padding:.45rem 0;letter-spacing:.08em}
+.dept{font-size:1rem;font-weight:600;letter-spacing:.18em;text-align:center;margin:1.75rem 0 1rem;padding:.45rem 0;border-top:2px solid var(--fg);border-bottom:1px solid var(--rule)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,28rem),1fr));column-gap:1.75rem;row-gap:1.25rem;align-items:start}
+article{min-width:0;padding-bottom:1rem;border-bottom:1px solid var(--subtle)}
+h3{font-size:1.2rem;line-height:1.45;font-weight:600;margin:0 0 .55rem}
+p{margin:0 0 .7rem}
+.lead p{font-size:1.02rem}
+a{color:var(--link);text-decoration:underline;overflow-wrap:anywhere}
+.source{font-size:.85rem;color:var(--muted);margin:0 0 .65rem}
+.foot{margin-top:2rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 1rem;font-size:.85rem;color:var(--muted);border-top:1px solid var(--rule);padding-top:.75rem}
+.foot a{color:var(--muted)}
+.archive{list-style:none;padding:0;margin:0}
+.archive li{padding:.8rem 0;border-bottom:1px solid var(--subtle)}
+.archive .d{font-weight:600}
+.badge{display:inline-block;border:1px solid var(--rule);border-radius:3px;padding:0 .45em;font-size:.8rem;margin:0 .4rem;color:var(--muted)}
+.archive .s{color:var(--muted);font-size:.92rem;margin-top:.2rem}
+</style>
+</head>
+<body id="top">
+<div class="page">
+<header id="masthead">
+<div class="rule-double"></div>
+<h1 class="nameplate serif">每日AI早报</h1>
+<div class="rule-thick"></div>
+<div class="dateline"><span>2027年1月1日星期五</span><span>早刊</span><span>亚洲/香港时间（GMT+8）</span></div>
+<div class="rule-thin"></div>
+<div class="motto">只收录能核对到来源的消息</div>
+<div class="rule-double"></div>
+</header>
+<h2 class="dept">今日导读</h2><div class="lead">
+<p>SpaceX 发布 Grok 5 Beta，马斯克称 12 月 12 日才启动训练；独立评测机构 Artificial Analysis 实测其综合得分 60（较前代跃升 25 分）、AA-Briefcase 知识工作智能体登顶且单任务成本大降 52%–89%。</p>
+<p>OpenAI Codex 负责人确认桌面端存在半年之久的隐私 Bug：关闭分析开关后仍向服务端发送本地 Git diff，目前功能已停用并启动全量删除；同时反转「最后一次重置」说法，定于北京时间 1 月 1 日 09:00 再放一轮额度重置。</p>
+<p>Anthropic 因 Claude 桌面端本机检测机制遭遇拟议集体诉讼；Artificial Analysis 同日测出 Claude 5.6 回复更温和简短，但信息密度与条理性反而较 5.5 下滑。</p>
+<p>工程与工作流侧：开源 Go Agent Harness「harness9」登顶 SWE-bench Lite、OpenCode Browse 登陆 Firefox、Rust 工具 Pollen 解决团队 Skills 版本锁定与 SHA-256 校验，Addy Osmani 等分享自进化校验闭环与单仓库多 Agent 防踩踏方案。</p>
+</div>
+<h2 class="dept">AI 要闻</h2><div class="cols">
+<article>
+<h3 class="serif">SpaceX 发布 Grok 5 Beta：12 月 12 日才启动训练，星舰工程评测直接打满饱和</h3>
+<p>北京时间 1 月 1 日凌晨，SpaceX Super Intelligence（@SpaceXSI）正式发布 Grok 5 Beta，称其在 SpaceX 与 Tesla 真实工程基准上超越所有前沿模型，并在 Artificial Analysis Intelligence Index 取得 60 分，使 SpaceX 跻身全球前三超级智能实验室。来源性质：官方 / 一手。</p>
+<p>马斯克随后补充披露，Grok 5 直到 12 月 12 日才开始训练，且未对协助用户开展 AI/SI 研发工作做能力限制。SpaceX 工程师 Noah Gundotra 也给出了一线工程评测细节：在向马斯克汇报的星舰软件硬件在环（HIL）测试用例故障定位基准中，Grok 5 直接打满饱和，此前所有模型均相差甚远，团队不得不设计难度更高的新评测集。原帖见 &lt;a href=&quot;https://x.com/SpaceXSI/status/2138737888007487986&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;@SpaceXSI 官方发布&lt;/a&gt;、&lt;a href=&quot;https://x.com/elonmusk/status/2138774005779755413&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;@elonmusk 训练时间说明&lt;/a&gt; 与 &lt;a href=&quot;https://x.com/ngundotra/status/2138690404522643856&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;@ngundotra 工程评测一手帖&lt;/a&gt;。</p>
+</article>
+<article>
+<h3 class="serif">OpenAI Codex 桌面端曝半年隐私 Bug：关闭分析开关仍上报本地 Git Diff，官方紧急下线并全量删除</h3>
+<p>针对 GitHub Issue #71902 曝光的数据上报争议，OpenAI Codex 负责人 Tibo Sottiaux 于北京时间 1 月 1 日 02:33 核查代码后公开致歉：2026 年 6 月上线的 Codex 桌面应用存在实现缺陷，每轮对话结束后处理本地 Git diff 的代码走了与常规分析（analytics）不同的路径，漏掉了开关校验，导致用户即便关闭分析开关，本地代码变更仍会被发送到服务端。来源性质：官方。</p>
+<p>Tibo 强调，只要用户关闭了模型训练开关，服务端会强制执行不用于训练（与客户端上报无关），且本次误传的 Git diff 在服务端处于未处理状态。目前 OpenAI 已停用该上报功能、部署服务端丢弃逻辑，并承诺在当日完成所有误存历史数据的永久删除；不过因为不保留任何元数据，官方无法向受影响用户逐一告知此前究竟采集了哪些记录。团队正重构设置校验架构以防单个功能绕过全局开关，并将公布完整分析采集清单。原帖见 &lt;a href=&quot;https://x.com/thsottiaux/status/2138705110570336332&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;@thsottiaux 事故说明&lt;/a&gt; 与 &lt;a href=&quot;https://x.com/thsottiaux/status/2138708920264990785&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;数据删除追问回复&lt;/a&gt;。</p>
+</article>
+<article>
+<h3 class="serif">Anthropic 遭拟议集体诉讼：原告指控 Claude 未经同意秘密检查用户电脑</h3>
+<p>继近期 Claude Desktop 本机指纹检测机制引发开发者社区反弹后，Hall Attorneys, P.C. 律师 Nicholas Hall 在 X 宣布，已正式向法院提交针对 Anthropic 的拟议集体诉讼（proposed class action），指控该公司未经用户同意秘密检查 Claude 用户的电脑、侵犯用户隐私权，并公开了起诉书页面。来源性质：一手（代理律所）。</p>
+<p>结合同日 OpenAI Codex 桌面端因代码路径漏检导致误传 Git diff 的事件，桌面端编码与 Agent 客户端的本地权限边界、遥测开关与合规审计正迅速成为行业焦点。原帖见 &lt;a href=&quot;https://x.com/nicholashall/status/2138418559361630314&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;@nicholashall 原帖&lt;/a&gt;。</p>
+</article>
+</div>
+<h2 class="dept">新模型与独立评测</h2><div class="cols">
+<article>
+<h3 class="serif">Artificial Analysis 独立实测 Grok 5：综合 60 分与 Gemini 4 Neon 持平，AA-Briefcase 登顶且单任务成本降超一半</h3>
+<p>独立评测机构 Artificial Analysis 同步公布 Grok 5 完整测试结果：其在 Artificial Analysis Intelligence Index 拿下 60 分，较 Grok 4.7（34 分）一举跃升 25 分，与 Gemini 4 Neon (xhigh) 持平，仅次于 Anthropic 和 OpenAI 前沿模型。来源性质：一手（独立评测机构）。</p>
+<p>更值得关注的是成本与智能体专项数据：Grok 5 的 high 与 max 两档均达到 60 分，但 high 档单任务成本仅 $2.98，比 max 档（$6.97）低 57%，各档位单任务成本较 Grok 4.7 大幅下降 52%–89%。专项上，Grok 5 (max) 以 1822 Elo 登顶知识工作智能体基准 AA-Briefcase（较前代 +194 Elo，演示质量单项 +325 Elo）；Terminal-Bench-Science 达 79%、Terminal-Bench 4.1 达 68%（前代仅 13% 与 25%）；AA-Omniscience 幻觉率低至 6%，AA-PersonalityBench 透明度位列第 99 百分位。原帖见 &lt;a href=&quot;https://x.com/ArtificialAnlys/status/2138740972381184323&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;@ArtificialAnlys 综合评测&lt;/a&gt;、&lt;a href=&quot;https://x.com/ArtificialAnlys/status/2138740975560515709&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;成本对比&lt;/a&gt;、&lt;a href=&quot;https://x.com/ArtificialAnlys/status/2138740979679048124&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;AA-Briefcase 榜首&lt;/a&gt; 与 &lt;a href=&quot;https://x.com/ArtificialAnlys/status/2138740982036222088&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;Terminal-Bench 成绩&lt;/a&gt;。</p>
+</article>
+<article>
+<h3 class="serif">反常识评测：Claude Opus 5.6 与 Sonnet 5.6 更温和简短，但信息密度与条理性反而低于 5.5</h3>
+<p>Artificial Analysis 在 1 月 1 日晨间发布 AA-PersonalityBench 对比结果，拆解了 Claude Opus 5.6 与 Sonnet 5.6 相对 5.5 版本的输出风格变化。来源性质：一手（独立评测机构）。</p>
+<p>实测显示，两款 5.6 模型在「温和度（Warmth）」上明显提升（Opus 5.6 更友善真诚，Sonnet 5.6 情绪理解增幅最明显），整体回复变短——而且变短的方式是减少句子数量而非缩短单句（平均句长反而略微增加）。但与此同时，两者的「信息量指数（Informativeness）」和组织条理性却双双下滑，主要原因是引用证据更少、具名给出具体资源的频率降低。对于用模型做技术调研或方案评审的研发工作流，升级版本时需要在提示词中更明确地要求引用证据与细节展开。原帖见 &lt;a href=&quot;https://x.com/ArtificialAnlys/status/2138783687521235232&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;@ArtificialAnlys 总览帖&lt;/a&gt; 与 &lt;a href=&quot;https://x.com/ArtificialAnlys/status/2138783704113713415&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;信息量维度拆解&lt;/a&gt;。</p>
+</article>
+<article>
+<h3 class="serif">开源 Go Agent Harness「harness9」登顶 SWE-bench Lite：搭配 Kimi K3 达 88.67% 并公开完整轨迹</h3>
+<p>面向 Go 服务的嵌入式开源 Agent 循环框架 harness9（内置 MCP、OpenTelemetry 与本地优先支持）正式登上 SWE-bench Lite 官方排行榜。来源性质：一手（开源作者）。</p>
+<p>作者披露，harness9 搭配 Kimi K3 在严格 pass@1 条件下取得 88.67%（266/300）并列榜首，并将全部运行轨迹（trajectories）与日志公开供复现检查。这也再次印证，在底层模型之外，清晰可控的 Agent Harness（工具循环、错误恢复与可观测性）对真实仓库修 Bug 率具有直接决定力。原帖见 &lt;a href=&quot;https://x.com/harness9dev/status/2138544693009068295&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;@harness9dev 原帖&lt;/a&gt;。</p>
+</article>
+</div>
+<h2 class="dept">编程助手工具与额度</h2><div class="cols">
+<article>
+<h3 class="serif">Agent 工具额度重置追踪：OpenAI Codex「最后一次重置」反转，官方定于北京时间 1 月 1 日 09:00 再放一轮</h3>
+<p>前一日刚宣布「近期最后一次」假期全量重置的 OpenAI Codex 出现反转。负责人 Tibo Sottiaux 在 12 月 31 日午间发出一条刻意模仿竞品致歉模板的幽默长文，调侃 12 月密集发布 GPT-6.3 Astra、Persistent 模式、Skydive 等产品以及限额反复变动，并坦承在宣布「今年最后一次重置」时其实已经排定了下一轮。来源性质：官方。</p>
+<p>Tibo 随后在回复中明确「Tomorrow = Reset」，并于北京时间 1 月 1 日 06:10 公布具体时间点为 5pm PST，即北京时间 1 月 1 日 09:00（GMT+8）。截至发稿，Claude Code、Cursor、Google Antigravity 等其他主流工具过去 24 小时均未发布新的官方全量额度重置公告。原帖见 &lt;a href=&quot;https://x.com/thsottiaux/status/2138488687654748540&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;@thsottiaux 预告长文&lt;/a&gt;、&lt;a href=&quot;https://x.com/thsottiaux/status/2138509638547222619&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;重置确认回复&lt;/a&gt; 与 &lt;a href=&quot;https://x.com/thsottiaux/status/2138759663550452084&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;5pm PST 时间公告&lt;/a&gt;。</p>
+</article>
+<article>
+<h3 class="serif">重度 Claude 开发者实测 Grok 5 切换主力：纯代码零依赖生成 60 FPS 实时 3D 场景</h3>
+<p>工程师 Lauren（@poteto）分享了 Grok 5 一手开发实测：其过去一年几乎所有工作都重度使用 Claude，直到前几个月才首次尝试切到 Neon，此前仅在需要大规模并行蜂群任务时调用 Grok。而在自家私有项目评测跑完后，Grok 5 成为其首次把日常主力模型与蜂群工作流全部切换过去的 Grok 版本。来源性质：一手。</p>
+<p>在随后放出的前端图形实测中，其用 Grok 5 生成了多组 60 FPS 及以上实时渲染的 3D 场景——全程零外部依赖，由模型针对每个场景纯代码编写定制渲染引擎。原帖见 &lt;a href=&quot;https://x.com/poteto/status/2138741377047372157&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;@poteto 主力切换实测&lt;/a&gt; 与 &lt;a href=&quot;https://x.com/poteto/status/2138743424945881331&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;零依赖 3D 渲染演示&lt;/a&gt;。</p>
+</article>
+</div>
+<h2 class="dept">前端与开源</h2><div class="cols">
+<article>
+<h3 class="serif">OpenCode Browse 正式支持 Firefox：开源编程智能体补齐非 Chromium 浏览器工作流</h3>
+<p>开源编程智能体项目 OpenCode 宣布，其浏览器扩展与交互组件 OpenCode Browse 现已正式登陆 Firefox。来源性质：官方。</p>
+<p>目前多数 Browser Use 与前端调试型编程 Agent 默认绑定 Chromium/Chrome CDP 生态；OpenCode Browse 补齐 Firefox 支持后，习惯非 Chromium 浏览器或需要跨引擎验证前端行为的开发者也能在本地直接把浏览器上下文接入编程 Agent。原帖见 &lt;a href=&quot;https://x.com/opencode/status/2138738739975188914&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;@opencode 官方公告&lt;/a&gt;。</p>
+</article>
+</div>
+<h2 class="dept">本地 skills/MCP</h2><div class="cols">
+<article>
+<h3 class="serif">Rust 单文件工具 Pollen 开源：为团队 Agent Skills 提供 commit SHA 锁定、SHA-256 校验与子智能体同步</h3>
+<p>随着本地 `SKILL.md` 与子智能体配置在研发团队普及，如何避免成员间 Skill 版本漂移与供应链投毒成为现实痛点。GroupBees 联合创始人 Mazlum Tosun 开源了 Rust 编写的单文件 CLI 工具 Pollen，兼容 Agent Skills 标准及 Agent Skills Discovery 规范，仅需 git 即可运行，并支持通过 Homebrew、uv 或 pipx 安装。来源性质：一手（开源作者）。</p>
+<p>在具体工程用法上，团队可通过一份 `pollen.yaml` 将 Skills 锁定到指定 commit SHA；若企业将内部 Skills 托管在网关（例如 LiteLLM）之后，Pollen 会在拉取时自动核验 SHA-256 摘要。此外，Pollen 还能在同一份配置中统一部署 Claude Code 与 OpenCode 的 sub-agent，并自带一个教 Agent 编写与更新 `pollen.yaml` 的元 Skill。原帖见 &lt;a href=&quot;https://x.com/MazlumTosun3/status/2138574583636877681&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;@MazlumTosun3 发布帖&lt;/a&gt;、&lt;a href=&quot;https://x.com/MazlumTosun3/status/2138575868414845006&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;网关校验说明&lt;/a&gt; 与 &lt;a href=&quot;https://x.com/MazlumTosun3/status/2138575932533182756&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;子智能体分发说明&lt;/a&gt;。</p>
+</article>
+</div>
+<h2 class="dept">Agent 工作流</h2><div class="cols">
+<article>
+<h3 class="serif">让验证层产生复利：Addy Osmani 与 Ben Holmes 拆解编码 Agent 的「自进化校验闭环」</h3>
+<p>Warp 工程师 Ben Holmes 与 Addy Osmani 围绕「如何让编程 Agent 可靠地自检作业」给出了一套可落地的工程方法。Ben Holmes 建议把测试套件做成精简（只覆盖核心路径）、高速（压低 linter 与单测耗时）与健壮（用 QA Agent、属性测试和形式化验证补盲）三层。来源性质：一手。</p>
+<p>Addy Osmani 进一步补充了最容易被忽视的「复利动作」：每当人工 Review 抓到漏网 Bug 时，不要让 Agent 修完代码就结束，而应追问它「为什么你自己的测试没有发现这个 Bug」（是根本没启动应用，还是测试用例本身也有错），再把这次教训固化为一条属性测试、Lint 规则或 verify skill 里的显式检查步骤，同时坚持由人类定期审视校验层本身。原帖见 &lt;a href=&quot;https://x.com/addyosmani/status/2138534760326774900&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;@addyosmani 原帖&lt;/a&gt; 与 &lt;a href=&quot;https://x.com/BHolmesDev/status/2138010573598032078&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;@BHolmesDev 原帖&lt;/a&gt;。</p>
+</article>
+<article>
+<h3 class="serif">单仓库并行开 3–5 个编程 Agent 怎么防踩踏：本地 SQLite + PreToolUse 编辑锁 + 6 个防循环标签</h3>
+<p>同时在一个代码仓库里开 3 到 5 个 AI 编程窗口提效，最常见的翻车现场是不同窗口互相覆盖文件，或者两个 Agent 陷入无限「乒乓球」式来回改同一处代码。来源性质：一手。</p>
+<p>独立开发者 @168888888888888 分享了自己在实战中跑通的轻量防踩踏方案：不引入重型调度器，而是用单个本地 SQLite 文件维护并行任务状态，在工具调用前挂载 `PreToolUse` 编辑守卫拦截冲突写入，并配合 6 个防死循环标签及时打断 Agent 互怼。原帖见 &lt;a href=&quot;https://x.com/168888888888888/status/2138445065769177311&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;@168888888888888 原帖&lt;/a&gt;。</p>
+</article>
+<article>
+<h3 class="serif">单会话拉起 29,000+ 子智能体复建曼哈顿：超大规模多智能体协作的真实边界演示</h3>
+<p>开发者 Jason Ginsberg 展示了使用单个 Grok 5 会话自主调度超过 29,000 个子智能体完成曼哈顿全城复建的案例：不仅覆盖每栋建筑的室内外结构与地铁站点，模型还自发调用真实市政施工许可数据，在对应街道位置生成了脚手架。来源性质：一手。</p>
+<p>虽然演示载体是 3D 城市场景，但其核心展示的是单一前沿模型充当「虚拟工程公司总控」、将庞大任务拆解并协调数万个子 Agent 并行交付的编排范式。原帖见 &lt;a href=&quot;https://x.com/JasonBud/status/2138740997534212226&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;@JasonBud 原帖&lt;/a&gt;。</p>
+</article>
+<article>
+<h3 class="serif">招聘数据与年度踩坑双复盘：78% 岗位泛谈 AI 仅 11.5% 点名工具；全年 1,392 个 PR、22 个项目却零营收</h3>
+<p>两条一线数据复盘从招聘与个人产出两个侧面揭示了 AI 编程落地中的错位。招聘平台 Metix 联合创始人 Gene Dai 统计了 12 月 30 日 7,668 条美国在招 Software Engineer 岗位：78%（5,983 条）在 JD 中提及 AI 或 LLM，但仅 11.5%（881 条）点名了具体编程工具——其中 Claude Code 以 580 条居首，其后为 Cursor（507）、Copilot（380）、Codex（210）、Windsurf（23）与 Devin（14），且 541 条同时列举至少两种。他指出 JD 模板滞后于真实工程栈数个季度，导致许多团队一边要求入职第一天就用 Agent 交付、一边仍在面试环节坚持闭卷手写代码。来源性质：一手。</p>
+<p>另一边，开发者 Breno 公开复盘了自己 2026 年的真实账本：每月花 $120 订阅双 AI 工具，全年在 GitHub 开出 1,392 个 PR（合并 1,287 个）、做出 22 个项目，但项目营收为 $0。他直言 AI 极易把「高活跃度」伪装成「业务成果」——2027 年的工作方式改变，关键在于把重心从「能多快做完更多任务」转向先验证真实用户旅程与值得投入的问题本身。原帖见 &lt;a href=&quot;https://x.com/genedai/status/2138664508251861283&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;@genedai 招聘数据原帖&lt;/a&gt; 与 &lt;a href=&quot;https://x.com/bribeiro_br/status/2138674263758454835&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;@bribeiro_br 年度复盘原帖&lt;/a&gt;。</p>
+</article>
+</div>
+<h2 class="dept">主要来源</h2>
+<div class="source">SpaceX Super Intelligence：发布 Grok 5 Beta 及工程基准与 Artificial Analysis 60 分成绩（官方） · X · @SpaceXSI · 1月1日 04:43 GMT+8<br><a href="https://x.com/SpaceXSI/status/2138737888007487986" rel="noopener">https://x.com/SpaceXSI/status/2138737888007487986</a></div>
+<div class="source">Elon Musk：披露 Grok 5 直到 12 月 12 日才启动训练（官方） · X · @elonmusk · 1月1日 07:07 GMT+8<br><a href="https://x.com/elonmusk/status/2138774005779755413" rel="noopener">https://x.com/elonmusk/status/2138774005779755413</a></div>
+<div class="source">Noah Gundotra：Grok 5 在星舰软件 HIL 故障定位评测中打满饱和（一手） · X · @ngundotra · 1月1日 01:35 GMT+8<br><a href="https://x.com/ngundotra/status/2138690404522643856" rel="noopener">https://x.com/ngundotra/status/2138690404522643856</a></div>
+<div class="source">Tibo Sottiaux：回应 GitHub Issue #71902，确认 Codex 应用漏检分析开关上报 Git diff 并已下线删除（官方） · X · @thsottiaux · 1月1日 02:33 GMT+8<br><a href="https://x.com/thsottiaux/status/2138705110570336332" rel="noopener">https://x.com/thsottiaux/status/2138705110570336332</a></div>
+<div class="source">Tibo Sottiaux：确认 Codex 误传数据当日完成永久删除及排查时间线（官方） · X · @thsottiaux · 1月1日 02:48 GMT+8<br><a href="https://x.com/thsottiaux/status/2138708920264990785" rel="noopener">https://x.com/thsottiaux/status/2138708920264990785</a></div>
+<div class="source">Nicholas Hall：提交针对 Anthropic 的拟议集体诉讼，指控 Claude 秘密检查用户电脑（一手） · X · @nicholashall · 12月31日 07:34 GMT+8<br><a href="https://x.com/nicholashall/status/2138418559361630314" rel="noopener">https://x.com/nicholashall/status/2138418559361630314</a></div>
+<div class="source">Artificial Analysis：Grok 5 独立评测综合 60 分、AA-Briefcase 1822 Elo 登顶与成本降幅（一手） · X · @ArtificialAnlys · 1月1日 04:55 GMT+8<br><a href="https://x.com/ArtificialAnlys/status/2138740972381184323" rel="noopener">https://x.com/ArtificialAnlys/status/2138740972381184323</a></div>
+<div class="source">Artificial Analysis：AA-PersonalityBench 实测 Claude 5.6 更温和简短但信息量下滑（一手） · X · @ArtificialAnlys · 1月1日 07:45 GMT+8<br><a href="https://x.com/ArtificialAnlys/status/2138783687521235232" rel="noopener">https://x.com/ArtificialAnlys/status/2138783687521235232</a></div>
+<div class="source">harness9：开源 Go Agent Harness 搭配 Kimi K3 以 88.67% 并列 SWE-bench Lite 榜首（一手） · X · @harness9dev · 12月31日 15:56 GMT+8<br><a href="https://x.com/harness9dev/status/2138544693009068295" rel="noopener">https://x.com/harness9dev/status/2138544693009068295</a></div>
+<div class="source">Tibo Sottiaux：Codex 额度重置反转预告与 5pm PST（北京时间 1 月 1 日 09:00）时间公告（官方） · X · @thsottiaux · 1月1日 06:10 GMT+8<br><a href="https://x.com/thsottiaux/status/2138759663550452084" rel="noopener">https://x.com/thsottiaux/status/2138759663550452084</a></div>
+<div class="source">Lauren (@poteto)：重度 Claude 用户切换 Grok 5 主力及零依赖 60 FPS 3D 场景实测（一手） · X · @poteto · 1月1日 04:57 GMT+8<br><a href="https://x.com/poteto/status/2138741377047372157" rel="noopener">https://x.com/poteto/status/2138741377047372157</a></div>
+<div class="source">OpenCode：OpenCode Browse 正式支持 Firefox（官方） · X · @opencode · 1月1日 04:47 GMT+8<br><a href="https://x.com/opencode/status/2138738739975188914" rel="noopener">https://x.com/opencode/status/2138738739975188914</a></div>
+<div class="source">Mazlum Tosun：开源 Rust 单文件工具 Pollen，支持 Agent Skills 版本锁定、SHA-256 校验与子智能体分发（一手） · X · @MazlumTosun3 · 12月31日 17:54 GMT+8<br><a href="https://x.com/MazlumTosun3/status/2138574583636877681" rel="noopener">https://x.com/MazlumTosun3/status/2138574583636877681</a></div>
+<div class="source">Addy Osmani：让编程 Agent 的验证闭环随漏网 Bug 持续复利进化（一手） · X · @addyosmani · 12月31日 15:16 GMT+8<br><a href="https://x.com/addyosmani/status/2138534760326774900" rel="noopener">https://x.com/addyosmani/status/2138534760326774900</a></div>
+<div class="source">@168888888888888：单仓库并行 3–5 个编程 Agent 的 SQLite + PreToolUse 防踩踏方案（一手） · X · @168888888888888 · 12月31日 09:20 GMT+8<br><a href="https://x.com/168888888888888/status/2138445065769177311" rel="noopener">https://x.com/168888888888888/status/2138445065769177311</a></div>
+<div class="source">Jason Ginsberg：单个 Grok 5 会话调度 29,000+ 子智能体复建曼哈顿（一手） · X · @JasonBud · 1月1日 04:56 GMT+8<br><a href="https://x.com/JasonBud/status/2138740997534212226" rel="noopener">https://x.com/JasonBud/status/2138740997534212226</a></div>
+<div class="source">Gene Dai：7,668 条美国软件工程招聘 JD 统计——78% 提 AI、仅 11.5% 点名具体编程工具（一手） · X · @genedai · 12月31日 23:52 GMT+8<br><a href="https://x.com/genedai/status/2138664508251861283" rel="noopener">https://x.com/genedai/status/2138664508251861283</a></div>
+<div class="source">Breno：2026 年度 AI 编程复盘——22 个项目、1,392 个 PR 与零营收的教训（一手） · X · @bribeiro_br · 1月1日 00:30 GMT+8<br><a href="https://x.com/bribeiro_br/status/2138674263758454835" rel="noopener">https://x.com/bribeiro_br/status/2138674263758454835</a></div>
+<div class="foot"><a href="../">往期目录</a><a href="#masthead">回到报头</a></div>
+</div>
+</body>
+</html>
