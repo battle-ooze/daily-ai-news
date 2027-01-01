@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日AI晚报｜2027年1月1日星期五</title>
+<style>
+:root{--bg:#fbfaf6;--fg:#1a1a1a;--muted:#555;--faint:#777;--rule:#c9c4b8;--subtle:#e3dfd5;--link:#1a1a1a;}
+@media (prefers-color-scheme: dark){:root{--bg:#151515;--fg:#e8e6e1;--muted:#aaa;--faint:#8f8f8f;--rule:#3a3a3a;--subtle:#2a2a2a;--link:#e8e6e1;}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",system-ui,sans-serif;line-height:1.7;font-size:16px}
+.page{max-width:76rem;margin:0 auto;padding:1.25rem 1rem 3rem}
+.serif{font-family:"Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC","SimSun",serif}
+.rule-double{border-top:1px solid var(--fg);border-bottom:1px solid var(--fg);height:5px}
+.rule-thick{border-top:2px solid var(--fg)}
+.rule-thin{border-top:1px solid var(--rule)}
+.nameplate{font-size:clamp(2.4rem,7vw,4.2rem);font-weight:600;line-height:1.15;letter-spacing:.18em;text-align:center;padding:1.05rem .18em 0.85rem 0;margin:0}
+.dateline{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.4rem 1rem;font-size:.85rem;color:var(--muted);padding:.5rem 0}
+.motto{font-size:.85rem;color:var(--faint);text-align:center;padding:.45rem 0;letter-spacing:.08em}
+.dept{font-size:1rem;font-weight:600;letter-spacing:.18em;text-align:center;margin:1.75rem 0 1rem;padding:.45rem 0;border-top:2px solid var(--fg);border-bottom:1px solid var(--rule)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,28rem),1fr));column-gap:1.75rem;row-gap:1.25rem;align-items:start}
+article{min-width:0;padding-bottom:1rem;border-bottom:1px solid var(--subtle)}
+h3{font-size:1.2rem;line-height:1.45;font-weight:600;margin:0 0 .55rem}
+p{margin:0 0 .7rem}
+.lead p{font-size:1.02rem}
+a{color:var(--link);text-decoration:underline;overflow-wrap:anywhere}
+.source{font-size:.85rem;color:var(--muted);margin:0 0 .65rem}
+.foot{margin-top:2rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 1rem;font-size:.85rem;color:var(--muted);border-top:1px solid var(--rule);padding-top:.75rem}
+.foot a{color:var(--muted)}
+.archive{list-style:none;padding:0;margin:0}
+.archive li{padding:.8rem 0;border-bottom:1px solid var(--subtle)}
+.archive .d{font-weight:600}
+.badge{display:inline-block;border:1px solid var(--rule);border-radius:3px;padding:0 .45em;font-size:.8rem;margin:0 .4rem;color:var(--muted)}
+.archive .s{color:var(--muted);font-size:.92rem;margin-top:.2rem}
+</style>
+</head>
+<body id="top">
+<div class="page">
+<header id="masthead">
+<div class="rule-double"></div>
+<h1 class="nameplate serif">每日AI晚报</h1>
+<div class="rule-thick"></div>
+<div class="dateline"><span>2027年1月1日星期五</span><span>晚刊</span><span>亚洲/香港时间（GMT+8）</span></div>
+<div class="rule-thin"></div>
+<div class="motto">只收录能核对到来源的消息</div>
+<div class="rule-double"></div>
+</header>
+<h2 class="dept">今日导读</h2><div class="lead">
+<p>MiniMax M4（2.74T 参数 MoE、1M 上下文）在 Hugging Face 与魔搭社区同步开启开源权重倒计时；魔搭同日发布专为 Agent 设计的开源多模态决策模型 Piccolo1.5，提供多选、BBox 定位与按需解释三种原语。</p>
+<p>国产模型技术报告绘图遭一手 Python 复核：Kimi K2.5 与 MiniMax M4 报告中的多条训练曲线可用固定随机种子插值加噪近零误差复现，Kimi 已在 GitHub 提交「fix false interpolation」将曲线还原为 28 个实测点。</p>
+<p>评测与安全侧两项实证警示：CyberWarBench 测得最强防御模型单次运行成本为开源攻击模型的 22 倍；Vals Index v2 换用未公开真实场景题库后，模型间真实能力差距重新拉大。</p>
+<p>前端、端侧与工作流实践：国内架构师复盘基于自研 Rust UI 框架「Jian · 简」的 1.2 万星开源产出；OpenBMB 展示 1GB 内存设备跑四模型的全双工桌面伴侣 PineaOps；开发者分享定期清理本地 Skills 目录与按「Intention Groups」做 AI Code Review 的实战方案。</p>
+</div>
+<h2 class="dept">AI 要闻</h2><div class="cols">
+<article>
+<h3 class="serif">MiniMax M4 即将开源：2.74 万亿参数 MoE 与 1M 上下文倒计时上线 Hugging Face 与魔搭</h3>
+<p>MiniMax 核心成员 Ryan Lee（@RyanLeeMiniMax）于 12 月 31 日晚宣布 MiniMax M4 权重即将开源，称其为 Hugging Face 历史上体量最大的开源权重发布，并开放了 Hugging Face 仓库订阅页。</p>
+<p>魔搭社区官方（@ModelScope2022）于 1 月 1 日零点后同步上线 MiniMax M4 倒计时页面，确认该模型参数规模达 2.74T、支持 1M 上下文窗口，主打编程与智能体场景。来源性质：官方。原帖见 <a href="https://x.com/RyanLeeMiniMax/status/2138649205132628437" rel="noopener">@RyanLeeMiniMax 预告原帖</a> 与 <a href="https://x.com/ModelScope2022/status/2138669597687685614" rel="noopener">@ModelScope2022 倒计时公告</a>。</p>
+</article>
+<article>
+<h3 class="serif">魔搭社区开源多模态决策模型 Piccolo1.5：专为 Agent 提供多选、BBox 定位与按需解释三种决策原语</h3>
+<p>魔搭社区（@ModelScope2022）发布开源多模态决策模型 Piccolo1.5（含 4B、9B、27B 三档规格），旨在让智能体在复杂交互中更快、更稳地做出局部决策。模型抽象出三类决策原语：Multi-Choice（单次前向完成多项判断）、BBox（精准定位界面点击坐标）以及 Rationale（先给出决策、按需补充推理依据）。</p>
+<p>官方称三档规格在 79 项基准测试中均位列同量级第一，覆盖 Agent Harness 中的智能路由开关、实时游戏与数据处理、Agent 安全防护以及桌面端与移动端操控（Computer/Mobile Use）等场景。来源性质：官方。原帖见 <a href="https://x.com/ModelScope2022/status/2138587217425527258" rel="noopener">@ModelScope2022 发布原帖</a>。</p>
+</article>
+</div>
+<h2 class="dept">新模型与独立评测</h2><div class="cols">
+<article>
+<h3 class="serif">技术报告绘图遭 Python 逐点复核：Kimi K2.5 与 MiniMax M4 训练曲线现固定随机种子插值痕迹，Kimi 已修正</h3>
+<p>开发者 @loveCDaily 下载 Kimi K2.5 与 MiniMax M4 原始技术报告 PDF 并提取矢量坐标，用 Python 逐点复核了此前引发争议的训练曲线。结果显示，Kimi K2.5 旧版第 4 页 Figure 2 的 OCRBench 曲线共 81 个点，取其中 28 个控制点做三次样条插值并叠加高斯噪声后，使用随机种子 42 可使剩余 53 个点的最大误差降至 3.84×10⁻¹² 个百分点（相邻种子 41 与 43 误差均超 2 个百分点）。Moonshot 已于 12 月 29 日在 GitHub 以「fix false interpolation」提交修改，12 月 30 日更新的 arXiv v3 版本已将该曲线还原为 28 个点。</p>
+<p>对 MiniMax M4 报告第 39 页 Figure 17 的复算同样发现，DeepSWE、ProgramBench、AutomationBench、OSWorld 四条基准得分曲线（共 80 个数据点）可分别用分段线性插值叠加随机种子 11、21、31、41 的高斯噪声复现，最大误差约 1.32×10⁻¹¹ 个百分点；同图四条输出长度曲线中也有三条分别对应种子 22、32、42。两份报告原版图注均未说明插值加噪处理。作者同时强调，复核结果仅表明图表存在明显人工合成波动迹象，在未看到原始训练日志前不能据此认定底层实验或最终模型成绩造假。来源性质：一手复核。原帖见 <a href="https://x.com/loveCDaily/status/2138557773440831900" rel="noopener">@loveCDaily 复核原帖</a>。</p>
+</article>
+<article>
+<h3 class="serif">CyberWarBench 实证攻防成本失衡：最强防御模型单次运行成本达开源攻击模型的 22 倍</h3>
+<p>研究机构 Thoughtful Lab（@thoughtfullab）与合作研究者 @omarsar0 披露，微软已引用其 CyberWarBench 研究评估 AI 自动化网络攻击的经济学结构。实测表明，在网络攻防基准中，最强防御方的单次运行成本高达最强开源权重攻击模型的 22 倍。</p>
+<p>研究者指出，攻击方只需找到单点突破口而防御方必须守住全链路，开源模型结合智能体工具链正在急剧拉低自动化渗透成本，攻防经济不对称将成为 2027 年基础设施安全的核心指标。来源性质：一手研究机构。原帖见 <a href="https://x.com/thoughtfullab/status/2138770457067462728" rel="noopener">@thoughtfullab 原帖</a> 与 <a href="https://x.com/omarsar0/status/2138783658731266062" rel="noopener">@omarsar0 补充说明</a>。</p>
+</article>
+<article>
+<h3 class="serif">Vals Index v2 换掉公开学术题库后重测模型差距：基准是否未泄露直接改变榜单结论</h3>
+<p>评测机构 Vals AI 首席执行官 Rayan Krishnan（@RayanKrishnan）复盘 2026 年评测演进时指出，去年 7 月 Kimi K3 在旧版 Vals Index 上一度逼近 Claude Fable 5 至 0.4 分以内，但当 Vals Index v2 将公开学术基准替换为未公开的真实场景留出评测（held-out real-world evals）后，各模型之间的真实能力差异重新清晰显现。</p>
+<p>他强调，高质量、未泄露的真实任务基准对于判断前沿模型的真实工程水平仍被严重低估，单纯看公开刷榜分数容易产生误判。来源性质：一手评测机构负责人。原帖见 <a href="https://x.com/RayanKrishnan/status/2138448529966457283" rel="noopener">@RayanKrishnan 原帖</a>。</p>
+</article>
+</div>
+<h2 class="dept">前端与开源</h2><div class="cols">
+<article>
+<h3 class="serif">Rust 自研 UI 框架「Jian · 简」支撑三款 AI 开源软件：国内架构师复盘 1.2 万星开源工程实践</h3>
+<p>企业 AI 应用架构师 @FiniYang 复盘团队 2026 年的 40 余个开源项目（累计超 1.2 万 GitHub Star），核心工程底座是团队用 Rust 自研的 UI 框架「Jian · 简」：它将界面、状态与交互统一描述在同一份 `.op` 文件中，不仅方便人机协作编辑，也让 AI 能够直接操作控件执行自动化测试。</p>
+<p>基于这套框架，团队开源了三款跨领域工具：AI 设计工具 OP Studio（原 OpenPencil，8.2k Star），已实现由 Codex 或 Claude Code 先生成界面草稿、再由人工调整图层与交互并导出代码，同时支持 CAD、3D 场景与视频剪辑；多模型协作的 2D/3D 游戏引擎 OP Nova；以及可自托管接入自定义模型与知识库的协同办公套件 OpenLark。来源性质：一手开发者复盘。原帖见 <a href="https://x.com/FiniYang/status/2138635337635434920" rel="noopener">@FiniYang 年度复盘原帖</a>。</p>
+</article>
+<article>
+<h3 class="serif">OpenBMB 公布 MiniCPM-o 5.5 端侧实践「PineaOps」：1GB 内存设备联动四模型跑全双工桌面伴侣与本地网管</h3>
+<p>OpenBMB（@OpenBMB）披露端侧项目 PineaOps：在仅配备 1GB 内存的 PineaCam 微型设备上，通过分工编排四款 OpenBMB 模型搭建出常驻桌面智能体与本地智能中枢。</p>
+<p>具体分工上，MiniCPM-o 5.5 以 1 FPS 持续处理实时音视频输入，支持随时打断的全双工交互与视觉感知；VoxCPM2 提供 48 kHz 语音输出；按下物理按键触发 MiniCPM-V 4.7（35B-A3B）完成视觉物体讲解或解题；MiniCPM5-15B-A2.5B 专门负责区分日常闲聊与工程/网络管理指令（在开发者的 40 例意图分类测试中达到 100% 准确率），并将重型编码与运维任务委派给后端专用工具执行后以语音回报结果。来源性质：官方。原帖见 <a href="https://x.com/OpenBMB/status/2138628838284558679" rel="noopener">@OpenBMB 发布原帖</a>。</p>
+</article>
+</div>
+<h2 class="dept">本地 skills/MCP</h2><div class="cols">
+<article>
+<h3 class="serif">定期清理本地 Agent Skills 目录：冗余 Skill 会持续挤占模型上下文空间</h3>
+<p>开发者 @dotey 提醒日常使用多款编程智能体的用户，应定期排查本机 `~/.agents/skills`、`~/.claude/skills` 与 `~/.codex/skills` 三个目录。</p>
+<p>随着平时不断试装各类社区技能包，目录里很容易堆积大量不再使用的冗余 Skills；由于智能体启动或规划时会加载技能元数据，未及时清理的条目会持续挤占宝贵的上下文窗口并干扰工具选择。来源性质：一手实践提醒。原帖见 <a href="https://x.com/dotey/status/2138787146429288904" rel="noopener">@dotey 原帖</a>。</p>
+</article>
+</div>
+<h2 class="dept">Agent 工作流</h2><div class="cols">
+<article>
+<h3 class="serif">面向「Intention Groups（意图组）」做 Code Review：解决 AI 一次改几十个文件后 Git Diff 无法人眼评审的痛点</h3>
+<p>开源开发者 @tison1096 撰文指出，AI Coding 提速之后，真正的质量瓶颈已不在生成代码有多快，而在于人如何把大批量「似是而非的代码（Plausible Code）」确认为可靠产物。传统 Git Diff 按文件路径字母序平铺展示，而一个工程改动往往横跨模块定义、业务逻辑、配置与测试目录，顺着文件列表逐行阅读无异于把文章打散成单字按拼音重排；即便借助启发式看板机械拆分为文档、代码与依赖，也会切断理解改动所需的因果上下文。</p>
+<p>他在过去半年实践中提炼出一套无需引入新评审工具的轻量化工作流：将 Agent 视为 PR Author、人作为 Reviewer，直接要求 Agent 按「意图组（Intention Groups）」组织并汇报本次 PR 的改动逻辑，让评审者自顶向下逐组对齐实现意图与 Diff 落地情况，从而显著降低大 PR 的认知负荷。来源性质：一手工程实践。原帖见 <a href="https://x.com/tison1096/status/2138918173546287240" rel="noopener">@tison1096 长文原帖</a>。</p>
+</article>
+<article>
+<h3 class="serif">Agent 工作流配置避坑：警惕照抄十个月前的旧版 Harness 模板，锚定官方持续维护入口</h3>
+<p>开发者 @JM866866 提醒，社区里不少被反复转发的旧版 Agent Harness 仓库仍停留在十个月前的早期模型阶段，在 2027 年直接照搬那套规则搭建工作流很容易踩坑。</p>
+<p>以 Cursor 生态为例，官方团队真正在高频更新的是 Cursor Cookbook、Cursor Software Factory、Cursor Plugins 以及已适配 Claude Code 等其他运行时的 `harness/pstack`，日常跟进直接盯紧 Cookbook 与 Plugins 两个核心入口即可避免被过时模板误导。来源性质：一手经验提醒。原帖见 <a href="https://x.com/JM866866/status/2138931989248123219" rel="noopener">@JM866866 原帖</a>。</p>
+</article>
+<article>
+<h3 class="serif">反常识治理警示：把全部 Context 与核心流程锁死在单一 AI 上的架构风险</h3>
+<p>观察者 @Svwang1 针对企业级 AI 落地提出警示：如果企业把核心业务流程完全交由单一 AI 摆布、并将全部 Context 毫无保留地沉淀在其中，导致自身丧失随时切换底层模型的能力，就会形成高危的单点依赖与架构锁定。</p>
+<p>在模型迭代与格局剧烈变动的阶段，保留上下文资产的可迁移性与多模型切换能力，比短期追求单一平台的极致便利更决定企业长期安全。来源性质：一手行业观察。原帖见 <a href="https://x.com/Svwang1/status/2138740184024056213" rel="noopener">@Svwang1 原帖</a>。</p>
+</article>
+</div>
+<h2 class="dept">主要来源</h2>
+<div class="source">Ryan Lee（MiniMax）：预告 MiniMax M4 权重即将在 Hugging Face 开源（官方） · X · @RyanLeeMiniMax · 12月31日 22:51 CST<br><a href="https://x.com/RyanLeeMiniMax/status/2138649205132628437" rel="noopener">https://x.com/RyanLeeMiniMax/status/2138649205132628437</a></div>
+<div class="source">ModelScope：上线 MiniMax M4 开源倒计时并确认 2.74T 参数与 1M 上下文（官方） · X · @ModelScope2022 · 1月1日 00:12 CST<br><a href="https://x.com/ModelScope2022/status/2138669597687685614" rel="noopener">https://x.com/ModelScope2022/status/2138669597687685614</a></div>
+<div class="source">ModelScope：发布开源多模态 Agent 决策模型 Piccolo1.5（官方） · X · @ModelScope2022 · 12月31日 18:45 CST<br><a href="https://x.com/ModelScope2022/status/2138587217425527258" rel="noopener">https://x.com/ModelScope2022/status/2138587217425527258</a></div>
+<div class="source">loveCDaily：Python 复核 Kimi K2.5 与 MiniMax M4 技术报告训练曲线插值加噪痕迹（一手） · X · @loveCDaily · 12月31日 16:48 CST<br><a href="https://x.com/loveCDaily/status/2138557773440831900" rel="noopener">https://x.com/loveCDaily/status/2138557773440831900</a></div>
+<div class="source">Thoughtful Lab：CyberWarBench 显示最强防御模型成本达开源攻击模型 22 倍（一手） · X · @thoughtfullab · 1月1日 06:53 CST<br><a href="https://x.com/thoughtfullab/status/2138770457067462728" rel="noopener">https://x.com/thoughtfullab/status/2138770457067462728</a></div>
+<div class="source">omarsar0：补充 AI 网络攻防经济不对称与 CyberWarBench 研究进展（一手） · X · @omarsar0 · 1月1日 07:45 CST<br><a href="https://x.com/omarsar0/status/2138783658731266062" rel="noopener">https://x.com/omarsar0/status/2138783658731266062</a></div>
+<div class="source">Rayan Krishnan（Vals AI）：Vals Index v2 换用未公开真实场景题库后重测模型差距（一手） · X · @RayanKrishnan · 12月31日 09:33 CST<br><a href="https://x.com/RayanKrishnan/status/2138448529966457283" rel="noopener">https://x.com/RayanKrishnan/status/2138448529966457283</a></div>
+<div class="source">FiniYang：2026 年 1.2 万星开源与 Rust UI 框架「Jian · 简」工程复盘（一手） · X · @FiniYang · 12月31日 21:56 CST<br><a href="https://x.com/FiniYang/status/2138635337635434920" rel="noopener">https://x.com/FiniYang/status/2138635337635434920</a></div>
+<div class="source">OpenBMB：公布 1GB 内存端侧四模型全双工桌面伴侣项目 PineaOps（官方） · X · @OpenBMB · 12月31日 21:30 CST<br><a href="https://x.com/OpenBMB/status/2138628838284558679" rel="noopener">https://x.com/OpenBMB/status/2138628838284558679</a></div>
+<div class="source">dotey：提醒定期清理本地 Skills 目录避免浪费上下文空间（一手） · X · @dotey · 1月1日 07:59 CST<br><a href="https://x.com/dotey/status/2138787146429288904" rel="noopener">https://x.com/dotey/status/2138787146429288904</a></div>
+<div class="source">tison1096：长文分享《面向 Intention Groups 做 Code Review》（一手） · X · @tison1096 · 1月1日 16:40 CST<br><a href="https://x.com/tison1096/status/2138918173546287240" rel="noopener">https://x.com/tison1096/status/2138918173546287240</a></div>
+<div class="source">JM866866：提醒避开过时 Agent Harness 仓库并梳理 Cursor 官方维护入口（一手） · X · @JM866866 · 1月1日 17:35 CST<br><a href="https://x.com/JM866866/status/2138931989248123219" rel="noopener">https://x.com/JM866866/status/2138931989248123219</a></div>
+<div class="source">Svwang1：警示企业将核心流程与全部 Context 锁死在单一 AI 的风险（一手） · X · @Svwang1 · 1月1日 04:52 CST<br><a href="https://x.com/Svwang1/status/2138740184024056213" rel="noopener">https://x.com/Svwang1/status/2138740184024056213</a></div>
+<div class="foot"><a href="../">往期目录</a><a href="#masthead">回到报头</a></div>
+</div>
+</body>
+</html>
