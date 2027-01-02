@@ -1,5 +1,12 @@
 [
   {
+    "date": "2027-01-02",
+    "weekday": "星期六",
+    "edition": "morning",
+    "path": "2027-01-02/morning.html",
+    "summary": "Anthropic 工程负责人 Rahul Patil 就两起隐私与反欺诈事故公开致歉并承诺全面审计；Antigravity 全量重置 Gemini 额度、OpenAI Codex 元旦全额重置正式落地；SemiAnalysis 发布 Grok 5 的 GDPx 深度实测并揭示安全分类器对总榜排名的影响；FrontierHarness Eval v1.1 实证同一模型换外壳账单相差 4.1 倍；一线工程实践聚焦 Grok 5 思考档位分工、前端审计清单、Skill 上下文预算与企业 Agent 共享底座。"
+  },
+  {
     "date": "2027-01-01",
     "weekday": "星期五",
     "edition": "evening",
