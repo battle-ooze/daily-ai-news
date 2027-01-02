@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日AI早报｜2027年1月2日星期六</title>
+<style>
+:root{--bg:#fbfaf6;--fg:#1a1a1a;--muted:#555;--faint:#777;--rule:#c9c4b8;--subtle:#e3dfd5;--link:#1a1a1a;}
+@media (prefers-color-scheme: dark){:root{--bg:#151515;--fg:#e8e6e1;--muted:#aaa;--faint:#8f8f8f;--rule:#3a3a3a;--subtle:#2a2a2a;--link:#e8e6e1;}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",system-ui,sans-serif;line-height:1.7;font-size:16px}
+.page{max-width:76rem;margin:0 auto;padding:1.25rem 1rem 3rem}
+.serif{font-family:"Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC","SimSun",serif}
+.rule-double{border-top:1px solid var(--fg);border-bottom:1px solid var(--fg);height:5px}
+.rule-thick{border-top:2px solid var(--fg)}
+.rule-thin{border-top:1px solid var(--rule)}
+.nameplate{font-size:clamp(2.4rem,7vw,4.2rem);font-weight:600;line-height:1.15;letter-spacing:.18em;text-align:center;padding:1.05rem .18em 0.85rem 0;margin:0}
+.dateline{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.4rem 1rem;font-size:.85rem;color:var(--muted);padding:.5rem 0}
+.motto{font-size:.85rem;color:var(--faint);text-align:center;padding:.45rem 0;letter-spacing:.08em}
+.dept{font-size:1rem;font-weight:600;letter-spacing:.18em;text-align:center;margin:1.75rem 0 1rem;padding:.45rem 0;border-top:2px solid var(--fg);border-bottom:1px solid var(--rule)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,28rem),1fr));column-gap:1.75rem;row-gap:1.25rem;align-items:start}
+article{min-width:0;padding-bottom:1rem;border-bottom:1px solid var(--subtle)}
+h3{font-size:1.2rem;line-height:1.45;font-weight:600;margin:0 0 .55rem}
+p{margin:0 0 .7rem}
+.lead p{font-size:1.02rem}
+a{color:var(--link);text-decoration:underline;overflow-wrap:anywhere}
+.source{font-size:.85rem;color:var(--muted);margin:0 0 .65rem}
+.foot{margin-top:2rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 1rem;font-size:.85rem;color:var(--muted);border-top:1px solid var(--rule);padding-top:.75rem}
+.foot a{color:var(--muted)}
+.archive{list-style:none;padding:0;margin:0}
+.archive li{padding:.8rem 0;border-bottom:1px solid var(--subtle)}
+.archive .d{font-weight:600}
+.badge{display:inline-block;border:1px solid var(--rule);border-radius:3px;padding:0 .45em;font-size:.8rem;margin:0 .4rem;color:var(--muted)}
+.archive .s{color:var(--muted);font-size:.92rem;margin-top:.2rem}
+</style>
+</head>
+<body id="top">
+<div class="page">
+<header id="masthead">
+<div class="rule-double"></div>
+<h1 class="nameplate serif">每日AI早报</h1>
+<div class="rule-thick"></div>
+<div class="dateline"><span>2027年1月2日星期六</span><span>早刊</span><span>亚洲/香港时间（GMT+8）</span></div>
+<div class="rule-thin"></div>
+<div class="motto">只收录能核对到来源的消息</div>
+<div class="rule-double"></div>
+</header>
+<h2 class="dept">今日导读</h2><div class="lead">
+<p>Anthropic 工程负责人 Rahul Patil 通过官方账号就过去一周的两起隐私与反欺诈事故个人致歉，承认对外沟通滞后，并承诺发布隐私原则、审计全部供应商与数据采集项并扩充相关投入。</p>
+<p>Agent 工具额度重置追踪：Antigravity 负责人 Varun Mohan 宣布为全体用户重置 Gemini 额度（不改变原有周刷新周期）；OpenAI Codex 元旦全额重置已于北京时间 1 月 1 日 09:10 如期生效。</p>
+<p>独立评测两项关键实证：SemiAnalysis GDPx 实测 Grok 5 综合排名第三、单任务成本不及 GPT-6.3 Astra 一半，但剔除安全分类器拦截较多的三个领域后降至第四；FrontierHarness Eval v1.1 显示同一模型更换 Agent 外壳可导致单任务账单相差 4.1 倍。</p>
+<p>工程与工作流侧：Cilo 开源基于 shadcn/ui 的侧边栏 Agent Harness UI；一线实践拆解 Claude Code（1% 预算）与 Codex（全量列出）的 Skill 上下文机制差异、Grok 5 协调者与执行者分层档位配置，以及跨 20 条业务线规模化落地 Agent 的六层共享底座。</p>
+</div>
+<h2 class="dept">AI 要闻</h2><div class="cols">
+<article>
+<h3 class="serif">Anthropic 工程负责人就两起隐私与反欺诈事故公开致歉，承诺全面审计供应商与数据采集</h3>
+<p>北京时间 1 月 1 日 10:24，Anthropic 工程负责人 Rahul Patil 通过官方账号（@AnthropicAI）发表个人致歉声明，正面回应过去一周连续披露的两起隐私与反欺诈系统事故——包括从 Claude 移除一项反欺诈检测测试，以及向反欺诈服务商误传对话标题与位置数据。Rahul 坦言团队在内部排查中发现了失误，且对外沟通速度过慢，导致用户往往先从外部渠道获知情况。来源性质：官方。</p>
+<p>声明同时列出接下来数周的四项具体整改动作：发布可供外界监督的用户隐私运行原则；立即审计所有第三方供应商关系并公开核查结果；全面审计内部数据采集项、移除非必要字段并透明披露采集原因与方式；加大隐私方向的人员与基础设施投入，从根源避免同类问题再次出现。原帖见 &lt;a href=&quot;https://x.com/AnthropicAI/status/2138823724597948788&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;@AnthropicAI 工程负责人致歉声明&lt;/a&gt; 与 &lt;a href=&quot;https://x.com/AnthropicAI/status/2138823726552809906&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;两起事故帮助中心说明链接&lt;/a&gt;。</p>
+</article>
+<article>
+<h3 class="serif">Grok 5 Beta 开放规模扩大至 1 万名用户，官方每日高频推送修复</h3>
+<p>北京时间 1 月 2 日 06:31，马斯克（@elonmusk）宣布 Grok 5 Beta 的测试规模正从 1,000 人扩大至 10,000 人，并表示团队欢迎批评性反馈，目前每天都会多次上线缺陷修复，整体能力仍在持续迭代，更好的游戏图形与音效表现预计本周晚些时候推送。来源性质：官方。原帖见 &lt;a href=&quot;https://x.com/elonmusk/status/2139127433043341772&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;@elonmusk 原帖&lt;/a&gt;。</p>
+</article>
+</div>
+<h2 class="dept">新模型与独立评测</h2><div class="cols">
+<article>
+<h3 class="serif">SemiAnalysis 发布 GDPx 深度实测：Grok 5 成本不及 GPT-6.3 Astra 一半，但安全分类器差异会改写总榜名次</h3>
+<p>独立研究机构 SemiAnalysis 公布 Grok 5 在长程专业任务基准 GDPx（覆盖 11 个行业领域）上的完整成绩：Grok 5 以 29.9% 排在总榜第三，仅次于 Claude Opus 5.6（33.7%）与 GPT-Ada（33.6%），略高于 GPT-6.3 Astra（29.3%），而按标价计算的平均单任务成本为 $51.28，不到 GPT-6.3 Astra（$117.89）的一半（Opus 5.6 为 $48.36，前代 Grok 4.7 仅 3.9%）。细分领域中，Grok 5 在网络安全拿到 59.3% 且单任务仅 $2.71（通用模型第一，仅低于 OpenAI 专用安全模型 GPT-6.2 Cyber 的 64.8% / $45.80），在递归自我改进（39.0%）与金融（11.1%）登顶，在芯片设计拿到 20.9%（成为 OpenAI 与 Anthropic 之外首个突破 5% 的模型），软件工程（31.1%）与量化交易（48.9%）均位列第三。来源性质：一手（独立评测机构）。</p>
+<p>更值得团队警惕的是榜单背后的方法论细节：SemiAnalysis 明确指出，部分模型在网络安全、生物与对齐任务上会触发自身安全分类器拦截，从而拉低综合得分；一旦剔除这三个领域，Grok 5 的综合得分变为 27.8%，排名退居第四，落后于 GPT-Ada（39.0%）、Claude Opus 5.6（37.1%）与 GPT-6.3 Astra（34.9%）。选型时不能只看综合总分，必须结合业务所在细分域与拒答率一起核对。原帖见 &lt;a href=&quot;https://x.com/SemiAnalysis_/status/2138743159324660041&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;@SemiAnalysis_ 总榜数据&lt;/a&gt;、&lt;a href=&quot;https://x.com/SemiAnalysis_/status/2138743160742289667&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;网络安全分项&lt;/a&gt;、&lt;a href=&quot;https://x.com/SemiAnalysis_/status/2138743162076033420&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;剔除安全拦截域后的重排&lt;/a&gt; 与 &lt;a href=&quot;https://x.com/SemiAnalysis_/status/2138743163502162168&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;软件工程与金融分项&lt;/a&gt;。</p>
+</article>
+<article>
+<h3 class="serif">同一模型换个 Agent 外壳账单相差 4.1 倍：FrontierHarness Eval v1.1 揭示「外壳-模型协同训练」的成本红利</h3>
+<p>开发者在复盘 FrontierHarness Eval v1.1 数据时指出一个容易被忽略的现实：团队通常只按每百万 Token 单价比较模型，默认套上免费的开源编码 Agent 外壳不会改变账单；但实测显示，使用完全相同的 DeepSeek V4.1 Flash 模型，在 Pi 外壳中每解决一个任务的成本为 $0.21，换到 Cline CLI 后飙升至 $0.86，单任务开销相差 4.1 倍。来源性质：一手。</p>
+<p>参与相关分析的工程师 Guanlan Dai 进一步点出了压低成本的核心机制——Harness 与模型的协同强化学习（RL）：DeepSeek 跨多种外壳对 V4.1 Flash 做了 RL 训练，教会模型在遇到报错时通过 run_code 写一小段 TypeScript 脚本精准提取测试失败信息，而不是把上万行完整日志直接塞进上下文；结果在 v1.1 评测中，V4.1 Flash 1214 成本最低的四个配置全部来自 DeepSeek Harness。原帖见 &lt;a href=&quot;https://x.com/overshadowed_x/status/2138906701004980707&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;@overshadowed_x 成本对比帖&lt;/a&gt; 与 &lt;a href=&quot;https://x.com/guanlan/status/2138103130529411360&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;@guanlan 协同训练分析&lt;/a&gt;。</p>
+</article>
+</div>
+<h2 class="dept">编程助手工具与额度</h2><div class="cols">
+<article>
+<h3 class="serif">Agent 工具额度重置追踪：Antigravity 全量重置 Gemini 额度，OpenAI Codex 元旦全额重置已正式生效</h3>
+<p>Antigravity 方面，负责人 Varun Mohan（@_mohansolo）于北京时间 1 月 2 日 06:48 宣布，为迎接 2027 年，已面向所有 Antigravity 用户执行一次 Gemini 额度全量重置；随后在 06:54 回复用户追问时明确补充，本次仅为一次性额度重置，不会改变原有的每周刷新周期（weekly refresh window）。来源性质：官方。</p>
+<p>OpenAI Codex 方面，Codex 负责人 Tibo Sottiaux（@thsottiaux）已于北京时间 1 月 1 日 09:10 正式确认元旦全额用量重置上线生效。截至发稿，Claude Code、Cursor 等其他主流编程助手过去 24 小时内未在 X 发布新的官方额度重置公告。原帖见 &lt;a href=&quot;https://x.com/_mohansolo/status/2139131737057951781&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;@_mohansolo Antigravity 重置公告&lt;/a&gt;、&lt;a href=&quot;https://x.com/_mohansolo/status/2139133279643320395&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;刷新周期说明&lt;/a&gt; 与 &lt;a href=&quot;https://x.com/thsottiaux/status/2138805081932001443&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;@thsottiaux Codex 生效确认&lt;/a&gt;。</p>
+</article>
+</div>
+<h2 class="dept">前端与开源</h2><div class="cols">
+<article>
+<h3 class="serif">Cilo 开源基于 shadcn/ui 的并行 Agent Harness 界面：伴随当前工作区运行，变更前显式审批</h3>
+<p>项目团队 Cilo（@usecilo）公开了其正在构建的开源 Agent Harness 完整界面布局：底层基于面向 shadcn/ui 的 Cilo 组件库实现，交互上主打「与用户当前打开的工作界面并排协作」，且 Agent 在对内容或状态作出任何改动前都会先向用户发起审批确认。对于正在设计桌面端或 Web 侧边栏 Agent 交互形态的团队，这类显式审批流与并排布局值得参考。来源性质：一手（项目团队）。原帖见 &lt;a href=&quot;https://x.com/usecilo/status/2139014663765729386&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;@usecilo 原帖&lt;/a&gt;。</p>
+</article>
+<article>
+<h3 class="serif">打磨 AI 生成界面别再说「让它更好看」：一线前端给出可执行 UI 审计清单</h3>
+<p>针对用 Claude Code、Codex 或 Cursor 优化 AI 生成前端界面的常见踩坑，前端开发者 @BoboLinNotes 总结了一套可落地的审计指令，替代空泛的「make it look better」：先剔除模板化文案、拍平多余的嵌套卡片、去掉纯装饰性渐变、梳理视觉层级、统一 Design Token、精简弹窗流程并确保每个主按钮（CTA）对应真实动作；随后在桌面端与移动端断点上逐一核验真实渲染效果，完整跑通类型检查、Lint、构建与测试，最后清理死 CSS 与未引用组件。核心观点是：高质量前端打磨往往不是堆叠更多润色，而是精准删除冗余且不破坏功能。来源性质：一手。原帖见 &lt;a href=&quot;https://x.com/BoboLinNotes/status/2139136084009255350&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;@BoboLinNotes 原帖&lt;/a&gt;。</p>
+</article>
+</div>
+<h2 class="dept">本地 skills/MCP</h2><div class="cols">
+<article>
+<h3 class="serif">Claude Code 与 Codex 的 Skill 上下文预算机制差异：为何本地应精简到 6 个而非堆满几百个</h3>
+<p>开发者 @aapakari 拆解了两大主流编码工具加载本地 Skills 时的底层上下文差异：Claude Code 为技能清单划定了 1% 的上下文预算上限，而 Codex 则会在每次会话中列出全部技能名称。这意味着盲目往本地塞入数百个 Skills 不仅会造成 Claude Code 截断、也会在 Codex 中持续吞噬每轮会话的上下文空间。作者建议将活跃技能收束到约 6 个核心 Skill，并随帖公开了用于盘点与裁剪的审计提示词及可直接安装的配置脚本。来源性质：一手。原帖见 &lt;a href=&quot;https://x.com/aapakari/status/2139006293083873292&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;@aapakari 原帖&lt;/a&gt;。</p>
+</article>
+<article>
+<h3 class="serif">面向多客户端共享的开源 Agent 记忆与上下文编译系统：一次沉淀，供 Claude Code、Codex、Cursor 与 MCP 共用</h3>
+<p>针对开发者在多个编码助手与 Agent 之间反复丢失项目背景的痛点，@Dinosn 分享了一款遵循「files in, context out」理念的开源记忆与上下文系统：将版本化文件、可检索知识与长期记忆按每次任务的 Token 预算编译成带引用来源的单一上下文包，并让 Claude Code、Codex、Cursor 以及任意支持 MCP 的客户端共享同一个工作空间（Space），减少跨工具切换时的重复喂料成本。来源性质：一手。原帖见 &lt;a href=&quot;https://x.com/Dinosn/status/2138896149306065386&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;@Dinosn 原帖&lt;/a&gt;。</p>
+</article>
+</div>
+<h2 class="dept">Agent 工作流</h2><div class="cols">
+<article>
+<h3 class="serif">Grok 5 一线工程工作流：协调者低档、执行者高档，搭配「拒绝绕过、逼近物理极限」性能提示词</h3>
+<p>随着 Grok 5 Beta 开放范围扩大，多位一线工程师分享了实测有效的工作流配置。Fatih Arslan（@fatih，获马斯克转引推荐）给出了按任务难度分层选档的经验：日常编码用 Medium，复杂难题用 High，游戏开发用 Max；在多智能体协作中，将协调者（coordinator）的思考档位设为 Low/Medium，而把具体执行者（workers）的档位拉到 High，兼顾调度效率与实现质量。来源性质：一手。</p>
+<p>工程师 Lauren Tan（@poteto）则公开了她用于 Grok 5 性能优化的高频提示词：明确要求模型拒绝权宜之计、直面根因——在代码真正变快之前，把缓存、超时、限流和上限都视为拐杖；在热路径和规模化场景下绝不接受「第一个能跑的结果」，必须先估算带宽、时钟周期、核心数或帧时间等硬件物理极限，反复迭代逼近上限且只保留有实测收益的改动，同时保持冷路径 Bug 修复简单直接。原帖见 &lt;a href=&quot;https://x.com/fatih/status/2139117109619687786&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;@fatih 分层档位建议&lt;/a&gt;、&lt;a href=&quot;https://x.com/elonmusk/status/2139135009378230724&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;@elonmusk 转引确认&lt;/a&gt; 与 &lt;a href=&quot;https://x.com/poteto/status/2139142978375463208&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;@poteto 性能提示词原帖&lt;/a&gt;。</p>
+</article>
+<article>
+<h3 class="serif">用「上周会话日志」反哺自动化回归测试：跨工具的编码 Agent 每周自清洁闭环</h3>
+<p>开发者 @itaiwins 分享了一套适用于 Claude Code、Codex、Cursor 与 Antigravity 的周期性自清理工作流：每周开启一个全新的 Agent 会话，授予它读取过去一周其他 Agent 会话日志的权限，并给出明确指令——找出最浪费时间的报错或重试死循环，在新分支上编写一条专门防复发的测试或校验脚本，跑通测试后展示 Diff，等待人工审批再合并。这套做法把隐性的 Token 浪费持续沉淀为仓库里的硬性护栏。来源性质：一手。原帖见 &lt;a href=&quot;https://x.com/itaiwins/status/2138819154064883824&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;@itaiwins 原帖&lt;/a&gt;。</p>
+</article>
+<article>
+<h3 class="serif">企业 AI Agent 试点为何跨不过 20 条业务线：面向生产落地的六层共享底座拆解</h3>
+<p>针对一家 20 亿美元规模跨国企业 AI 负责人的真实痛点——手里所有 Agent 试点都无法跨 20 多条差异巨大的业务线规模化复制，企业 AI 实践者 @mardehaym 复盘了从试点走向生产的六层共享底座建设顺序：第一，把请求拆成「采集数据—校验—起草报告—审批」四步，尽量少依赖模型，让确定性代码负责校验与计算、模型只做阅读和起草；第二，在所有 Agent 前放置统一模型网关（如 LiteLLM），按业务线签发带用户与模型限额的虚拟密钥而非直发 API Key，便于按单核算成本、随时限流或热切模型；第三，为每个 Agent 分配独立最小权限身份，严禁借用员工个人账号运行。</p>
+<p>后三层同样直指生产事故高发区：第四，用 OpenTelemetry 记录每一次 Prompt、工具调用与花费，让财务看到单案成本、安全团队看到每次访问的记录；第五，每条业务线基于历史真实案例建立标准答案回归集，每次换模型或改 Prompt 上线前自动卡点拦截漂移；第六，先在少数业务线跑通并与共享平台并行演进，新业务线接入时只需自带规则、数据与用例即可复用整套底座。来源性质：一手。原帖见 &lt;a href=&quot;https://x.com/mardehaym/status/2139047756660605370&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;@mardehaym 原帖&lt;/a&gt;。</p>
+</article>
+</div>
+<h2 class="dept">主要来源</h2>
+<div class="source">Anthropic（Rahul Patil）：就两起隐私与反欺诈系统事故公开致歉并公布四项整改承诺（官方） · X · @AnthropicAI · 1月1日 10:24 GMT+8<br><a href="https://x.com/AnthropicAI/status/2138823724597948788" rel="noopener">https://x.com/AnthropicAI/status/2138823724597948788</a></div>
+<div class="source">Anthropic：两起隐私事故帮助中心说明链接（官方） · X · @AnthropicAI · 1月1日 10:24 GMT+8<br><a href="https://x.com/AnthropicAI/status/2138823726552809906" rel="noopener">https://x.com/AnthropicAI/status/2138823726552809906</a></div>
+<div class="source">Elon Musk：Grok 5 Beta 测试规模从 1,000 人扩大至 10,000 人（官方） · X · @elonmusk · 1月2日 06:31 GMT+8<br><a href="https://x.com/elonmusk/status/2139127433043341772" rel="noopener">https://x.com/elonmusk/status/2139127433043341772</a></div>
+<div class="source">SemiAnalysis：Grok 5 的 GDPx 综合评测与成本对比（一手） · X · @SemiAnalysis_ · 1月1日 05:04 GMT+8<br><a href="https://x.com/SemiAnalysis_/status/2138743159324660041" rel="noopener">https://x.com/SemiAnalysis_/status/2138743159324660041</a></div>
+<div class="source">SemiAnalysis：GDPx 剔除安全分类器高拦截领域后的排名变化（一手） · X · @SemiAnalysis_ · 1月1日 05:04 GMT+8<br><a href="https://x.com/SemiAnalysis_/status/2138743162076033420" rel="noopener">https://x.com/SemiAnalysis_/status/2138743162076033420</a></div>
+<div class="source">FrontierHarness Eval v1.1 实证：同模型在不同编码 Agent 外壳下成本相差 4.1 倍（一手） · X · @overshadowed_x · 1月1日 15:54 GMT+8<br><a href="https://x.com/overshadowed_x/status/2138906701004980707" rel="noopener">https://x.com/overshadowed_x/status/2138906701004980707</a></div>
+<div class="source">Guanlan Dai：DeepSeek V4.1 Flash 跨外壳 RL 协同训练降低日志上下文成本分析（一手） · X · @guanlan · 12月30日 10:41 GMT+8<br><a href="https://x.com/guanlan/status/2138103130529411360" rel="noopener">https://x.com/guanlan/status/2138103130529411360</a></div>
+<div class="source">Varun Mohan：Antigravity 全量重置所有用户 Gemini 额度（官方） · X · @_mohansolo · 1月2日 06:48 GMT+8<br><a href="https://x.com/_mohansolo/status/2139131737057951781" rel="noopener">https://x.com/_mohansolo/status/2139131737057951781</a></div>
+<div class="source">Varun Mohan：说明本次 Antigravity 重置不改变原有每周刷新周期（官方） · X · @_mohansolo · 1月2日 06:54 GMT+8<br><a href="https://x.com/_mohansolo/status/2139133279643320395" rel="noopener">https://x.com/_mohansolo/status/2139133279643320395</a></div>
+<div class="source">Tibo Sottiaux：OpenAI Codex 2027 元旦全额用量重置正式生效（官方） · X · @thsottiaux · 1月1日 09:10 GMT+8<br><a href="https://x.com/thsottiaux/status/2138805081932001443" rel="noopener">https://x.com/thsottiaux/status/2138805081932001443</a></div>
+<div class="source">Cilo：开源基于 shadcn/ui 的并排协作 Agent Harness UI（一手） · X · @usecilo · 1月1日 23:03 GMT+8<br><a href="https://x.com/usecilo/status/2139014663765729386" rel="noopener">https://x.com/usecilo/status/2139014663765729386</a></div>
+<div class="source">BoboLinNotes：替代「让界面更好看」的可执行前端审计清单（一手） · X · @BoboLinNotes · 1月2日 07:06 GMT+8<br><a href="https://x.com/BoboLinNotes/status/2139136084009255350" rel="noopener">https://x.com/BoboLinNotes/status/2139136084009255350</a></div>
+<div class="source">aapakari：Claude Code 1% 预算与 Codex 全量列表的 Skill 上下文差异及精简方案（一手） · X · @aapakari · 1月1日 22:30 GMT+8<br><a href="https://x.com/aapakari/status/2139006293083873292" rel="noopener">https://x.com/aapakari/status/2139006293083873292</a></div>
+<div class="source">Dinosn：面向多客户端与 MCP 共享的开源 Agent 记忆与上下文编译系统（一手） · X · @Dinosn · 1月1日 15:12 GMT+8<br><a href="https://x.com/Dinosn/status/2138896149306065386" rel="noopener">https://x.com/Dinosn/status/2138896149306065386</a></div>
+<div class="source">Fatih Arslan：Grok 5 思考档位分层及多智能体协调者/执行者档位配置建议（一手） · X · @fatih · 1月2日 05:50 GMT+8<br><a href="https://x.com/fatih/status/2139117109619687786" rel="noopener">https://x.com/fatih/status/2139117109619687786</a></div>
+<div class="source">Lauren Tan：Grok 5 性能优化提示词——拒绝权宜之计、逼近硬件物理极限（一手） · X · @poteto · 1月2日 07:33 GMT+8<br><a href="https://x.com/poteto/status/2139142978375463208" rel="noopener">https://x.com/poteto/status/2139142978375463208</a></div>
+<div class="source">itaiwins：基于上周 Agent 会话日志自动补齐防复发回归测试的每周工作流（一手） · X · @itaiwins · 1月1日 10:06 GMT+8<br><a href="https://x.com/itaiwins/status/2138819154064883824" rel="noopener">https://x.com/itaiwins/status/2138819154064883824</a></div>
+<div class="source">mardehaym：跨 20+ 业务线规模化落地企业 AI Agent 的六层共享底座拆解（一手） · X · @mardehaym · 1月2日 01:15 GMT+8<br><a href="https://x.com/mardehaym/status/2139047756660605370" rel="noopener">https://x.com/mardehaym/status/2139047756660605370</a></div>
+<div class="foot"><a href="../">往期目录</a><a href="#masthead">回到报头</a></div>
+</div>
+</body>
+</html>
